@@ -1,0 +1,3546 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1a527da621f4.pdf",
+  "cv_id": "cv_1a527da621f4",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1a527da621f4.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2400,
+      "output_tokens": 509,
+      "total_tokens": 2909,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 7.14,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Quản trị kinh doanh",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Nhà sách Trí Tuệ Việt",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "06/2025",
+          "end": "nay",
+          "description": "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nhà sách",
+          "role": null,
+          "description": "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": [
+            "PostgreSQL"
+          ]
+        },
+        {
+          "name": "Dự án cá nhân",
+          "role": null,
+          "description": "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "technologies": [
+            "Postman"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "Pandas",
+        "JavaScript",
+        "Power Automate",
+        "REST API",
+        "Power BI",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.5485,
+          "bm25": 21.338,
+          "rrf": 0.03279,
+          "synonyms": [
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.5384,
+          "bm25": 10.828,
+          "rrf": 0.03226,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.5324,
+          "bm25": 6.055,
+          "rrf": 0.03126,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4881,
+          "bm25": 9.459,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.5099,
+          "bm25": 4.335,
+          "rrf": 0.03033,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+            "Công nghệ: PostgreSQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4101,
+          "bm25": 7.767,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.3841,
+          "bm25": 4.941,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.36,
+          "bm25": 3.414,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.371,
+          "bm25": 2.769,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3528,
+          "bm25": 2.967,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2793,
+          "bm25": 5.742,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3382,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3077,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3001,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.2996,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2777,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2511,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4919,
+          "bm25": 18.23,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ETL",
+            "pipeline"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.5393,
+          "bm25": 8.313,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.451,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Postman",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4227,
+          "bm25": 7.064,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4169,
+          "bm25": 4.229,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4059,
+          "bm25": 6.023,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3794,
+          "bm25": 11.034,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3853,
+          "bm25": 6.059,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3141,
+          "bm25": 11.653,
+          "rrf": 0.02929,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3537,
+          "bm25": 0.925,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3995,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3922,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.3816,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3605,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3528,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3309,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2637,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.5236,
+          "bm25": 26.764,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.5202,
+          "bm25": 27.259,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "OAuth"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.4483,
+          "bm25": 19.944,
+          "rrf": 0.03175,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3642,
+          "bm25": 5.71,
+          "rrf": 0.02991,
+          "synonyms": [
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Postman",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+            "Công nghệ: Postman"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4246,
+          "bm25": 5.278,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4073,
+          "bm25": 3.786,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4152,
+          "bm25": 2.532,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.3936,
+          "bm25": 3.183,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3667,
+          "bm25": 4.815,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3763,
+          "bm25": 2.471,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3005,
+          "bm25": 4.91,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.334,
+          "bm25": 2.721,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.331,
+          "bm25": 1.385,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3486,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3154,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2937,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2451,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.5947,
+          "bm25": 21.731,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4988,
+          "bm25": 24.882,
+          "rrf": 0.03202,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.5078,
+          "bm25": 10.364,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4552,
+          "bm25": 14.59,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.561,
+          "bm25": 6.611,
+          "rrf": 0.03105,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4413,
+          "bm25": 13.63,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4511,
+          "bm25": 9.042,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4232,
+          "bm25": 5.641,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.4223,
+          "bm25": 2.67,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.351,
+          "bm25": 2.283,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3352,
+          "bm25": 2.78,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2937,
+          "bm25": 3.098,
+          "rrf": 0.02765,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3476,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3261,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3233,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3226,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2864,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.5183,
+          "bm25": 10.527,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4876,
+          "bm25": 11.046,
+          "rrf": 0.03226,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4815,
+          "bm25": 1.823,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4658,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3555,
+          "bm25": 14.372,
+          "rrf": 0.03089,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4062,
+          "bm25": 2.674,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.355,
+          "bm25": 4.91,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4239,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4133,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.3708,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3543,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3176,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.2994,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2955,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2794,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2709,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2466,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.5886,
+          "bm25": 27.717,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.512,
+          "bm25": 24.259,
+          "rrf": 0.03226,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4976,
+          "bm25": 17.193,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4721,
+          "bm25": 10.391,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4337,
+          "bm25": 13.443,
+          "rrf": 0.03055,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: PostgreSQL",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.445,
+          "bm25": 6.365,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4354,
+          "bm25": 9.349,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4299,
+          "bm25": 9.637,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3956,
+          "bm25": 9.421,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3775,
+          "bm25": 0.967,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3546,
+          "bm25": 4.151,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.4187,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3362,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.2992,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2819,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2696,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.5395,
+          "bm25": 4.229,
+          "rrf": 0.03279,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4188,
+          "bm25": 3.444,
+          "rrf": 0.032,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4185,
+          "bm25": 2.645,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3289,
+          "bm25": 2.046,
+          "rrf": 0.02914,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4191,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.4111,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.4026,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.3888,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3797,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3708,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3694,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3523,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3462,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3453,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3186,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3064,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2306,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5448,
+          "bm25": 22.225,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.4813,
+          "bm25": 17.923,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.4813,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "matched_lines": [
+            "Học vấn: Quản trị kinh doanh (2021 – 2025)"
+          ]
+        },
+        {
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4466,
+          "bm25": 9.132,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4051,
+          "bm25": 7.084,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4381,
+          "bm25": 2.797,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.3702,
+          "bm25": 6.251,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3684,
+          "bm25": 5.397,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.3852,
+          "bm25": 2.562,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3554,
+          "bm25": 5.344,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.3814,
+          "bm25": 0.852,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3852,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3415,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3206,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3162,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3104,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.2934,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1a527da621f4",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_1a527da621f4:experience:0",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.3915,
+          "bm25": 17.095,
+          "rrf": 0.03154,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "matched_lines": [
+            "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1a527da621f4:project:1",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4219,
+          "bm25": 5.285,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:1",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4096,
+          "bm25": 8.314,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:certification:0",
+          "parent": "cv_1a527da621f4:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.4007,
+          "bm25": 4.91,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:0",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.362,
+          "bm25": 2.987,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:3",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3345,
+          "bm25": 4.037,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:experience:2",
+          "parent": "cv_1a527da621f4:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.3593,
+          "bm25": 1.381,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:summary:0",
+          "parent": "cv_1a527da621f4:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3471,
+          "bm25": 2.104,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:activity:0",
+          "parent": "cv_1a527da621f4:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3264,
+          "bm25": 3.098,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:education:0",
+          "parent": "cv_1a527da621f4:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.341,
+          "bm25": 1.654,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:3",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: PostgreSQL",
+          "dense_sim": 0.3204,
+          "bm25": 2.869,
+          "rrf": 0.02786,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:2",
+          "parent": "cv_1a527da621f4:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3109,
+          "bm25": 2.453,
+          "rrf": 0.02748,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:6",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4242,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:skills:0",
+          "parent": "cv_1a527da621f4:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "dense_sim": 0.4042,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:4",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3566,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:7",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman",
+          "dense_sim": 0.3382,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1a527da621f4:project:5",
+          "parent": "cv_1a527da621f4:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3273,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_1a527da621f4",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 71.67,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "MySQL"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong kỹ năng, viết truy vấn với JOIN và GROUP BY trong dự án, nhưng chưa có bằng chứng về thiết kế bảng hay truy vấn phức tạp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1920,
+            "output_tokens": 172,
+            "seconds": 4.24
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "MySQL"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.25,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+                "Công nghệ: PostgreSQL"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "Ứng viên liệt kê MySQL trong mục kỹ năng, viết truy vấn JOIN, GROUP BY trong dự án, và thiết kế cơ sở dữ liệu, đáp ứng đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức 3 có mô tả rõ ràng về việc thiết kế pipeline ETL chạy định kỳ và xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1879,
+            "output_tokens": 221,
+            "seconds": 5.24
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.24,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Postman",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Power Automate"
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ Power Automate, tích hợp API giữa hai ứng dụng, và thiết kế pipeline ETL chạy định kỳ với xử lý lỗi, đáp ứng đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "reasoning": "CV có đầy đủ bằng chứng cho cả 3 mức độ. Mức 1 có nhắc đến 'REST API', mức 2 có việc gọi API để lấy dữ liệu, và mức 3 có tích hợp nhiều API với xử lý xác thực và phân trang.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1852,
+            "output_tokens": 197,
+            "seconds": 4.75
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.75,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Postman",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.",
+                "Công nghệ: Postman"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+            },
+            {
+              "source": 3,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho thấy ứng viên đã tích hợp nhiều API vào hệ thống, xử lý xác thực, phân trang và lỗi, đáp ứng đủ điều kiện của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "nạp vào BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng BigQuery và làm sạch dữ liệu, nhưng không có thông tin về quy mô dữ liệu lớn.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1868,
+            "output_tokens": 153,
+            "seconds": 3.76
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "nạp vào BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu lớn (số dòng, GB)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "nạp vào BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.76,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng BigQuery và làm sạch dữ liệu, nhưng không có thông tin về quy mô dữ liệu lớn hoặc việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ BI là Power BI, nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1812,
+            "output_tokens": 149,
+            "seconds": 3.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả ba mức độ. Mức 1 có câu trích về thiết kế cơ sở dữ liệu. Mức 2 có câu trích về thiết kế mô hình dữ liệu (ERD). Mức 3 có câu trích về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho khách hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1943,
+            "output_tokens": 268,
+            "seconds": 3.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                },
+                {
+                  "source": 2,
+                  "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: PostgreSQL",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và mô tả việc viết script xử lý dữ liệu, nhưng không có thông tin về dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1740,
+            "output_tokens": 192,
+            "seconds": 4.61
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV thể hiện sự quan tâm tới quản trị và vận hành doanh nghiệp, nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM, cũng như không có kinh nghiệm làm việc với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1643,
+            "output_tokens": 158,
+            "seconds": 3.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:education#0",
+              "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+              "matched_lines": [
+                "Học vấn: Quản trị kinh doanh (2021 – 2025)"
+              ]
+            },
+            {
+              "parent": "cv_1a527da621f4:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng nào cho các mức độ đánh giá.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1814,
+            "output_tokens": 140,
+            "seconds": 3.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt'"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào chứng minh trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào chứng minh thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 7.26,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1a527da621f4:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Nhà sách Trí Tuệ Việt (06/2025 – nay)\n- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+              "matched_lines": [
+                "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 10,
+      "review_calls": 4,
+      "input_tokens": 25705,
+      "output_tokens": 2633
+    },
+    "parallel": 8,
+    "sequential_seconds": 40.56,
+    "seconds": 10.38,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7519,
+        "output_tokens": 839
+      },
+      "seconds": 2.17
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 51.0,
+      "reference": "trung bình 25 hồ sơ đã chấm",
+      "total": 71.67,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 8.8,
+          "evidence": "Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.8,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 5.33,
+          "evidence": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.8,
+          "evidence": "",
+          "missing_for_next": "Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt'",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.27,
+          "evidence": "Kỹ năng: MySQL, Pandas, JavaScript, Power Automate, REST API, Power BI, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 2.13,
+          "evidence": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.93,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu lớn (số dòng, GB)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.93,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.2,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 65.0,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        }
+      ],
+      "check": -0.0,
+      "text": "Giải thích: điểm 71.67 so với hồ sơ tham chiếu 51.0 (trung bình 25 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +8.8 (\"Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAu\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.8 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +5.3 (\"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sá\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -2.8 (còn thiếu: Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt'); DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.2 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst",
+      "body": "Chào bạn,\n\nChúng tôi xin thông báo rằng bạn đã được chọn để tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian sau: [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 103,
+      "seconds": 2.09
+    },
+    "hr_summary": "Đề xuất: pass | tổng 71.67/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm DA1 mức 3, Assessor mức 2: Ứng viên liệt kê MySQL trong mục kỹ năng, viết truy vấn JOIN, GROUP BY trong dự án, và thiết kế cơ sở dữ liệu, đáp ứng đ\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và\"\n+ Làm việc với API: \"Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang \"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\"\n- Trình bày báo cáo và phối hợp (ghi chú Assessor: Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt')\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM.)\n\nGiải thích: điểm 71.67 so với hồ sơ tham chiếu 51.0 (trung bình 25 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +8.8 (\"Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAu\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.8 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +5.3 (\"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sá\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -2.8 (còn thiếu: Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt'); DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.2 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 9.18,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2400,
+      "output_tokens": 509
+    },
+    {
+      "node": "index",
+      "seconds": 0.56,
+      "reused": false,
+      "chunks": 17,
+      "embedding_tokens": 855
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.17,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 10.38,
+      "llm_calls": 10,
+      "input_tokens": 18186,
+      "output_tokens": 1794,
+      "decision": "pass",
+      "total": 71.67,
+      "sequential_seconds": 40.56
+    },
+    {
+      "node": "review",
+      "seconds": 2.17,
+      "llm_calls": 4,
+      "input_tokens": 7519,
+      "output_tokens": 839,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 3,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 25 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.1,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 103
+    }
+  ],
+  "seconds": 24.59
+}

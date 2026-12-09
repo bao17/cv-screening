@@ -1,0 +1,1960 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6d6226382029.pdf",
+  "cv_id": "cv_6d6226382029",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6d6226382029.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2104,
+      "output_tokens": 244,
+      "total_tokens": 2348,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.06,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Thương mại điện tử",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Giáo dục Ánh Dương",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "02/2026",
+          "end": "nay",
+          "description": "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý logistics",
+          "role": null,
+          "description": "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "technologies": [
+            "Pandas"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6155,
+          "bm25": 29.241,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3919,
+          "bm25": 3.811,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3835,
+          "bm25": 3.236,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3087,
+          "bm25": 5.506,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3704,
+          "bm25": 3.131,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.3326,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4929,
+          "bm25": 1.051,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4113,
+          "bm25": 14.869,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4146,
+          "bm25": 11.041,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.38,
+          "bm25": 8.438,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.4083,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3307,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4004,
+          "bm25": 4.627,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4428,
+          "bm25": 1.051,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.3731,
+          "bm25": 4.426,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.383,
+          "bm25": 2.818,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3631,
+          "bm25": 2.546,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.579,
+          "bm25": 11.197,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4805,
+          "bm25": 28.681,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.4331,
+          "bm25": 6.273,
+          "rrf": 0.03101,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\nCông nghệ: Pandas",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+            "Công nghệ: Pandas"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4475,
+          "bm25": 9.528,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4187,
+          "bm25": 8.09,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2945,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5199,
+          "bm25": 4.458,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4115,
+          "bm25": 5.941,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4067,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3925,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.3631,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.257,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5502,
+          "bm25": 39.848,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4819,
+          "bm25": 11.992,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4309,
+          "bm25": 18.799,
+          "rrf": 0.032,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\nCông nghệ: Pandas",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4202,
+          "bm25": 8.188,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.3927,
+          "bm25": 8.851,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2791,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5036,
+          "bm25": 4.458,
+          "rrf": 0.03279,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3326,
+          "bm25": 2.386,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.336,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3241,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3103,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.258,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5445,
+          "bm25": 39.648,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4856,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4066,
+          "bm25": 12.508,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.4096,
+          "bm25": 8.688,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4014,
+          "bm25": 11.759,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3542,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6d6226382029",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_6d6226382029:skills:0",
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4651,
+          "bm25": 2.126,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6d6226382029:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6d6226382029:project:0",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3392,
+          "bm25": 12.894,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:project:1",
+          "parent": "cv_6d6226382029:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\nCông nghệ: Pandas",
+          "dense_sim": 0.3176,
+          "bm25": 3.93,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:summary:0",
+          "parent": "cv_6d6226382029:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3601,
+          "bm25": 1.524,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:experience:0",
+          "parent": "cv_6d6226382029:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4212,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6d6226382029:education:0",
+          "parent": "cv_6d6226382029:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2969,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_6d6226382029",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 26.67,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "DA2",
+      "DA3"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong mục kỹ năng, nhưng không có bằng chứng cho các yêu cầu ở mức 2 và 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1572,
+            "output_tokens": 141,
+            "seconds": 3.77
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.77,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp thông tin về công cụ tích hợp và tự động hóa luồng dữ liệu.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1594,
+            "output_tokens": 146,
+            "seconds": 4.13
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự)"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.13,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin về công cụ tích hợp dữ liệu như n8n, Make, Zapier hoặc việc dựng luồng tự động đồng bộ dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            },
+            {
+              "source": 2,
+              "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và mô tả việc làm sạch một bộ dữ liệu cụ thể, nhưng không có thông tin về quy mô dữ liệu và kho dữ liệu đám mây.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1669,
+            "output_tokens": 179,
+            "seconds": 4.84
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không có thông tin về việc sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            },
+            {
+              "source": 2,
+              "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.84,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6d6226382029:project#0",
+              "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\nCông nghệ: Pandas",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+                "Công nghệ: Pandas"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ BI mà không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1551,
+            "output_tokens": 157,
+            "seconds": 4.49
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.49,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database' nhưng không có bằng chứng cho các yêu cầu cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1747,
+            "output_tokens": 141,
+            "seconds": 3.91
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.91,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6d6226382029:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_6d6226382029:project#0",
+              "text": "Dự án: Hệ thống quản lý logistics\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\nCông nghệ: Pandas",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình nhưng không có bằng chứng cho việc viết script xử lý dữ liệu hay dự án hoàn chỉnh.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1550,
+            "output_tokens": 132,
+            "seconds": 3.68
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.68,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học hoặc làm việc với hệ thống quản trị cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1627,
+            "output_tokens": 131,
+            "seconds": 3.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với câu 'Giao tiếp tốt', không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1580,
+            "output_tokens": 138,
+            "seconds": 3.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6d6226382029:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 1,
+      "input_tokens": 14484,
+      "output_tokens": 1312
+    },
+    "parallel": 8,
+    "sequential_seconds": 32.42,
+    "seconds": 4.94,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "low_confidence"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1594,
+        "output_tokens": 147
+      },
+      "seconds": 1.9
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 51.79,
+      "reference": "trung bình 13 hồ sơ đã chấm",
+      "total": 26.67,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -6.92,
+          "evidence": "",
+          "missing_for_next": "Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -6.15,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.13,
+          "evidence": "MySQL",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.08,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.56,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.03,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.9,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": 0.38,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.26,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không có thông tin về việc sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 26.67 so với hồ sơ tham chiếu 51.79 (trung bình 13 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +0.4 (\"Quan tâm tới quản trị và vận hành doanh nghiệp.\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +0.3 (\"Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn \")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -6.9 (còn thiếu: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương ); DA3 Làm việc với API -6.2; DA1 SQL và cơ sở dữ liệu quan hệ -5.1 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2, DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Data Analyst tại Yspace. Chúng tôi xin thông báo rằng bạn chưa được chọn cho vị trí này. \n\nChúng tôi rất trân trọng thời gian và công sức bạn đã dành cho quá trình tuyển dụng. Hy vọng sẽ có cơ hội hợp tác trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 112,
+      "seconds": 2.23
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 26.67/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: DA2, DA3\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự))\n- Làm việc với API (ghi chú Assessor: )\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n\nGiải thích: điểm 26.67 so với hồ sơ tham chiếu 51.79 (trung bình 13 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +0.4 (\"Quan tâm tới quản trị và vận hành doanh nghiệp.\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +0.3 (\"Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn \")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -6.9 (còn thiếu: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương ); DA3 Làm việc với API -6.2; DA1 SQL và cơ sở dữ liệu quan hệ -5.1 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2, DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 55.34,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2104,
+      "output_tokens": 244
+    },
+    {
+      "node": "index",
+      "seconds": 1.59,
+      "reused": false,
+      "chunks": 6,
+      "embedding_tokens": 302
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.63,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "DA3"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 4.94,
+      "llm_calls": 8,
+      "input_tokens": 12890,
+      "output_tokens": 1165,
+      "decision": "reject_flag",
+      "total": 26.67,
+      "sequential_seconds": 32.42
+    },
+    {
+      "node": "review",
+      "seconds": 1.91,
+      "llm_calls": 1,
+      "input_tokens": 1594,
+      "output_tokens": 147,
+      "reviewed": [
+        "DA2"
+      ],
+      "agreed": 1,
+      "decision_before": "reject_flag",
+      "decision": "reject_flag"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.11,
+      "llm_calls": 0,
+      "reference": "trung bình 13 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.25,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 112
+    }
+  ],
+  "seconds": 66.82
+}

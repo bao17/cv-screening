@@ -1,0 +1,2391 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9c4fc05eae35.pdf",
+  "cv_id": "cv_9c4fc05eae35",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9c4fc05eae35.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4440,
+      "output_tokens": 631,
+      "total_tokens": 5071,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 9.59,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Gia sư Toán'",
+        "dự án 'None'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)",
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "04/2026",
+          "end": "nay",
+          "description": "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+        },
+        {
+          "organization": "Trung tâm Gia sư Hòa Khánh",
+          "title": "Gia sư Toán",
+          "start": "2024",
+          "end": "2025",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý logistics",
+          "role": null,
+          "description": "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "technologies": []
+        },
+        {
+          "name": null,
+          "role": null,
+          "description": "",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "Tự động hóa: Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Power BI Data Analyst Associate (PL-300)",
+        "TOEIC 650"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6274,
+          "bm25": 25.292,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4144,
+          "bm25": 4.524,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4016,
+          "bm25": 9.843,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.321,
+          "bm25": 2.53,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3764,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3704,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2884,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.2695,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.58,
+          "bm25": 17.583,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tự động hóa",
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4124,
+          "bm25": 14.446,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4344,
+          "bm25": 2.631,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4206,
+          "bm25": 4.277,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3753,
+          "bm25": 6.348,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3353,
+          "bm25": 5.004,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3436,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2266,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4889,
+          "bm25": 16.852,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3944,
+          "bm25": 2.515,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3469,
+          "bm25": 6.108,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.3918,
+          "bm25": 1.929,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3313,
+          "bm25": 2.828,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3442,
+          "bm25": 2.116,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.2907,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2318,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6166,
+          "bm25": 11.963,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4569,
+          "bm25": 10.498,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4506,
+          "bm25": 10.58,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "matched_lines": [
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "matched_lines": [
+            "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4499,
+          "bm25": 20.101,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4234,
+          "bm25": 2.193,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3831,
+          "bm25": 6.324,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.272,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2547,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.5773,
+          "bm25": 22.27,
+          "rrf": 0.03279,
+          "synonyms": [
+            "dashboard",
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4967,
+          "bm25": 15.939,
+          "rrf": 0.032,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5379,
+          "bm25": 6.056,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3947,
+          "bm25": 11.297,
+          "rrf": 0.03126,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "matched_lines": [
+            "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650"
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "matched_lines": [
+            "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4251,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.341,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.2608,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2317,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.568,
+          "bm25": 38.146,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4481,
+          "bm25": 13.979,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4328,
+          "bm25": 8.464,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3801,
+          "bm25": 9.398,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4118,
+          "bm25": 8.484,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4324,
+          "bm25": 7.909,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3466,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2872,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5007,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.26,
+          "bm25": 4.833,
+          "rrf": 0.0311,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3742,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.3516,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3332,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3085,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2958,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.274,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.5314,
+          "bm25": 3.929,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4769,
+          "bm25": 19.665,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5209,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "matched_lines": [
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "matched_lines": [
+            "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3962,
+          "bm25": 8.866,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.3245,
+          "bm25": 1.4,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3785,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3506,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.2736,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9c4fc05eae35",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:1",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4128,
+          "bm25": 22.288,
+          "rrf": 0.03227,
+          "synonyms": [
+            "trình bày",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:skills:0",
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.471,
+          "bm25": 1.814,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "matched_lines": [
+            "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+          ]
+        },
+        {
+          "parent": "cv_9c4fc05eae35:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:0",
+          "parent": "cv_9c4fc05eae35:project#0",
+          "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4199,
+          "bm25": 5.666,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:0",
+          "parent": "cv_9c4fc05eae35:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.3975,
+          "bm25": 2.625,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:certification:0",
+          "parent": "cv_9c4fc05eae35:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4102,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:project:1",
+          "parent": "cv_9c4fc05eae35:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3027,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:experience:2",
+          "parent": "cv_9c4fc05eae35:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2777,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9c4fc05eae35:education:0",
+          "parent": "cv_9c4fc05eae35:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2774,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_9c4fc05eae35",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 41.67,
+    "system_decision": "reject",
+    "decision": "reject",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong mục kỹ năng, nhưng không có bằng chứng nào cho việc viết truy vấn hay thiết kế bảng phức tạp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1590,
+            "output_tokens": 188,
+            "seconds": 4.73
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.73,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê MySQL trong mục kỹ năng, không có thông tin về việc viết truy vấn hay thiết kế bảng, tối ưu truy vấn.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate"
+            }
+          ],
+          "reasoning": "CV có đề cập đến công cụ Power Automate, nhưng không có thông tin về việc dựng luồng tự động hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1612,
+            "output_tokens": 144,
+            "seconds": 3.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự động hóa: Power Automate"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.53,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate, REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê công cụ Power Automate và REST API mà không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu giữa hai ứng dụng hoặc nhiều luồng ETL chạy định kỳ.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1577,
+            "output_tokens": 130,
+            "seconds": 3.26
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.26,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng REST API mà không có thông tin về việc gọi API để lấy dữ liệu hoặc tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery, nhưng không có thông tin về việc làm sạch hay xử lý dữ liệu cụ thể, cũng như không có thông tin về quy mô dữ liệu lớn hay kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1765,
+            "output_tokens": 151,
+            "seconds": 3.79
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.79,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+              "matched_lines": [
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+              "matched_lines": [
+                "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard cụ thể và nêu tên công cụ BI, nhưng chưa có thông tin về việc có nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1801,
+            "output_tokens": 204,
+            "seconds": 4.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:project#0",
+              "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+              "matched_lines": [
+                "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650"
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+              "matched_lines": [
+                "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database', nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1614,
+            "output_tokens": 151,
+            "seconds": 3.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê ngôn ngữ lập trình mà không có bằng chứng về việc viết script xử lý dữ liệu hoặc dự án hoàn chỉnh.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1568,
+            "output_tokens": 129,
+            "seconds": 3.36
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.36,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+            },
+            {
+              "source": 1,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc cấu hình và vận hành hệ thống Odoo, cho thấy ứng viên có kinh nghiệm thực tế với hệ thống quản trị doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1777,
+            "output_tokens": 193,
+            "seconds": 4.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+            },
+            {
+              "source": 1,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+              "matched_lines": [
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:project#0",
+              "text": "Dự án: Hệ thống quản lý logistics\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+              "matched_lines": [
+                "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1719,
+            "output_tokens": 149,
+            "seconds": 3.59
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.59,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9c4fc05eae35:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+              "matched_lines": [
+                "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+              ]
+            },
+            {
+              "parent": "cv_9c4fc05eae35:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 3,
+      "input_tokens": 19802,
+      "output_tokens": 1918
+    },
+    "parallel": 8,
+    "sequential_seconds": 35.39,
+    "seconds": 6.87,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4779,
+        "output_tokens": 479
+      },
+      "seconds": 1.79
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.27,
+      "reference": "trung bình 22 hồ sơ đã chấm",
+      "total": 41.67,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.15,
+          "evidence": "Kỹ năng: MySQL, BigQuery, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 3.26,
+          "evidence": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.73,
+          "evidence": "BigQuery",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.73,
+          "evidence": "Kỹ năng: MySQL, BigQuery",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.27,
+          "evidence": "Tự động hóa: Power Automate",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.52,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.36,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.21,
+          "evidence": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.68,
+          "evidence": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 41.67 so với hồ sơ tham chiếu 52.27 (trung bình 22 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +3.3 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung\"); DA5 Báo cáo và dashboard +1.2 (\"Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ\"); DA9 Trình bày báo cáo và phối hợp +0.7 (\"Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.7 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.); DA7 Nền tảng lập trình -2.7 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA3"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian tham gia quá trình tuyển dụng cho vị trí Data Analyst tại Yspace. Chúng tôi xin thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi rất trân trọng sự quan tâm và nỗ lực của bạn. Hy vọng sẽ có cơ hội hợp tác trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 109,
+      "seconds": 2.24
+    },
+    "hr_summary": "Đề xuất: reject | tổng 41.67/100 (rubric 0.1.3-draft)\n+ Hiểu biết vận hành và quản trị doanh nghiệp: \"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung, hỗ trợ nhân viên dùng hằng ngày.\"\n+ Báo cáo và dashboard: \"Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\"\n+ Trình bày báo cáo và phối hợp: \"Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n\nGiải thích: điểm 41.67 so với hồ sơ tham chiếu 52.27 (trung bình 22 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +3.3 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty CP Giải pháp Số Miền Trung\"); DA5 Báo cáo và dashboard +1.2 (\"Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ\"); DA9 Trình bày báo cáo và phối hợp +0.7 (\"Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.7 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.); DA7 Nền tảng lập trình -2.7 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA3",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 15.23,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4440,
+      "output_tokens": 631
+    },
+    {
+      "node": "index",
+      "seconds": 0.6,
+      "reused": false,
+      "chunks": 8,
+      "embedding_tokens": 380
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.93,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.87,
+      "llm_calls": 9,
+      "input_tokens": 15023,
+      "output_tokens": 1439,
+      "decision": "reject",
+      "total": 41.67,
+      "sequential_seconds": 35.39
+    },
+    {
+      "node": "review",
+      "seconds": 1.8,
+      "llm_calls": 3,
+      "input_tokens": 4779,
+      "output_tokens": 479,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3"
+      ],
+      "agreed": 3,
+      "decision_before": "reject",
+      "decision": "reject"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 22 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.24,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 109
+    }
+  ],
+  "seconds": 27.73
+}

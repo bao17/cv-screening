@@ -1,0 +1,2912 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_443b0bac3198.docx",
+  "cv_id": "cv_443b0bac3198",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_443b0bac3198.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2148,
+      "output_tokens": 334,
+      "total_tokens": 2482,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 4.18,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Seeking a data analyst internship to help businesses make data-driven decisions.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "Management Information Systems",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Central Digital Solutions JSC",
+          "title": "Part-time Operations Assistant",
+          "start": "06/2025",
+          "end": "present",
+          "description": "- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event."
+        },
+        {
+          "organization": null,
+          "title": null,
+          "start": null,
+          "end": null,
+          "description": "Course project: hotel management system (2024)\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+        },
+        {
+          "organization": "Da Nang Student News",
+          "title": "Content collaborator",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Supported daily data entry and document checks."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "MySQL",
+        "JavaScript",
+        "Automation: Power Automate",
+        "REST API",
+        "Requirements analysis, database design",
+        "Metabase",
+        "Good communication, teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "TOEIC 650"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.556,
+          "bm25": 23.934,
+          "rrf": 0.03252,
+          "synonyms": [
+            "MySQL",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.5391,
+          "bm25": 27.863,
+          "rrf": 0.03252,
+          "synonyms": [
+            "SQL",
+            "database",
+            "SQL queries"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4745,
+          "bm25": 10.474,
+          "rrf": 0.03175,
+          "synonyms": [
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+          "matched_lines": [
+            "- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+            "- Designed and deployed a student management database for a client, from requirements survey to operation."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.3782,
+          "bm25": 3.074,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3476,
+          "bm25": 5.927,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.338,
+          "bm25": 6.609,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3626,
+          "bm25": 2.401,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.2522,
+          "bm25": 2.937,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3739,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.3654,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3407,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3224,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2699,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5411,
+          "bm25": 17.589,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Power Automate",
+            "automation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.4291,
+          "bm25": 19.427,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.4443,
+          "bm25": 4.638,
+          "rrf": 0.03175,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "matched_lines": [
+            "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions."
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "matched_lines": [
+            "- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3934,
+          "bm25": 10.269,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3505,
+          "bm25": 3.535,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.4062,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4031,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.3973,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3964,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3654,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3277,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.2978,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2923,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4211,
+          "bm25": 15.719,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.424,
+          "bm25": 10.068,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.3207,
+          "bm25": 10.16,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.3447,
+          "bm25": 6.056,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.3514,
+          "bm25": 4.631,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3423,
+          "bm25": 5.053,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.2971,
+          "bm25": 6.609,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.3129,
+          "bm25": 6.182,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3333,
+          "bm25": 2.567,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.2865,
+          "bm25": 2.978,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.3552,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3197,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2926,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.4605,
+          "bm25": 25.532,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4815,
+          "bm25": 2.662,
+          "rrf": 0.0311,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "matched_lines": [
+            "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions."
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3752,
+          "bm25": 15.403,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4168,
+          "bm25": 3.739,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3908,
+          "bm25": 4.865,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4471,
+          "bm25": 2.43,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.3144,
+          "bm25": 5.952,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3755,
+          "bm25": 2.472,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3529,
+          "bm25": 2.978,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3191,
+          "bm25": 3.535,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3242,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2934,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.2887,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4936,
+          "bm25": 6.632,
+          "rrf": 0.03178,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.444,
+          "bm25": 7.379,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3779,
+          "bm25": 7.553,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.348,
+          "bm25": 7.374,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4109,
+          "bm25": 4.613,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4437,
+          "bm25": 2.529,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.3234,
+          "bm25": 7.345,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3395,
+          "bm25": 4.234,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3389,
+          "bm25": 3.535,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3244,
+          "bm25": 3.1,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3229,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.3216,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2905,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4913,
+          "bm25": 23.745,
+          "rrf": 0.03252,
+          "synonyms": [
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4814,
+          "bm25": 31.11,
+          "rrf": 0.03252,
+          "synonyms": [
+            "database",
+            "requirements analysis",
+            "database design"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4448,
+          "bm25": 10.179,
+          "rrf": 0.0315,
+          "synonyms": [
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+          "matched_lines": [
+            "- Designed and deployed a student management database for a client, from requirements survey to operation.",
+            "- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.4162,
+          "bm25": 14.464,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.4057,
+          "bm25": 8.878,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3987,
+          "bm25": 3.535,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3746,
+          "bm25": 7.702,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.368,
+          "bm25": 2.978,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3653,
+          "bm25": 2.652,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.2746,
+          "bm25": 3.245,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3555,
+          "bm25": 2.472,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.4502,
+          "bm25": 15.872,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5313,
+          "bm25": 3.232,
+          "rrf": 0.03227,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+          "matched_lines": [
+            "- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3683,
+          "bm25": 3.535,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4277,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4044,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4019,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3985,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.3739,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.353,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.3337,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.3331,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.293,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.2856,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.5584,
+          "bm25": 23.919,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4758,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "matched_lines": [
+            "- ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+          ]
+        },
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4421,
+          "bm25": 19.057,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.4487,
+          "bm25": 12.81,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.4246,
+          "bm25": 13.417,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4303,
+          "bm25": 10.433,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3876,
+          "bm25": 12.785,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3893,
+          "bm25": 11.385,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.3894,
+          "bm25": 10.61,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.3273,
+          "bm25": 0.784,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3506,
+          "bm25": 0.767,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.3956,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3165,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_443b0bac3198",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_443b0bac3198:skills:0",
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4734,
+          "bm25": 4.347,
+          "rrf": 0.03279,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_443b0bac3198:skills#0",
+          "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_443b0bac3198:experience:0",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.",
+          "dense_sim": 0.368,
+          "bm25": 2.918,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:6",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3475,
+          "bm25": 3.535,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:8",
+          "parent": "cv_443b0bac3198:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4418,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:2",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+          "dense_sim": 0.4155,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:1",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4142,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:4",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.4037,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:3",
+          "parent": "cv_443b0bac3198:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.369,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:5",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)",
+          "dense_sim": 0.3615,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:certification:0",
+          "parent": "cv_443b0bac3198:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3456,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:education:0",
+          "parent": "cv_443b0bac3198:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.324,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:summary:0",
+          "parent": "cv_443b0bac3198:summary#0",
+          "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+          "dense_sim": 0.3194,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_443b0bac3198:experience:7",
+          "parent": "cv_443b0bac3198:experience#1",
+          "text": "Kinh nghiệm: \n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "dense_sim": 0.298,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_443b0bac3198",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 63.33,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+            },
+            {
+              "source": 2,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 2,
+              "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với việc thiết kế cơ sở dữ liệu và viết truy vấn phức tạp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1730,
+            "output_tokens": 179,
+            "seconds": 4.9
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+                },
+                {
+                  "source": 2,
+                  "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+            },
+            {
+              "source": 2,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 2,
+              "text": "Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.9,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+              "matched_lines": [
+                "- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.",
+                "- Designed and deployed a student management database for a client, from requirements survey to operation."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "n8n"
+            },
+            {
+              "source": 3,
+              "text": "Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng n8n để tự động hóa luồng dữ liệu, nhưng không có thông tin về nhiều luồng hoặc pipeline ETL chạy định kỳ và xử lý lỗi.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1701,
+            "output_tokens": 161,
+            "seconds": 3.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "n8n"
+            },
+            {
+              "source": 3,
+              "text": "Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:summary#0",
+              "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+              "matched_lines": [
+                "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions."
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:experience#1",
+              "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+              "matched_lines": [
+                "- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng nào cho việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1555,
+            "output_tokens": 131,
+            "seconds": 3.42
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.42,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng REST API mà không có thông tin về việc gọi API để lấy dữ liệu hoặc tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "MySQL"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ MySQL, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1608,
+            "output_tokens": 123,
+            "seconds": 3.39
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "MySQL"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.39,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:summary#0",
+              "text": "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions.",
+              "matched_lines": [
+                "Mục tiêu: Seeking a data analyst internship to help businesses make data-driven decisions."
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ BI mà không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1547,
+            "output_tokens": 155,
+            "seconds": 3.95
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.95,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 1,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 3 được chứng minh bởi câu trích rõ ràng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1754,
+            "output_tokens": 160,
+            "seconds": 4.27
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Requirements analysis, database design"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 1,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.27,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+              "matched_lines": [
+                "- Designed and deployed a student management database for a client, from requirements survey to operation.",
+                "- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce."
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình JavaScript và MySQL, viết script xử lý dữ liệu bằng Google Apps Script, nhưng không có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1685,
+            "output_tokens": 184,
+            "seconds": 4.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Central Digital Solutions JSC (06/2025 – present)\n- Wrote a module calling 4 sales APIs with expired-token handling, pagination and error logging for retries.\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Wrote SQL queries (JOIN, GROUP BY) to summarize monthly revenue for a database course project on e-commerce.\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Prepared logistics for a product launch event.",
+              "matched_lines": [
+                "- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Course project: hotel management system (2024)"
+            },
+            {
+              "source": 1,
+              "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc tham gia vào dự án hệ thống quản trị doanh nghiệp thông qua môn học và đồ án, nhưng chưa có bằng chứng về việc làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1621,
+            "output_tokens": 159,
+            "seconds": 4.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Course project: hotel management system (2024)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Course project: hotel management system (2024)"
+            },
+            {
+              "source": 1,
+              "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.2,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:experience#1",
+              "text": "Kinh nghiệm: \nCourse project: hotel management system (2024)\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+              "matched_lines": [
+                "- ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+              ]
+            },
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với kỹ năng giao tiếp tốt, không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1576,
+            "output_tokens": 135,
+            "seconds": 3.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_443b0bac3198:skills#0",
+              "text": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 1,
+      "input_tokens": 16332,
+      "output_tokens": 1517
+    },
+    "parallel": 8,
+    "sequential_seconds": 36.08,
+    "seconds": 6.87,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1555,
+        "output_tokens": 130
+      },
+      "seconds": 1.39
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.0,
+      "reference": "trung bình 45 hồ sơ đã chấm",
+      "total": 63.33,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.44,
+          "evidence": "Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.89,
+          "evidence": "Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.56,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.44,
+          "evidence": "Kỹ năng: MySQL, JavaScript, Automation: Power Automate, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.37,
+          "evidence": "MySQL",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.33,
+          "evidence": "Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.",
+          "missing_for_next": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.22,
+          "evidence": "Good communication",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.04,
+          "evidence": "ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "missing_for_next": "CV không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.22,
+          "evidence": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA4",
+              "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA5",
+              "name": "Báo cáo và dashboard",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 63.33 so với hồ sơ tham chiếu 55.0 (trung bình 45 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.4 (\"Designed and deployed a student management database for a client, from requireme\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.9 (\"Designed and deployed a student management database for a client, from requireme\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +2.3 (\"Built a n8n flow that copies new orders from Haravan to Google Sheets automatica\")\nKéo điểm xuống: DA3 Làm việc với API -2.6 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể); DA5 Báo cáo và dashboard -2.4 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA3 Làm việc với API từ mức 1 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: DA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 63.33/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Designed and deployed a student management database for a client, from requirements survey to operation.\"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Designed and deployed a student management database for a client, from requirements survey to operation.\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Built a n8n flow that copies new orders from Haravan to Google Sheets automatically.\"\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n- Xử lý dữ liệu lớn và kho dữ liệu đám mây (ghi chú Assessor: Làm sạch, xử lý một bộ dữ liệu cụ thể)\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n\nGiải thích: điểm 63.33 so với hồ sơ tham chiếu 55.0 (trung bình 45 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.4 (\"Designed and deployed a student management database for a client, from requireme\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.9 (\"Designed and deployed a student management database for a client, from requireme\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +2.3 (\"Built a n8n flow that copies new orders from Haravan to Google Sheets automatica\")\nKéo điểm xuống: DA3 Làm việc với API -2.6 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể); DA5 Báo cáo và dashboard -2.4 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA3 Làm việc với API từ mức 1 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: DA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 4.41,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2148,
+      "output_tokens": 334
+    },
+    {
+      "node": "index",
+      "seconds": 0.58,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 407
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.26,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.87,
+      "llm_calls": 9,
+      "input_tokens": 14777,
+      "output_tokens": 1387,
+      "decision": "review",
+      "total": 63.33,
+      "sequential_seconds": 36.08
+    },
+    {
+      "node": "review",
+      "seconds": 1.39,
+      "llm_calls": 1,
+      "input_tokens": 1555,
+      "output_tokens": 130,
+      "reviewed": [
+        "DA3"
+      ],
+      "agreed": 1,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.1,
+      "llm_calls": 0,
+      "reference": "trung bình 45 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 13.64
+}

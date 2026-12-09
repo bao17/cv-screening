@@ -1,0 +1,25 @@
+﻿  text-embedding-3-small: xong trong 9 giây
+  text-embedding-3-large: xong trong 3 giây
+  local:BAAI/bge-m3: xong trong 279 giây
+  local:AITeamVN/Vietnamese_Embedding: xong trong 320 giây
+
+| Model | Cách xếp hạng | R@1 | R@3 | R@5 | MRR | n |
+|---|---|---|---|---|---|---|
+| text-embedding-3-small | dense | 0.917 | 1.0 | 1.0 | 0.944 | 24 |
+| (không dùng embedding) | bm25 | 0.75 | 1.0 | 1.0 | 0.861 | 24 |
+| text-embedding-3-small | hybrid | 0.917 | 1.0 | 1.0 | 0.958 | 24 |
+| text-embedding-3-large | dense | 1.0 | 1.0 | 1.0 | 1.0 | 24 |
+| text-embedding-3-large | hybrid | 0.958 | 1.0 | 1.0 | 0.979 | 24 |
+| local:BAAI/bge-m3 | dense | 0.792 | 0.917 | 1.0 | 0.866 | 24 |
+| local:BAAI/bge-m3 | hybrid | 0.917 | 1.0 | 1.0 | 0.958 | 24 |
+| local:AITeamVN/Vietnamese_Embedding | dense | 0.75 | 0.833 | 0.917 | 0.824 | 24 |
+| local:AITeamVN/Vietnamese_Embedding | hybrid | 0.833 | 0.958 | 0.958 | 0.896 | 24 |
+
+| Model | Độ phủ bằng chứng (hệ thống) | Nhận đúng "không có" | Token | Chi phí USD |
+|---|---|---|---|---|
+| text-embedding-3-small | 0.875 (n=24) | 0.25 (n=8) | 1449 | 2.9e-05 |
+| text-embedding-3-large | 0.875 (n=24) | 0.625 (n=8) | 2833 | 0.000368 |
+| local:BAAI/bge-m3 | 1.0 (n=24) | 0.0 (n=8) | 0 | 0.0 |
+| local:AITeamVN/Vietnamese_Embedding | 0.667 (n=24) | 0.75 (n=8) | 0 | 0.0 |
+
+-> C:\Users\Admin\Documents\cv-screening\logs\exp\embeddings_20261107_1748.json

@@ -1,0 +1,74 @@
+{
+  "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1a527da621f4.pdf",
+  "layout": "pdf",
+  "read_method": "docling",
+  "needs_ocr": false,
+  "usage": {
+    "input_tokens": 2400,
+    "output_tokens": 509,
+    "total_tokens": 2909,
+    "calls": 1,
+    "model": "gpt-4o-mini",
+    "seconds": 7.14,
+    "retries": 0,
+    "blank_descriptions": []
+  },
+  "vision_usage": {},
+  "notes": [],
+  "not_verbatim": [],
+  "profile": {
+    "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+    "education": [
+      {
+        "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+        "major": "Quản trị kinh doanh",
+        "degree": null,
+        "start": "2021",
+        "end": "2025",
+        "status": null
+      }
+    ],
+    "experiences": [
+      {
+        "organization": "Nhà sách Trí Tuệ Việt",
+        "title": "Thực tập sinh Phân tích dữ liệu",
+        "start": "06/2025",
+        "end": "nay",
+        "description": "- Tích hợp API OpenWeather và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Google Sheets, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Làm sạch bộ dữ liệu giao dịch mỹ phẩm (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+      }
+    ],
+    "projects": [
+      {
+        "name": "Hệ thống quản lý nhà sách",
+        "role": null,
+        "description": "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+        "technologies": [
+          "PostgreSQL"
+        ]
+      },
+      {
+        "name": "Dự án cá nhân",
+        "role": null,
+        "description": "- Dùng Postman thử và gọi API Haravan lấy danh sách sản phẩm về Google Sheets.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+        "technologies": [
+          "Postman"
+        ]
+      }
+    ],
+    "skills": [
+      "MySQL",
+      "Pandas",
+      "JavaScript",
+      "Power Automate",
+      "REST API",
+      "Power BI",
+      "Microsoft Office"
+    ],
+    "certifications": [
+      "Agile with Atlassian Jira (Coursera)"
+    ],
+    "activities": [
+      "Thành viên Câu lạc bộ Tin học (2022 - 2024)"
+    ]
+  }
+}

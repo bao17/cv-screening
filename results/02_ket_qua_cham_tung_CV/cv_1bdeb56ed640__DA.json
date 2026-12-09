@@ -1,0 +1,3156 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1bdeb56ed640.pdf",
+  "cv_id": "cv_1bdeb56ed640",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1bdeb56ed640.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2280,
+      "output_tokens": 426,
+      "total_tokens": 2706,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.27,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Thống kê",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Đồ án môn học: Hệ thống quản lý khách sạn",
+          "title": null,
+          "start": "2025",
+          "end": null,
+          "description": "- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+        },
+        {
+          "organization": "Dự án cá nhân",
+          "title": null,
+          "start": "2025",
+          "end": "2026",
+          "description": "- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+        },
+        {
+          "organization": "Nhân viên phục vụ - Nhà hàng Biển Đông",
+          "title": null,
+          "start": "2024",
+          "end": "2025",
+          "description": "- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "n8n",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate (Coursera)",
+        "Microsoft Excel Expert (MOS)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2023 - 2025)"
+      ]
+    },
+    "contact": {
+      "name": "Dương Thị Hải",
+      "phone": "0900789776",
+      "linkedin": "",
+      "github": "",
+      "web": "",
+      "language": "Tiếng Việt"
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5214,
+          "bm25": 21.904,
+          "rrf": 0.03279,
+          "synonyms": [
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4416,
+          "bm25": 5.662,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4016,
+          "bm25": 5.595,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3838,
+          "bm25": 5.246,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3638,
+          "bm25": 4.726,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3691,
+          "bm25": 1.974,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3042,
+          "bm25": 5.699,
+          "rrf": 0.02983,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.3991,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3968,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.36,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3542,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3314,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3158,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2497,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5516,
+          "bm25": 5.831,
+          "rrf": 0.0311,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3933,
+          "bm25": 11.278,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4303,
+          "bm25": 11.228,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4415,
+          "bm25": 8.358,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3725,
+          "bm25": 10.689,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3234,
+          "bm25": 12.639,
+          "rrf": 0.03068,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3425,
+          "bm25": 7.584,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3035,
+          "bm25": 8.478,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.3931,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3725,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3567,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3207,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.311,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2941,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5116,
+          "bm25": 19.502,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.509,
+          "bm25": 28.298,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "matched_lines": [
+            "- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4263,
+          "bm25": 6.686,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4103,
+          "bm25": 3.373,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3513,
+          "bm25": 3.5,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3629,
+          "bm25": 2.797,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.3618,
+          "bm25": 2.633,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3232,
+          "bm25": 2.819,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3462,
+          "bm25": 2.514,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2914,
+          "bm25": 1.886,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3647,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.3597,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3431,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3151,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.5046,
+          "bm25": 22.887,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.4824,
+          "bm25": 19.736,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5014,
+          "bm25": 4.686,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)"
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4315,
+          "bm25": 11.815,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3754,
+          "bm25": 11.658,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3619,
+          "bm25": 11.504,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3719,
+          "bm25": 7.779,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.4074,
+          "bm25": 4.493,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.3543,
+          "bm25": 10.078,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3569,
+          "bm25": 5.484,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3689,
+          "bm25": 2.308,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3088,
+          "bm25": 3.245,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.337,
+          "bm25": 2.168,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.499,
+          "bm25": 34.59,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "Metabase",
+            "báo cáo trực quan"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5129,
+          "bm25": 4.372,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.4677,
+          "bm25": 8.458,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3973,
+          "bm25": 14.123,
+          "rrf": 0.0315,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "matched_lines": [
+            "- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)"
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.365,
+          "bm25": 16.847,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.3034,
+          "bm25": 5.708,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3895,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3641,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3358,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3229,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3227,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.318,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2971,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2528,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5388,
+          "bm25": 40.366,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5017,
+          "bm25": 21.35,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4986,
+          "bm25": 16.861,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.45,
+          "bm25": 8.974,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4169,
+          "bm25": 8.462,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3928,
+          "bm25": 11.825,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4031,
+          "bm25": 6.175,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3857,
+          "bm25": 8.458,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.3919,
+          "bm25": 5.266,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3397,
+          "bm25": 5.193,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3228,
+          "bm25": 3.772,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.4151,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3425,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2924,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4358,
+          "bm25": 5.327,
+          "rrf": 0.03226,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4726,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "matched_lines": [
+            "- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.3349,
+          "bm25": 5.575,
+          "rrf": 0.03089,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.4121,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3841,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.3783,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3537,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3534,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3509,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3322,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3241,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3162,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2733,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2626,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.5152,
+          "bm25": 27.877,
+          "rrf": 0.03279,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4789,
+          "bm25": 7.546,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4727,
+          "bm25": 5.929,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4717,
+          "bm25": 5.929,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5085,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+            "- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3976,
+          "bm25": 12.531,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4006,
+          "bm25": 9.694,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4048,
+          "bm25": 8.942,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4386,
+          "bm25": 5.59,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.3887,
+          "bm25": 0.966,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2962,
+          "bm25": 1.886,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.4229,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4184,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3162,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1bdeb56ed640",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:2",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4871,
+          "bm25": 41.749,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:6",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "dense_sim": 0.4345,
+          "bm25": 24.597,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:skills:0",
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4809,
+          "bm25": 2.343,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "matched_lines": [
+            "- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+          ]
+        },
+        {
+          "parent": "cv_1bdeb56ed640:skills#0",
+          "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:1",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "dense_sim": 0.4241,
+          "bm25": 17.808,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:8",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4294,
+          "bm25": 11.033,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:3",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4347,
+          "bm25": 6.52,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:7",
+          "parent": "cv_1bdeb56ed640:experience#2",
+          "text": "Kinh nghiệm: Nhân viên phục vụ - Nhà hàng Biển Đông (2024 – 2025)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3886,
+          "bm25": 10.54,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:0",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3937,
+          "bm25": 6.927,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:4",
+          "parent": "cv_1bdeb56ed640:experience#0",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3828,
+          "bm25": 8.721,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:activity:0",
+          "parent": "cv_1bdeb56ed640:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3326,
+          "bm25": 3.245,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:experience:5",
+          "parent": "cv_1bdeb56ed640:experience#1",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3418,
+          "bm25": 2.613,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:summary:0",
+          "parent": "cv_1bdeb56ed640:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3111,
+          "bm25": 1.234,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:certification:0",
+          "parent": "cv_1bdeb56ed640:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3591,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1bdeb56ed640:education:0",
+          "parent": "cv_1bdeb56ed640:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3018,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_1bdeb56ed640",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 51.67,
+    "system_decision": "review",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "DA1"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_disagrees"
+        ],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng liên quan đến SQL mà không có bằng chứng cụ thể về việc viết truy vấn hay thiết kế bảng.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1568,
+            "output_tokens": 173,
+            "seconds": 3.28
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.28,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "thiết kế database"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng thiết kế database, điều này đáp ứng yêu cầu của mức 3 về thiết kế bảng.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có đề cập đến công cụ n8n, nhưng không có thông tin nào về việc dựng luồng tự động hoặc pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1590,
+            "output_tokens": 172,
+            "seconds": 2.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê tên công cụ n8n mà không có thông tin về việc dựng luồng tự động hoặc pipeline ETL, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng không đủ điều kiện cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1646,
+            "output_tokens": 138,
+            "seconds": 2.33
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.33,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:experience#1",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+              "matched_lines": [
+                "- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có nhắc đến REST API và có ví dụ cụ thể về việc gọi API để lấy dữ liệu, nhưng không có thông tin về tích hợp nhiều API, xử lý xác thực, phân trang hay lỗi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên chứng chỉ liên quan đến phân tích dữ liệu mà không có bằng chứng cụ thể về việc xử lý dữ liệu lớn hay sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1664,
+            "output_tokens": 149,
+            "seconds": 2.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Google Data Analytics Professional Certificate (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)"
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có bất kỳ thông tin nào về việc sử dụng BigQuery hoặc công cụ xử lý dữ liệu khác, cũng như không có mô tả về việc làm sạch hay xử lý dữ liệu cụ thể nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Metabase"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc làm báo cáo trực quan trên Metabase, nhưng chưa có thông tin về nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1829,
+            "output_tokens": 151,
+            "seconds": 2.7
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Metabase"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Metabase"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:experience#1",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+              "matched_lines": [
+                "- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Microsoft Excel Expert (MOS)"
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:experience#0",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 và mức 1, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1801,
+            "output_tokens": 152,
+            "seconds": 2.65
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.65,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:experience#0",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình Python, có viết script xử lý dữ liệu nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1637,
+            "output_tokens": 181,
+            "seconds": 3.05
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.05,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:experience#1",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+              "matched_lines": [
+                "- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn liên quan đến quản trị doanh nghiệp và thực hiện đồ án, nhưng chưa có kinh nghiệm làm việc với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1774,
+            "output_tokens": 211,
+            "seconds": 3.07
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+                },
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:experience#0",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+                "- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về giao tiếp tốt và trình bày báo cáo, nhưng không có thông tin về việc thường xuyên trình bày cho quản lý hoặc khách hàng.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1816,
+            "output_tokens": 182,
+            "seconds": 2.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                },
+                {
+                  "source": 2,
+                  "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1bdeb56ed640:experience#0",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:experience#1",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+              "matched_lines": [
+                "- Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách."
+              ]
+            },
+            {
+              "parent": "cv_1bdeb56ed640:skills#0",
+              "text": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 4,
+      "input_tokens": 21793,
+      "output_tokens": 2118
+    },
+    "parallel": 8,
+    "sequential_seconds": 25.64,
+    "seconds": 5.05,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 2,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6468,
+        "output_tokens": 609
+      },
+      "seconds": 1.94
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.51,
+      "reference": "trung bình 59 hồ sơ đã chấm",
+      "total": 51.67,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.2,
+          "evidence": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.97,
+          "evidence": "Kỹ năng: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.49,
+          "evidence": "Google Data Analytics Professional Certificate (Coursera)",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.46,
+          "evidence": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.24,
+          "evidence": "Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.13,
+          "evidence": "Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.",
+          "missing_for_next": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.05,
+          "evidence": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng bán lẻ.",
+          "missing_for_next": "Không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.59,
+          "evidence": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.34,
+          "evidence": "Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 51.67 so với hồ sơ tham chiếu 55.51 (trung bình 59 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.5 (\"Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ p\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.2 (\"Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"); DA5 Báo cáo và dashboard +1.1 (\"Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA2 Tích hợp và tự động hóa luồng dữ liệu -3.0 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.5 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA4, DA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 51.67/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): DA1 [reviewer_disagrees]\nReviewer (gpt-4o) chấm DA1 mức 3, Assessor mức 1: CV có đề cập đến kỹ năng thiết kế database, điều này đáp ứng yêu cầu của mức 3 về thiết kế bảng.\nReviewer (gpt-4o) chấm DA4 mức 0, Assessor mức 1: CV không có bất kỳ thông tin nào về việc sử dụng BigQuery hoặc công cụ xử lý dữ liệu khác, cũng như không có mô tả về vi\n+ Làm việc với API: \"Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\"\n+ Báo cáo và dashboard: \"Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.\"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Xử lý dữ liệu lớn và kho dữ liệu đám mây (ghi chú Assessor: Làm sạch, xử lý một bộ dữ liệu cụ thể)\n\nGiải thích: điểm 51.67 so với hồ sơ tham chiếu 55.51 (trung bình 59 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.5 (\"Gọi API Shopee bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ p\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.2 (\"Phỏng vấn 8 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"); DA5 Báo cáo và dashboard +1.1 (\"Làm báo cáo trực quan trên Metabase về hành vi mua hàng của khách nhà sách.\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA2 Tích hợp và tự động hóa luồng dữ liệu -3.0 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.5 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA4, DA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 17.61,
+      "reused": true,
+      "llm_calls": 0
+    },
+    {
+      "node": "index",
+      "seconds": 0.03,
+      "reused": true,
+      "chunks": 14,
+      "embedding_tokens": 0
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.59,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.05,
+      "llm_calls": 9,
+      "input_tokens": 15325,
+      "output_tokens": 1509,
+      "decision": "review",
+      "total": 51.67,
+      "sequential_seconds": 25.64
+    },
+    {
+      "node": "review",
+      "seconds": 1.94,
+      "llm_calls": 4,
+      "input_tokens": 6468,
+      "output_tokens": 609,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 2,
+      "decision_before": "review",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.85,
+      "llm_calls": 0,
+      "reference": "trung bình 59 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 26.48
+}

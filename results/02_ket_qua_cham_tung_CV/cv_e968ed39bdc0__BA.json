@@ -1,0 +1,2430 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_e968ed39bdc0.pdf",
+  "cv_id": "cv_e968ed39bdc0",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_e968ed39bdc0.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2136,
+      "output_tokens": 314,
+      "total_tokens": 2450,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.39,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Seeking a business analysis internship to learn how to work with real clients.",
+      "education": [
+        {
+          "school": "Duy Tan University",
+          "major": "English Language",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Blue Sea Travel JSC",
+          "title": "Part-time Operations Assistant",
+          "start": "04/2026",
+          "end": "present",
+          "description": "- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages."
+        },
+        {
+          "organization": null,
+          "title": "Course project: hotel management system",
+          "start": "2025",
+          "end": null,
+          "description": "- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.\n- Split tasks and tracked progress for a 4-member team."
+        },
+        {
+          "organization": "Da Nang Student News",
+          "title": "Content collaborator",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Attended weekly team meetings and updated task progress."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Requirements analysis (BA)",
+        "Draw.io",
+        "BPMN",
+        "Documentation",
+        "Excel",
+        "Google Sheets",
+        "Problem solving",
+        "Good communication",
+        "Eager to learn",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate (Coursera)"
+      ],
+      "activities": [
+        "Member of Soft Skills Club (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.571,
+          "bm25": 25.098,
+          "rrf": 0.03227,
+          "synonyms": [
+            "requirements analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.527,
+          "bm25": 25.318,
+          "rrf": 0.03226,
+          "synonyms": [
+            "business analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.4553,
+          "bm25": 13.983,
+          "rrf": 0.0315,
+          "synonyms": [
+            "use case"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "matched_lines": [
+            "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients."
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Wrote the use case specification for the payment module of the course project."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.4499,
+          "bm25": 28.613,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4127,
+          "bm25": 2.422,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3845,
+          "bm25": 5.131,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3949,
+          "bm25": 4.251,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3681,
+          "bm25": 2.422,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3957,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.3772,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.3206,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.292,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5687,
+          "bm25": 10.143,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.4314,
+          "bm25": 31.998,
+          "rrf": 0.03252,
+          "synonyms": [
+            "workflow"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.3884,
+          "bm25": 4.452,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.362,
+          "bm25": 7.518,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3267,
+          "bm25": 2.859,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3602,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3577,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3554,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3265,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.3245,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.2996,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.2814,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4768,
+          "bm25": 10.516,
+          "rrf": 0.03252,
+          "synonyms": [
+            "documentation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.4206,
+          "bm25": 9.218,
+          "rrf": 0.03175,
+          "synonyms": [
+            "specification"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Wrote the use case specification for the payment module of the course project."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.4262,
+          "bm25": 6.288,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.3733,
+          "bm25": 12.963,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3947,
+          "bm25": 2.369,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.2818,
+          "bm25": 7.129,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3295,
+          "bm25": 2.859,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3857,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3756,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3374,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.3348,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.2777,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5238,
+          "bm25": 22.484,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.4524,
+          "bm25": 16.235,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.4174,
+          "bm25": 7.31,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.3912,
+          "bm25": 4.452,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3643,
+          "bm25": 2.369,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3477,
+          "bm25": 2.859,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3869,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.356,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3436,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.3268,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.3201,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3083,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4196,
+          "bm25": 15.774,
+          "rrf": 0.03252,
+          "synonyms": [
+            "problem solving"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3435,
+          "bm25": 18.595,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3961,
+          "bm25": 5.953,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3526,
+          "bm25": 3.051,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.3158,
+          "bm25": 10.319,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.3194,
+          "bm25": 4.452,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.3188,
+          "bm25": 5.863,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.3147,
+          "bm25": 7.687,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2791,
+          "bm25": 2.859,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3513,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3177,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.295,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.4515,
+          "bm25": 17.644,
+          "rrf": 0.03252,
+          "synonyms": [
+            "customer"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4571,
+          "bm25": 4.064,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Managed the fanpage and replied to customer messages."
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.4029,
+          "bm25": 4.452,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.403,
+          "bm25": 3.944,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3924,
+          "bm25": 4.251,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.3864,
+          "bm25": 10.405,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3899,
+          "bm25": 2.422,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3609,
+          "bm25": 2.422,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3904,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.3395,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3387,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.3071,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_e968ed39bdc0",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:certification:0",
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.5878,
+          "bm25": 37.562,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ",
+            "Google Data Analytics",
+            "certificate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:skills:0",
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5085,
+          "bm25": 2.36,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_e968ed39bdc0:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_e968ed39bdc0:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_e968ed39bdc0:education:0",
+          "parent": "cv_e968ed39bdc0:education#0",
+          "text": "Học vấn: English Language (2022 – 2026)",
+          "dense_sim": 0.4038,
+          "bm25": 8.402,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:1",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Wrote the use case specification for the payment module of the course project.",
+          "dense_sim": 0.4204,
+          "bm25": 7.927,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:5",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3909,
+          "bm25": 4.088,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:activity:0",
+          "parent": "cv_e968ed39bdc0:activity#0",
+          "text": "Hoạt động: Member of Soft Skills Club (2023 - 2025)",
+          "dense_sim": 0.3775,
+          "bm25": 6.625,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:0",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "dense_sim": 0.3693,
+          "bm25": 5.825,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:4",
+          "parent": "cv_e968ed39bdc0:experience#1",
+          "text": "Kinh nghiệm: Course project: hotel management system (2025 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a clinic website.",
+          "dense_sim": 0.364,
+          "bm25": 3.682,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:3",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3405,
+          "bm25": 2.859,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:summary:0",
+          "parent": "cv_e968ed39bdc0:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.3951,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:6",
+          "parent": "cv_e968ed39bdc0:experience#2",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2024 – 2025)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3879,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_e968ed39bdc0:experience:2",
+          "parent": "cv_e968ed39bdc0:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3791,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_e968ed39bdc0",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 65.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA)"
+            },
+            {
+              "source": 3,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "reasoning": "CV có nhắc đến phân tích yêu cầu và đã viết tài liệu cho một dự án, nhưng chưa có bằng chứng về nhiều dự án hoặc làm việc với khách hàng thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1726,
+            "output_tokens": 161,
+            "seconds": 4.98
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Requirements analysis (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Wrote the use case specification for the payment module of the course project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA)"
+            },
+            {
+              "source": 3,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.98,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:summary#0",
+              "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+              "matched_lines": [
+                "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients."
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Wrote the use case specification for the payment module of the course project."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            },
+            {
+              "source": 3,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Requirements analysis (BA)' và viết use case cho một dự án, nhưng không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật và có sản phẩm đầu ra.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            },
+            {
+              "source": 2,
+              "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse)"
+            },
+            {
+              "source": 2,
+              "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức. Mức 1 có công cụ vẽ quy trình, mức 2 có quy trình nghiệp vụ cụ thể, mức 3 có quy trình liên phòng ban và workflow chạy thật.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1668,
+            "output_tokens": 171,
+            "seconds": 4.72
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            },
+            {
+              "source": 2,
+              "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse)"
+            },
+            {
+              "source": 2,
+              "text": "Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            },
+            {
+              "source": 2,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc viết tài liệu cụ thể nhưng chưa có bằng chứng về việc bộ tài liệu đó được sử dụng để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1684,
+            "output_tokens": 149,
+            "seconds": 4.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote the use case specification for the payment module of the course project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote the use case specification for the payment module of the course project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            },
+            {
+              "source": 2,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.52,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Wrote the use case specification for the payment module of the course project."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Documentation"
+            },
+            {
+              "source": 2,
+              "text": "Wrote the use case specification for the payment module of the course project."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc viết tài liệu và cụ thể là viết đặc tả trường hợp sử dụng, nhưng không có bằng chứng về việc tạo ra bộ tài liệu theo chuẩn và sử dụng thực tế để bàn giao hoặc đào tạo.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1589,
+            "output_tokens": 145,
+            "seconds": 4.09
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.09,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao, SQL hay phân tích dữ liệu để đưa ra kết luận hoặc khuyến nghị.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng 'Problem solving' mà không có bằng chứng cụ thể nào về việc đề xuất cải tiến quy trình hay giải quyết vấn đề cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1569,
+            "output_tokens": 132,
+            "seconds": 3.83
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Problem solving"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.83,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            },
+            {
+              "source": 1,
+              "text": "Managed the fanpage and replied to customer messages."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng không đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1661,
+            "output_tokens": 122,
+            "seconds": 1.35
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Managed the fanpage and replied to customer messages."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            },
+            {
+              "source": 1,
+              "text": "Managed the fanpage and replied to customer messages."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 1.35,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2026 – present)\n- Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.\n- Wrote the use case specification for the payment module of the course project.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Managed the fanpage and replied to customer messages."
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:education#0",
+              "text": "Học vấn: English Language (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_e968ed39bdc0:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 với chứng chỉ Google Data Analytics Professional Certificate và có câu tự nhận 'Eager to learn' cho mức 1, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1585,
+            "output_tokens": 146,
+            "seconds": 4.34
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Eager to learn"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Google Data Analytics Professional Certificate (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.34,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_e968ed39bdc0:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_e968ed39bdc0:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 3,
+      "input_tokens": 16481,
+      "output_tokens": 1516
+    },
+    "parallel": 8,
+    "sequential_seconds": 27.83,
+    "seconds": 4.98,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4999,
+        "output_tokens": 490
+      },
+      "seconds": 2.04
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 59.07,
+      "reference": "trung bình 27 hồ sơ đã chấm",
+      "total": 65.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.15,
+          "evidence": "Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark Approval.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.58,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.48,
+          "evidence": "Managed the fanpage and replied to customer messages.",
+          "missing_for_next": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.17,
+          "evidence": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 0.74,
+          "evidence": "Wrote the use case specification for the payment module of the course project.",
+          "missing_for_next": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.49,
+          "evidence": "Problem solving",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.49,
+          "evidence": "Google Data Analytics Professional Certificate (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.31,
+          "evidence": "Wrote the use case specification for the payment module of the course project.",
+          "missing_for_next": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)",
+          "method": "llm",
+          "reviewed": true
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 1,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 1,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 65.0 so với hồ sơ tham chiếu 59.07 (trung bình 27 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +8.2 (\"Designed a cross-department purchase approval process (sales, accounting, wareho\"); BA6 Làm việc với khách hàng và xử lý phản hồi +1.5 (\"Managed the fanpage and replied to customer messages.\"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +0.7 (\"Wrote the use case specification for the payment module of the course project.\")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -3.6 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.2; BA5 Cải tiến quy trình, giải quyết vấn đề -0.5 (còn thiếu: Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: BA4, BA3, BA1"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 65.0/100 (rubric 0.1.3-draft)\n+ Mô hình hóa quy trình, xây dựng workflow: \"Designed a cross-department purchase approval process (sales, accounting, warehouse) and built the live workflow on Lark\"\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Wrote the use case specification for the payment module of the course project.\"\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Wrote the use case specification for the payment module of the course project.\"\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n- Ngành học phù hợp (ghi chú Assessor: )\n- Cải tiến quy trình, giải quyết vấn đề (ghi chú Assessor: Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể)\n\nGiải thích: điểm 65.0 so với hồ sơ tham chiếu 59.07 (trung bình 27 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +8.2 (\"Designed a cross-department purchase approval process (sales, accounting, wareho\"); BA6 Làm việc với khách hàng và xử lý phản hồi +1.5 (\"Managed the fanpage and replied to customer messages.\"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +0.7 (\"Wrote the use case specification for the payment module of the course project.\")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -3.6 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.2; BA5 Cải tiến quy trình, giải quyết vấn đề -0.5 (còn thiếu: Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: BA4, BA3, BA1"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 6.23,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2136,
+      "output_tokens": 314
+    },
+    {
+      "node": "index",
+      "seconds": 0.47,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 379
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.17,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 4.98,
+      "llm_calls": 7,
+      "input_tokens": 11482,
+      "output_tokens": 1026,
+      "decision": "review",
+      "total": 65.0,
+      "sequential_seconds": 27.83
+    },
+    {
+      "node": "review",
+      "seconds": 2.04,
+      "llm_calls": 3,
+      "input_tokens": 4999,
+      "output_tokens": 490,
+      "reviewed": [
+        "BA1",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 3,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 27 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 13.92
+}

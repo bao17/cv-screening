@@ -1,0 +1,2589 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7a3f186ad949.pdf",
+  "cv_id": "cv_7a3f186ad949",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7a3f186ad949.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2311,
+      "output_tokens": 457,
+      "total_tokens": 2768,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.21,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Marketing",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Cộng tác viên BA",
+          "start": "02/2026",
+          "end": "nay",
+          "description": "- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý mỹ phẩm",
+          "start": "2025",
+          "end": null,
+          "description": "- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2025",
+          "end": "2026",
+          "description": "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+        },
+        {
+          "organization": "Trung tâm Gia sư Hòa Khánh",
+          "title": "Gia sư Toán",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Chứng chỉ tin học văn phòng MOS Word"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.5868,
+          "bm25": 32.845,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Business Analyst"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.4546,
+          "bm25": 31.985,
+          "rrf": 0.03151,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4839,
+          "bm25": 7.252,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.444,
+          "bm25": 12.58,
+          "rrf": 0.03102,
+          "synonyms": [
+            "use case"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4941,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "matched_lines": [
+            "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4355,
+          "bm25": 3.493,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.4056,
+          "bm25": 5.9,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3946,
+          "bm25": 0.56,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.4609,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4144,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4119,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3628,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3097,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5847,
+          "bm25": 10.71,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.5226,
+          "bm25": 21.638,
+          "rrf": 0.03252,
+          "synonyms": [
+            "workflow"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.4524,
+          "bm25": 5.586,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3935,
+          "bm25": 1.898,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.3846,
+          "bm25": 1.582,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3755,
+          "bm25": 1.831,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3438,
+          "bm25": 8.52,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3475,
+          "bm25": 1.657,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.438,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3841,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3677,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3647,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3313,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3296,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.5345,
+          "bm25": 10.892,
+          "rrf": 0.03252,
+          "synonyms": [
+            "SOP"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.4088,
+          "bm25": 27.41,
+          "rrf": 0.03132,
+          "synonyms": [
+            "đặc tả",
+            "specification"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4754,
+          "bm25": 2.842,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "matched_lines": [
+            "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4265,
+          "bm25": 4.979,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.409,
+          "bm25": 2.893,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3874,
+          "bm25": 4.543,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3499,
+          "bm25": 8.092,
+          "rrf": 0.02957,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.365,
+          "bm25": 4.956,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.3854,
+          "bm25": 3.758,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4431,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.4322,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3747,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3563,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3015,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5282,
+          "bm25": 24.231,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.4507,
+          "bm25": 3.32,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4311,
+          "bm25": 4.606,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3939,
+          "bm25": 3.857,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.3819,
+          "bm25": 3.494,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3867,
+          "bm25": 3.087,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.3915,
+          "bm25": 0.993,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.3589,
+          "bm25": 2.517,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.328,
+          "bm25": 1.764,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4312,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3959,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.345,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3375,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.2977,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.4368,
+          "bm25": 13.217,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.4147,
+          "bm25": 10.782,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4135,
+          "bm25": 9.7,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.4041,
+          "bm25": 1.347,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3917,
+          "bm25": 2.602,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3735,
+          "bm25": 8.191,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3325,
+          "bm25": 5.868,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4351,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.3883,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3776,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3643,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3615,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3104,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.2995,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.4837,
+          "bm25": 20.722,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4652,
+          "bm25": 14.503,
+          "rrf": 0.03175,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4601,
+          "bm25": 8.141,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3813,
+          "bm25": 15.433,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.3745,
+          "bm25": 20.383,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3897,
+          "bm25": 1.56,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3611,
+          "bm25": 8.286,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.304,
+          "bm25": 1.533,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.4301,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3779,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3774,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3541,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3508,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3421,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_7a3f186ad949",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_7a3f186ad949:skills:0",
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4707,
+          "bm25": 10.282,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:certification:0",
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3416,
+          "bm25": 30.6,
+          "rrf": 0.03009,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:1",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.455,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7a3f186ad949:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "matched_lines": [
+            "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+          ]
+        },
+        {
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:2",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4397,
+          "bm25": 6.712,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:education:0",
+          "parent": "cv_7a3f186ad949:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3971,
+          "bm25": 8.897,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:8",
+          "parent": "cv_7a3f186ad949:experience#3",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4043,
+          "bm25": 6.832,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:4",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "dense_sim": 0.4145,
+          "bm25": 5.759,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:6",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3876,
+          "bm25": 8.232,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:5",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3703,
+          "bm25": 6.666,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:7",
+          "parent": "cv_7a3f186ad949:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3679,
+          "bm25": 1.634,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:3",
+          "parent": "cv_7a3f186ad949:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.341,
+          "bm25": 6.033,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:experience:0",
+          "parent": "cv_7a3f186ad949:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "dense_sim": 0.4039,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:summary:0",
+          "parent": "cv_7a3f186ad949:summary#0",
+          "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "dense_sim": 0.3913,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7a3f186ad949:activity:0",
+          "parent": "cv_7a3f186ad949:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.367,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_7a3f186ad949",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 50.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1910,
+            "output_tokens": 167,
+            "seconds": 2.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:summary#0",
+              "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý mỹ phẩm (2025 – ?)\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+              "matched_lines": [
+                "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục."
+            }
+          ],
+          "reasoning": "Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc thực hiện nhiều dự án hoặc làm với khách hàng thật và có sản phẩm đầu ra như BRD, SRS, backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1720,
+            "output_tokens": 168,
+            "seconds": 2.59
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.59,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:summary#0",
+              "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng."
+            }
+          ],
+          "reasoning": "Ứng viên đã liệt kê các công cụ vẽ quy trình, đã vẽ một quy trình cụ thể và quy trình này đang được sử dụng thực tế, đáp ứng đủ điều kiện của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1722,
+            "output_tokens": 141,
+            "seconds": 2.16
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu phải theo chuẩn, dùng thật để bàn giao hoặc đào tạo."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Viết tài liệu\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Viết tài liệu\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 2.16,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+              "matched_lines": [
+                "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 2,
+              "text": "Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 2,
+              "text": "Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            }
+          ],
+          "reasoning": "Ứng viên đã soạn bộ 12 SOP theo mẫu chuẩn của công ty và dùng để đào tạo nhân viên mới, đáp ứng yêu cầu của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV chỉ nêu được kỹ năng sử dụng Excel và Google Sheets, không có bằng chứng cho các kỹ năng nâng cao hoặc phân tích dữ liệu.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1577,
+            "output_tokens": 137,
+            "seconds": 2.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:summary#0",
+              "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets mà không có thông tin về việc sử dụng Excel nâng cao, SQL hay phân tích dữ liệu để đưa ra kết luận hoặc khuyến nghị.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện mong muốn trở thành Business Analyst và có kỹ năng giao tiếp tốt, nhưng không có bằng chứng về việc làm việc với khách hàng hoặc xử lý phản hồi.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1687,
+            "output_tokens": 154,
+            "seconds": 2.34
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm việc với khách hàng hoặc người dùng trong một dự án."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.34,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:summary#0",
+              "text": "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển."
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:education#0",
+              "text": "Học vấn: Marketing (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_7a3f186ad949:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 nhưng không đủ cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1697,
+            "output_tokens": 115,
+            "seconds": 2.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7a3f186ad949:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+              "matched_lines": [
+                "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+              ]
+            },
+            {
+              "parent": "cv_7a3f186ad949:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Logistics Tiên Sa (02/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 6,
+      "review_calls": 4,
+      "input_tokens": 17242,
+      "output_tokens": 1718
+    },
+    "parallel": 8,
+    "sequential_seconds": 13.67,
+    "seconds": 2.6,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 2,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6929,
+        "output_tokens": 836
+      },
+      "seconds": 1.87
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 44.44,
+      "reference": "trung bình 6 hồ sơ đã chấm",
+      "total": 50.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 6.94,
+          "evidence": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.",
+          "missing_for_next": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog).",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -6.67,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 5.56,
+          "evidence": "Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.",
+          "missing_for_next": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 5.0,
+          "evidence": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "missing_for_next": "Bộ tài liệu phải theo chuẩn, dùng thật để bàn giao hoặc đào tạo.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.89,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.67,
+          "evidence": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": 0.56,
+          "evidence": "Mong muốn trở thành Business Analyst, cầu nối giữa người dùng và đội phát triển.",
+          "missing_for_next": "Làm việc với khách hàng hoặc người dùng trong một dự án.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.28,
+          "evidence": "Ham học hỏi",
+          "missing_for_next": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 50.0 so với hồ sơ tham chiếu 44.44 (trung bình 6 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +6.9 (\"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nh\"); BA2 Mô hình hóa quy trình, xây dựng workflow +5.6 (\"Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Bi\"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +5.0 (\"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để\")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -6.7 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA5 Cải tiến quy trình, giải quyết vấn đề -3.9; BA7 Ngành học phù hợp -1.7\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 2 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA4, BA2, BA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 50.0/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm BA2 mức 3, Assessor mức 2: Ứng viên đã liệt kê các công cụ vẽ quy trình, đã vẽ một quy trình cụ thể và quy trình này đang được sử dụng thực tế, đáp\nReviewer (gpt-4o) chấm BA3 mức 3, Assessor mức 2: Ứng viên đã soạn bộ 12 SOP theo mẫu chuẩn của công ty và dùng để đào tạo nhân viên mới, đáp ứng yêu cầu của mức 3.\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website giáo dục.\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Biển Xanh, đang được 45 nhân viên sử dụng.\"\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\"\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n- Ngành học phù hợp (ghi chú Assessor: )\n- Cải tiến quy trình, giải quyết vấn đề (ghi chú Assessor: )\n\nGiải thích: điểm 50.0 so với hồ sơ tham chiếu 44.44 (trung bình 6 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +6.9 (\"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nh\"); BA2 Mô hình hóa quy trình, xây dựng workflow +5.6 (\"Dựng workflow phê duyệt đề xuất trên Make và Lark Base cho Công ty CP Du lịch Bi\"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +5.0 (\"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để\")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -6.7 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA5 Cải tiến quy trình, giải quyết vấn đề -3.9; BA7 Ngành học phù hợp -1.7\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 2 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA4, BA2, BA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 7.47,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2311,
+      "output_tokens": 457
+    },
+    {
+      "node": "index",
+      "seconds": 0.79,
+      "reused": false,
+      "chunks": 14,
+      "embedding_tokens": 726
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.27,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 2.6,
+      "llm_calls": 6,
+      "input_tokens": 10313,
+      "output_tokens": 882,
+      "decision": "review",
+      "total": 50.0,
+      "sequential_seconds": 13.67
+    },
+    {
+      "node": "review",
+      "seconds": 1.87,
+      "llm_calls": 4,
+      "input_tokens": 6929,
+      "output_tokens": 836,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 2,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.01,
+      "llm_calls": 0,
+      "reference": "trung bình 6 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 13.03
+}

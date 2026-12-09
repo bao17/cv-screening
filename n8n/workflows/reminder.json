@@ -1,0 +1,135 @@
+{
+  "name": "Nhắc HR: hồ sơ đang chờ duyệt (9h, 14h ngày làm việc)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9,14 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "1396ac0d-f54d-4627-910c-c0977d32a887",
+      "name": "9h và 14h ngày làm việc",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_HO_SO"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'or', conditions: [{ field_name: 'Trạng thái', operator: 'is', value: ['Chờ duyệt'] }, { field_name: 'Trạng thái', operator: 'is', value: ['Cần HR quyết định'] }, { field_name: 'Trạng thái', operator: 'is', value: ['Cần xem tay'] }] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 100
+      },
+      "id": "caf5dcab-4bb5-4250-9d2b-a00ca26e3fc5",
+      "name": "Lark: hồ sơ chờ HR",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Hồ sơ còn chờ HR, cũ nhất lên đầu; mỗi hồ sơ kèm nút duyệt của đúng bước đang chờ (ghi ở cột \"Bước chờ\",\n// \"Link duyệt\" lúc gửi thẻ duyệt), để HR duyệt ngay trên thẻ nhắc, không phải tìm lại thẻ cũ trong tin nhắn.\nconst text = v => Array.isArray(v) ? v.map(x => (x && x.text) || x).join('') : (v == null ? '' : String(v));\nconst url = v => (v && typeof v === 'object' && !Array.isArray(v)) ? (v.link || '') : text(v);\nconst now = Date.now(), H = 24, MAX = 8;\nconst rows = ($json.items || []).map(it => {\n  const f = it.fields || {};\n  const hours = f['Ngày nộp'] ? Math.floor((now - Number(f['Ngày nộp'])) / 3600000) : 0;\n  return { name: text(f['Ứng viên']) || text(f['Mã hồ sơ']), job: text(f['Vị trí']), status: text(f['Trạng thái']),\n           total: f['Tổng điểm'], hours, stage: text(f['Bước chờ']), link: url(f['Link duyệt']) };\n}).sort((a, b) => b.hours - a.hours);\nif (!rows.length) return [];\nconst late = rows.filter(r => r.hours >= H).length;\nconst q = (u, v) => u + (u.includes('?') ? '&' : '?') + 'approved=' + v;\nconst btn = (label, type, u) => ({ tag: 'column', width: 'auto', elements: [{ tag: 'button',\n  text: { tag: 'plain_text', content: label }, type, size: 'small', behaviors: [{ type: 'open_url', default_url: u }] }] });\nconst buttons = r => {\n  if (!r.link) return null;\n  const cols = r.stage === 'Chọn kết quả' ? [btn('Mời phỏng vấn', 'primary_filled', q(r.link, 'true')), btn('Từ chối', 'danger_filled', q(r.link, 'false'))]\n    : r.stage === 'Duyệt thư mời' ? [btn('Duyệt thư mời', 'primary_filled', r.link)]\n    : r.stage === 'Duyệt thư từ chối' ? [btn('Gửi thư từ chối', 'primary_filled', q(r.link, 'true')), btn('Không gửi', 'default', q(r.link, 'false'))]\n    : [];\n  return cols.length ? { tag: 'column_set', columns: cols } : null;\n};\nconst line = r => `${r.hours >= H ? '⏰ ' : ''}**${r.name}** · ${r.job} · ${r.status}`\n  + (r.total != null && r.total !== '' ? ` · ${r.total} điểm` : '') + ` · chờ ${r.hours < 24 ? r.hours + ' giờ' : Math.floor(r.hours / 24) + ' ngày'}`;\nconst md = `Có **${rows.length} hồ sơ** đang chờ bạn xử lý` + (late ? `, trong đó **${late} hồ sơ chờ quá ${H} giờ** (⏰)` : '') + '.';\nconst elements = [{ tag: 'markdown', content: md }];\nfor (const r of rows.slice(0, MAX)) {\n  elements.push({ tag: 'hr' }, { tag: 'markdown', content: line(r) });\n  const b = buttons(r);\n  if (b) elements.push(b);\n}\nif (rows.length > MAX) elements.push({ tag: 'markdown', content: `… và ${rows.length - MAX} hồ sơ khác (xem trên Base).` });\nreturn [{ json: { md, count: rows.length, late, elements } }];"
+      },
+      "id": "507aec1e-cc91-4440-adbd-abc6878c37fc",
+      "name": "Danh sách cần nhắc",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "interactive",
+        "content": "={{ JSON.stringify({ schema: '2.0', config: { update_multi: true }, header: { template: $json.late ? 'red' : 'orange', title: { tag: 'plain_text', content: 'Nhắc việc: ' + $json.count + ' hồ sơ đang chờ HR' } }, body: { elements: $json.elements.concat([ { tag: 'hr' }, { tag: 'button', text: { tag: 'plain_text', content: 'Xem hồ sơ chờ trên Base' }, type: 'default', behaviors: [{ type: 'open_url', default_url: 'https://LARK_TEN_MIEN/base/LARK_APP_TOKEN?table=LARK_TABLE_HO_SO&view=LARK_VIEW_CHO_HR' }] } ]) } }) }}",
+        "options": {}
+      },
+      "id": "a1f87eb4-f298-4708-841e-8d5ded0c0096",
+      "name": "Lark: nhắc HR",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "9h và 14h ngày làm việc": {
+      "main": [
+        [
+          {
+            "node": "Lark: hồ sơ chờ HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: hồ sơ chờ HR": {
+      "main": [
+        [
+          {
+            "node": "Danh sách cần nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Danh sách cần nhắc": {
+      "main": [
+        [
+          {
+            "node": "Lark: nhắc HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

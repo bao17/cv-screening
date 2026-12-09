@@ -1,0 +1,21 @@
+services:
+  n8n:
+    image: n8nio/n8n:2.43.7  # ghim bản đã chạy thật (node Lark cộng đồng thử trên bản này)
+    container_name: cv-screening-n8n
+    restart: unless-stopped
+    ports:
+      # Chỉ mở trên máy này, không lộ ra mạng LAN
+      - "127.0.0.1:5678:5678"
+    environment:
+      - GENERIC_TIMEZONE=Asia/Ho_Chi_Minh
+      - TZ=Asia/Ho_Chi_Minh
+    volumes:
+      - n8n_data:/home/node/.n8n
+      # Thư mục để export/import workflow JSON (đưa vào phụ lục)
+      - ./n8n/workflows:/workflows
+    # Từ trong n8n, gọi API Python trên máy bằng http://host.docker.internal:8000
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  n8n_data:

@@ -1,0 +1,2486 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_d211bc1e5ae3.pdf",
+  "cv_id": "cv_d211bc1e5ae3",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_d211bc1e5ae3.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4634,
+      "output_tokens": 845,
+      "total_tokens": 5479,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 13.87,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Gia sư Toán'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Thương mại điện tử",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Thực tập sinh Phân tích nghiệp vụ",
+          "start": "01/2026",
+          "end": "nay",
+          "description": "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+        },
+        {
+          "organization": "Trung tâm Gia sư Hòa Khánh",
+          "title": "Gia sư Toán",
+          "start": "2024",
+          "end": "2025",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý mỹ phẩm",
+          "role": null,
+          "description": "- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Giao tiếp tốt",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "SQL for Data Analysis (Coursera)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.5665,
+          "bm25": 38.676,
+          "rrf": 0.03252,
+          "synonyms": [
+            "yêu cầu",
+            "BRD",
+            "SRS"
+          ],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5668,
+          "bm25": 22.691,
+          "rrf": 0.03202,
+          "synonyms": [
+            "user story"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.5471,
+          "bm25": 29.485,
+          "rrf": 0.032,
+          "synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.5404,
+          "bm25": 23.049,
+          "rrf": 0.0315,
+          "synonyms": [
+            "SRS"
+          ],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4903,
+          "bm25": 17.581,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "matched_lines": [
+            "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+            "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+            "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.4745,
+          "bm25": 21.938,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.4358,
+          "bm25": 12.564,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4305,
+          "bm25": 8.784,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3248,
+          "bm25": 9.078,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3865,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2968,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2932,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5742,
+          "bm25": 12.22,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4897,
+          "bm25": 23.108,
+          "rrf": 0.03252,
+          "synonyms": [
+            "workflow"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "matched_lines": [
+            "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.358,
+          "bm25": 5.926,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4146,
+          "bm25": 3.738,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.3991,
+          "bm25": 3.963,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4469,
+          "bm25": 1.673,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.348,
+          "bm25": 4.356,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3908,
+          "bm25": 3.026,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3533,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2955,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2917,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2847,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.5317,
+          "bm25": 37.014,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tài liệu",
+            "bàn giao"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4224,
+          "bm25": 10.677,
+          "rrf": 0.03175,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "matched_lines": [
+            "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4088,
+          "bm25": 16.512,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4467,
+          "bm25": 1.577,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4216,
+          "bm25": 6.039,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.352,
+          "bm25": 1.966,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3854,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3468,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3427,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2869,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2818,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.5554,
+          "bm25": 24.503,
+          "rrf": 0.03252,
+          "synonyms": [
+            "số liệu",
+            "Excel"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5466,
+          "bm25": 25.292,
+          "rrf": 0.03252,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5035,
+          "bm25": 23.494,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "matched_lines": [
+            "- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.4311,
+          "bm25": 7.889,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4426,
+          "bm25": 5.148,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3971,
+          "bm25": 6.176,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.429,
+          "bm25": 3.98,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4238,
+          "bm25": 4.351,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3809,
+          "bm25": 3.488,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3341,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.3135,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.2742,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4186,
+          "bm25": 4.284,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3823,
+          "bm25": 11.715,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.3846,
+          "bm25": 1.117,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3661,
+          "bm25": 3.993,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3795,
+          "bm25": 2.969,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.2619,
+          "bm25": 5.522,
+          "rrf": 0.03002,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.386,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3542,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.348,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.3336,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2983,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2817,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5067,
+          "bm25": 18.974,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4494,
+          "bm25": 10.322,
+          "rrf": 0.03226,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.4377,
+          "bm25": 5.328,
+          "rrf": 0.03126,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "matched_lines": [
+            "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4077,
+          "bm25": 6.208,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.3495,
+          "bm25": 6.385,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.371,
+          "bm25": 3.413,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3627,
+          "bm25": 3.904,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3951,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3553,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3486,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.3119,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2632,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_d211bc1e5ae3",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:certification:0",
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5009,
+          "bm25": 23.165,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_d211bc1e5ae3:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_d211bc1e5ae3:skills:0",
+          "parent": "cv_d211bc1e5ae3:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4155,
+          "bm25": 2.843,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:summary:0",
+          "parent": "cv_d211bc1e5ae3:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3872,
+          "bm25": 6.287,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:education:0",
+          "parent": "cv_d211bc1e5ae3:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "dense_sim": 0.3379,
+          "bm25": 7.886,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:1",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3228,
+          "bm25": 7.292,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:project:0",
+          "parent": "cv_d211bc1e5ae3:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3191,
+          "bm25": 1.439,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:2",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "dense_sim": 0.39,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:0",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.374,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:activity:0",
+          "parent": "cv_d211bc1e5ae3:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.373,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:1",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "dense_sim": 0.3625,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:4",
+          "parent": "cv_d211bc1e5ae3:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.3593,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_d211bc1e5ae3:experience:3",
+          "parent": "cv_d211bc1e5ae3:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.3501,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_d211bc1e5ae3",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 75.0,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "CV có nhiều bằng chứng cho việc thu thập và phân tích yêu cầu từ khách hàng, bao gồm việc viết BRD, SRS và phỏng vấn người dùng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1935,
+            "output_tokens": 345,
+            "seconds": 8.42
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+                },
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+                },
+                {
+                  "source": 1,
+                  "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+                },
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 8.42,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+              "matched_lines": [
+                "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+                "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+                "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            }
+          ],
+          "reasoning": "Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho nhiều dự án, bao gồm cả việc làm việc với khách hàng thật và có sản phẩm đầu ra như BRD, SRS, và backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả ba mức độ. Mức 1 có công cụ vẽ quy trình, mức 2 có quy trình nghiệp vụ cụ thể, và mức 3 có quy trình liên phòng ban được dựng trên phần mềm.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1735,
+            "output_tokens": 226,
+            "seconds": 6.27
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 2,
+              "text": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.27,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+              "matched_lines": [
+                "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 2,
+              "text": "- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng."
+            }
+          ],
+          "reasoning": "Ứng viên đã liệt kê các công cụ vẽ quy trình, đã vẽ một quy trình cụ thể và đã dựng workflow chạy thật trên phần mềm cho một chuỗi cà phê, đáp ứng đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            },
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc viết tài liệu cụ thể nhưng chưa đủ thông tin để xác nhận rằng bộ tài liệu đó được sử dụng thực tế để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1785,
+            "output_tokens": 183,
+            "seconds": 4.86
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            },
+            {
+              "source": 1,
+              "text": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.86,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+              "matched_lines": [
+                "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            },
+            {
+              "source": 1,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng Excel nâng cao và có chứng chỉ SQL, nhưng chưa có bằng chứng về việc phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1755,
+            "output_tokens": 179,
+            "seconds": 5.01
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            },
+            {
+              "source": 1,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.01,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+              "matched_lines": [
+                "- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 3,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1836,
+            "output_tokens": 181,
+            "seconds": 2.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 3,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng và viết 15 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (01/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\n- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+              "matched_lines": [
+                "- Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'thương mại điện tử' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Thương mại điện tử (2022 – 2026)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:education#0",
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_d211bc1e5ae3:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1507,
+            "output_tokens": 127,
+            "seconds": 3.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_d211bc1e5ae3:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 6,
+      "review_calls": 2,
+      "input_tokens": 14223,
+      "output_tokens": 1786
+    },
+    "parallel": 8,
+    "sequential_seconds": 30.22,
+    "seconds": 8.42,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 2,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3670,
+        "output_tokens": 545
+      },
+      "seconds": 2.99
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 58.46,
+      "reference": "trung bình 26 hồ sơ đã chấm",
+      "total": 75.0,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 3,
+          "points": 25.0,
+          "shap": 8.97,
+          "evidence": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.46,
+          "evidence": "Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.97,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.54,
+          "evidence": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backlog trên Jira.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 0.77,
+          "evidence": "Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.",
+          "missing_for_next": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.51,
+          "evidence": "Học vấn: Thương mại điện tử (2022 – 2026)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.51,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": -0.26,
+          "evidence": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "missing_for_next": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 75.0 so với hồ sơ tham chiếu 58.46 (trung bình 26 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +9.0 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\"); BA2 Mô hình hóa quy trình, xây dựng workflow +8.5 (\"Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộ\"); BA6 Làm việc với khách hàng và xử lý phản hồi +1.5 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\")\nKéo điểm xuống: BA5 Cải tiến quy trình, giải quyết vấn đề -4.0; BA4 Làm việc với dữ liệu -0.3 (còn thiếu: Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL)\nĐộ vững: kết quả đạt chỉ đổi khi BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 3 xuống 2 (còn 66.67 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: BA1, BA2"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm đến vị trí Business Analyst (Intern) tại Yspace. Chúng tôi rất vui mừng thông báo rằng bạn đã được mời tham gia phỏng vấn. Xin vui lòng xác nhận thời gian phỏng vấn vào [thời gian phỏng vấn]. \n\nChúng tôi mong chờ được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 399,
+      "output_tokens": 122,
+      "seconds": 2.29
+    },
+    "hr_summary": "Đề xuất: pass | tổng 75.0/100 (rubric 0.1.3-draft)\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý mỹ phẩm; quản lý product backl\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộc, đang được 30 nhân viên sử dụng.\"\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Viết bộ tài liệu bàn giao (SRS, hướng dẫn sử dụng, tài liệu đào tạo) khi chuyển giao hệ thống cho khách hàng.\"\n- Cải tiến quy trình, giải quyết vấn đề (ghi chú Assessor: )\n\nGiải thích: điểm 75.0 so với hồ sơ tham chiếu 58.46 (trung bình 26 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +9.0 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\"); BA2 Mô hình hóa quy trình, xây dựng workflow +8.5 (\"Dựng workflow phê duyệt đề xuất trên Zapier và Lark Base cho Chuỗi cà phê Hạt Mộ\"); BA6 Làm việc với khách hàng và xử lý phản hồi +1.5 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\")\nKéo điểm xuống: BA5 Cải tiến quy trình, giải quyết vấn đề -4.0; BA4 Làm việc với dữ liệu -0.3 (còn thiếu: Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL)\nĐộ vững: kết quả đạt chỉ đổi khi BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 3 xuống 2 (còn 66.67 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: BA1, BA2",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 16.26,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4634,
+      "output_tokens": 845
+    },
+    {
+      "node": "index",
+      "seconds": 0.66,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 665
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.17,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 8.42,
+      "llm_calls": 6,
+      "input_tokens": 10553,
+      "output_tokens": 1241,
+      "decision": "pass",
+      "total": 75.0,
+      "sequential_seconds": 30.22
+    },
+    {
+      "node": "review",
+      "seconds": 2.99,
+      "llm_calls": 2,
+      "input_tokens": 3670,
+      "output_tokens": 545,
+      "reviewed": [
+        "BA1",
+        "BA2"
+      ],
+      "agreed": 2,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.02,
+      "llm_calls": 0,
+      "reference": "trung bình 26 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.29,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 399,
+      "output_tokens": 122
+    }
+  ],
+  "seconds": 30.83
+}

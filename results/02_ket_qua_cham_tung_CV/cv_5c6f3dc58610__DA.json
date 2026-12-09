@@ -1,0 +1,3435 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5c6f3dc58610.pdf",
+  "cv_id": "cv_5c6f3dc58610",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5c6f3dc58610.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2381,
+      "output_tokens": 541,
+      "total_tokens": 2922,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.54,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Thống kê",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "04/2025",
+          "end": "nay",
+          "description": "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý logistics",
+          "start": "2024",
+          "end": null,
+          "description": "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+        },
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Quản lý fanpage, trả lời tin nhắn khách hàng.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL cơ bản",
+        "BigQuery",
+        "Python",
+        "Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Looker Studio",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.6244,
+          "bm25": 40.429,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4837,
+          "bm25": 6.0,
+          "rrf": 0.032,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3943,
+          "bm25": 3.375,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.413,
+          "bm25": 2.681,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3601,
+          "bm25": 3.912,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.3789,
+          "bm25": 2.988,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3911,
+          "bm25": 2.681,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2911,
+          "bm25": 6.16,
+          "rrf": 0.02946,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3397,
+          "bm25": 3.55,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3604,
+          "bm25": 2.988,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3071,
+          "bm25": 3.85,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3777,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3211,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3168,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.2998,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2886,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2135,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.5526,
+          "bm25": 14.23,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4853,
+          "bm25": 12.48,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.5655,
+          "bm25": 7.018,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.427,
+          "bm25": 9.929,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.416,
+          "bm25": 11.068,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4231,
+          "bm25": 6.808,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 9.903,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4073,
+          "bm25": 4.091,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2986,
+          "bm25": 5.756,
+          "rrf": 0.02804,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3651,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3594,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3409,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3393,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3341,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3321,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2869,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2852,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.5312,
+          "bm25": 22.311,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.5095,
+          "bm25": 15.651,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4502,
+          "bm25": 1.34,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.3662,
+          "bm25": 3.581,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3901,
+          "bm25": 2.891,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3399,
+          "bm25": 5.685,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3704,
+          "bm25": 2.638,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.4272,
+          "bm25": 1.494,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4111,
+          "bm25": 1.494,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.325,
+          "bm25": 3.479,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3043,
+          "bm25": 2.526,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3659,
+          "bm25": 1.34,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2921,
+          "bm25": 1.804,
+          "rrf": 0.02765,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3564,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3151,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2985,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2646,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.5108,
+          "bm25": 26.152,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.6425,
+          "bm25": 8.763,
+          "rrf": 0.03154,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.453,
+          "bm25": 9.78,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4888,
+          "bm25": 8.756,
+          "rrf": 0.0308,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4226,
+          "bm25": 12.395,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.4188,
+          "bm25": 9.811,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3938,
+          "bm25": 9.785,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4399,
+          "bm25": 8.437,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4249,
+          "bm25": 8.66,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3578,
+          "bm25": 2.184,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.342,
+          "bm25": 2.097,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2959,
+          "bm25": 2.056,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.331,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2947,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2833,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2418,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.6006,
+          "bm25": 17.126,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4283,
+          "bm25": 11.097,
+          "rrf": 0.0315,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3655,
+          "bm25": 13.676,
+          "rrf": 0.03083,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3345,
+          "bm25": 12.61,
+          "rrf": 0.03016,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.4347,
+          "bm25": 8.13,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.31,
+          "bm25": 5.117,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4232,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4163,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3978,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.367,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.353,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3235,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.3207,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3137,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3079,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2631,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2067,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.5732,
+          "bm25": 36.405,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.463,
+          "bm25": 9.89,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4346,
+          "bm25": 11.524,
+          "rrf": 0.03175,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4433,
+          "bm25": 8.984,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4218,
+          "bm25": 10.184,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.434,
+          "bm25": 5.976,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4041,
+          "bm25": 9.569,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4183,
+          "bm25": 5.276,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4038,
+          "bm25": 8.725,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4166,
+          "bm25": 5.361,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3967,
+          "bm25": 4.954,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3534,
+          "bm25": 2.882,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.305,
+          "bm25": 3.609,
+          "rrf": 0.02705,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3529,
+          "bm25": 1.031,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.364,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3337,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2777,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4476,
+          "bm25": 13.094,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.5078,
+          "bm25": 2.115,
+          "rrf": 0.0311,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3634,
+          "bm25": 4.249,
+          "rrf": 0.03031,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+            "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4059,
+          "bm25": 10.074,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3672,
+          "bm25": 9.289,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4002,
+          "bm25": 2.497,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.332,
+          "bm25": 5.708,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.3616,
+          "bm25": 2.31,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.418,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3545,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3317,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3197,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2932,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2922,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.268,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2605,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.5584,
+          "bm25": 27.539,
+          "rrf": 0.03279,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4629,
+          "bm25": 27.381,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.5233,
+          "bm25": 9.226,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4528,
+          "bm25": 10.125,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.5076,
+          "bm25": 5.765,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+            "- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4004,
+          "bm25": 13.835,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3996,
+          "bm25": 11.205,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4101,
+          "bm25": 9.127,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.402,
+          "bm25": 6.076,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4284,
+          "bm25": 0.615,
+          "rrf": 0.02826,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.4237,
+          "bm25": 0.686,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4214,
+          "bm25": 0.686,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3667,
+          "bm25": 5.609,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.395,
+          "bm25": 0.775,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2773,
+          "bm25": 1.804,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.5168,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2728,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5c6f3dc58610",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:9",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4522,
+          "bm25": 25.044,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:5",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4509,
+          "bm25": 25.359,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:0",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.442,
+          "bm25": 13.584,
+          "rrf": 0.03125,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:3",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4466,
+          "bm25": 17.575,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:11",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4194,
+          "bm25": 11.503,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:7",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "dense_sim": 0.4374,
+          "bm25": 5.789,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:2",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4071,
+          "bm25": 8.545,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:4",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.3974,
+          "bm25": 4.56,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:8",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3607,
+          "bm25": 4.646,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:12",
+          "parent": "cv_5c6f3dc58610:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3672,
+          "bm25": 3.001,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:1",
+          "parent": "cv_5c6f3dc58610:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3553,
+          "bm25": 2.445,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:6",
+          "parent": "cv_5c6f3dc58610:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3473,
+          "bm25": 2.311,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:skills:0",
+          "parent": "cv_5c6f3dc58610:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "dense_sim": 0.4398,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:experience:10",
+          "parent": "cv_5c6f3dc58610:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4181,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:summary:0",
+          "parent": "cv_5c6f3dc58610:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:education:0",
+          "parent": "cv_5c6f3dc58610:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2911,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5c6f3dc58610:activity:0",
+          "parent": "cv_5c6f3dc58610:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2744,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_5c6f3dc58610",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 60.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1713,
+            "output_tokens": 191,
+            "seconds": 4.17
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc quy mô dữ liệu."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.17,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Power Automate"
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc sử dụng công cụ Power Automate để tạo workflow tự động, đáp ứng yêu cầu mức 2. Tuy nhiên, không có thông tin về nhiều luồng hoặc pipeline ETL chạy định kỳ với xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1852,
+            "output_tokens": 174,
+            "seconds": 3.84
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Power Automate"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Power Automate"
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.84,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có nhắc đến API và REST API, đồng thời có kinh nghiệm gọi API để lấy dữ liệu. Tuy nhiên, không có bằng chứng về việc tích hợp nhiều API hay xử lý xác thực, phân trang, lỗi.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1706,
+            "output_tokens": 166,
+            "seconds": 3.64
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.64,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và đã làm sạch một bộ dữ liệu cụ thể, nhưng không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1867,
+            "output_tokens": 172,
+            "seconds": 4.05
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.05,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên các công cụ BI như Looker Studio và Power Automate, nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1939,
+            "output_tokens": 167,
+            "seconds": 3.9
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.9,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database' nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1883,
+            "output_tokens": 151,
+            "seconds": 3.4
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.4,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình Python và có viết script xử lý dữ liệu bằng Python, nhưng không có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1697,
+            "output_tokens": 217,
+            "seconds": 4.65
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                },
+                {
+                  "source": 1,
+                  "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.65,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+                "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1732,
+            "output_tokens": 160,
+            "seconds": 3.54
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.54,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+                "- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự nhận \"giao tiếp tốt\""
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 2,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1890,
+            "output_tokens": 174,
+            "seconds": 3.86
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự nhận \"giao tiếp tốt\""
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                },
+                {
+                  "source": 2,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Tự nhận \"giao tiếp tốt\"\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 2,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự nhận \"giao tiếp tốt\""
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Tự nhận \"giao tiếp tốt\"\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.86,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5c6f3dc58610:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2024 – ?)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_5c6f3dc58610:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2025 – nay)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 16279,
+      "output_tokens": 1572
+    },
+    "parallel": 8,
+    "sequential_seconds": 35.05,
+    "seconds": 7.27,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.0,
+      "reference": "trung bình 49 hồ sơ đã chấm",
+      "total": 60.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.55,
+          "evidence": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.31,
+          "evidence": "Kỹ năng: SQL cơ bản, BigQuery, Python, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.24,
+          "evidence": "Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.",
+          "missing_for_next": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.84,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.5,
+          "evidence": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "missing_for_next": "Không có bằng chứng về thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc quy mô dữ liệu.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.02,
+          "evidence": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.95,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.54,
+          "evidence": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.34,
+          "evidence": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 60.0 so với hồ sơ tham chiếu 55.0 (trung bình 49 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.5 (\"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +2.2 (\"Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua ema\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.5 (\"Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hà\")\nKéo điểm xuống: DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.8 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 2 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm)."
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 60.0/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua email cho nhóm.\"\n+ Làm việc với API: \"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\"\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n- Phân tích yêu cầu và thiết kế hệ thống dữ liệu (ghi chú Assessor: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\n\nGiải thích: điểm 60.0 so với hồ sơ tham chiếu 55.0 (trung bình 49 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.5 (\"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +2.2 (\"Tạo workflow Power Automate gửi dữ liệu form đăng ký sang HubSpot và báo qua ema\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.5 (\"Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hà\")\nKéo điểm xuống: DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.8 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 2 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm)."
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 8.11,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2381,
+      "output_tokens": 541
+    },
+    {
+      "node": "index",
+      "seconds": 0.93,
+      "reused": false,
+      "chunks": 17,
+      "embedding_tokens": 949
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.16,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.27,
+      "llm_calls": 9,
+      "input_tokens": 16279,
+      "output_tokens": 1572,
+      "decision": "review",
+      "total": 60.0,
+      "sequential_seconds": 35.05
+    },
+    {
+      "node": "explain",
+      "seconds": 0.3,
+      "llm_calls": 0,
+      "reference": "trung bình 49 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 16.78
+}

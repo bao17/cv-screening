@@ -1,0 +1,1898 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_cf26d726c347.pdf",
+  "cv_id": "cv_cf26d726c347",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_cf26d726c347.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2072,
+      "output_tokens": 179,
+      "total_tokens": 2251,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 3.33,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Thống kê",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "Python",
+        "REST API",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Microsoft Excel Expert (MOS)"
+      ],
+      "activities": [
+        "- Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.5542,
+          "bm25": 28.095,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.371,
+          "bm25": 2.878,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3042,
+          "bm25": 6.071,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.362,
+          "bm25": 1.401,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3938,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.2584,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.5121,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3853,
+          "bm25": 6.414,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3679,
+          "bm25": 10.336,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.3363,
+          "bm25": 11.954,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3667,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2941,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.4776,
+          "bm25": 18.255,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3853,
+          "bm25": 0.7,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.331,
+          "bm25": 1.439,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2914,
+          "bm25": 1.739,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3108,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.2966,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.5664,
+          "bm25": 3.115,
+          "rrf": 0.03227,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4412,
+          "bm25": 13.849,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3978,
+          "bm25": 3.502,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.2829,
+          "bm25": 3.073,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3835,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.4944,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3555,
+          "bm25": 15.128,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3852,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3543,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3227,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.254,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.4588,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4354,
+          "bm25": 9.95,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4099,
+          "bm25": 5.753,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3227,
+          "bm25": 3.478,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3956,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.2938,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.5076,
+          "bm25": 2.728,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.3919,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.3826,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3321,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3065,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2733,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5448,
+          "bm25": 23.701,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.5001,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4293,
+          "bm25": 24.284,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2961,
+          "bm25": 1.739,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.4201,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.2878,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_cf26d726c347",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_cf26d726c347:experience:0",
+          "parent": "cv_cf26d726c347:experience#0",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4017,
+          "bm25": 2.958,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:activity:0",
+          "parent": "cv_cf26d726c347:activity#0",
+          "text": "Hoạt động: - Thành viên Câu lạc bộ Tiếng Anh (2023 - 2025)",
+          "dense_sim": 0.3253,
+          "bm25": 3.073,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:summary:0",
+          "parent": "cv_cf26d726c347:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3471,
+          "bm25": 2.053,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:skills:0",
+          "parent": "cv_cf26d726c347:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "dense_sim": 0.405,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:certification:0",
+          "parent": "cv_cf26d726c347:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS)",
+          "dense_sim": 0.402,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_cf26d726c347:education:0",
+          "parent": "cv_cf26d726c347:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3018,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_cf26d726c347",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 23.33,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "DA2"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "SQL cơ bản"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL cơ bản trong mục kỹ năng, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1534,
+            "output_tokens": 136,
+            "seconds": 3.63
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "SQL cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "SQL cơ bản"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.63,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bất kỳ bằng chứng nào về việc sử dụng công cụ tích hợp và tự động hóa luồng dữ liệu.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1556,
+            "output_tokens": 140,
+            "seconds": 3.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên công cụ (n8n, Make, Zapier)"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc sử dụng công cụ tích hợp và tự động hóa luồng dữ liệu như n8n, Make, Zapier hoặc tương tự, cũng không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng về việc gọi API hay tích hợp nhiều API.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1521,
+            "output_tokens": 123,
+            "seconds": 3.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên các công cụ mà không có bằng chứng về việc xử lý dữ liệu cụ thể hay quy mô dữ liệu lớn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1536,
+            "output_tokens": 147,
+            "seconds": 4.09
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.09,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ BI mà không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1513,
+            "output_tokens": 138,
+            "seconds": 3.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bất kỳ bằng chứng nào liên quan đến việc phân tích yêu cầu và thiết kế hệ thống dữ liệu.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1558,
+            "output_tokens": 160,
+            "seconds": 4.55
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào nhắc đến 'phân tích yêu cầu' hoặc 'thiết kế database'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào về việc thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.55,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến phân tích yêu cầu hoặc thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình nhưng không có bằng chứng cho việc viết script xử lý dữ liệu hay dự án hoàn chỉnh.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1512,
+            "output_tokens": 138,
+            "seconds": 3.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm việc với hệ thống quản trị thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1591,
+            "output_tokens": 145,
+            "seconds": 4.01
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.01,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_cf26d726c347:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_cf26d726c347:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 2,
+      "input_tokens": 15435,
+      "output_tokens": 1427
+    },
+    "parallel": 8,
+    "sequential_seconds": 31.52,
+    "seconds": 4.57,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "low_confidence",
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA6",
+          "reasons": [
+            "low_confidence"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 2,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3114,
+        "output_tokens": 300
+      },
+      "seconds": 1.62
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.45,
+      "reference": "trung bình 55 hồ sơ đã chấm",
+      "total": 23.33,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -8.27,
+          "evidence": "",
+          "missing_for_next": "Nêu tên công cụ (n8n, Make, Zapier)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.39,
+          "evidence": "",
+          "missing_for_next": "Không có câu trích nào nhắc đến 'phân tích yêu cầu' hoặc 'thiết kế database'.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.21,
+          "evidence": "SQL cơ bản",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.09,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.85,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.82,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.61,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.18,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Python, REST API, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.7,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 23.33 so với hồ sơ tham chiếu 56.45 (trung bình 55 hồ sơ đã chấm).\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -8.3 (còn thiếu: Nêu tên công cụ (n8n, Make, Zapier)); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -5.4 (còn thiếu: Không có câu trích nào nhắc đến 'phân tích yêu cầu' hoặc 'thiết kế database'.); DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA6"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "template_fallback",
+    "email": {
+      "subject": "[Yspace] Kết quả ứng tuyển vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian quan tâm và ứng tuyển vị trí Data Analyst tại Yspace. Sau khi cân nhắc, chúng tôi rất tiếc chưa thể tiếp tục với hồ sơ của bạn ở đợt tuyển dụng này.\n\nChúng tôi trân trọng sự quan tâm của bạn dành cho Yspace và mong có dịp đồng hành cùng bạn ở những cơ hội phù hợp hơn trong tương lai. Chúc bạn nhiều sức khỏe và thành công.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "rejected_llm_email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Data Analyst tại Yspace. Sau quá trình xem xét, chúng tôi rất tiếc phải thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi đánh giá cao thời gian và công sức bạn đã dành cho hồ sơ ứng tuyển. Hy vọng sẽ có cơ hội hợp tác trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [
+      "Thư gửi ứng viên không được nêu nhận xét hồ sơ hay lý do đậu/rớt"
+    ],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 118,
+      "seconds": 3.05
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 23.33/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: DA2\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Nêu tên công cụ (n8n, Make, Zapier))\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n\nGiải thích: điểm 23.33 so với hồ sơ tham chiếu 56.45 (trung bình 55 hồ sơ đã chấm).\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -8.3 (còn thiếu: Nêu tên công cụ (n8n, Make, Zapier)); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -5.4 (còn thiếu: Không có câu trích nào nhắc đến 'phân tích yêu cầu' hoặc 'thiết kế database'.); DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA6",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 4.73,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2072,
+      "output_tokens": 179
+    },
+    {
+      "node": "index",
+      "seconds": 0.43,
+      "reused": false,
+      "chunks": 6,
+      "embedding_tokens": 202
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.15,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "DA9"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 4.57,
+      "llm_calls": 8,
+      "input_tokens": 12321,
+      "output_tokens": 1127,
+      "decision": "reject_flag",
+      "total": 23.33,
+      "sequential_seconds": 31.52
+    },
+    {
+      "node": "review",
+      "seconds": 1.62,
+      "llm_calls": 2,
+      "input_tokens": 3114,
+      "output_tokens": 300,
+      "reviewed": [
+        "DA2",
+        "DA6"
+      ],
+      "agreed": 2,
+      "decision_before": "reject_flag",
+      "decision": "reject_flag"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.1,
+      "llm_calls": 0,
+      "reference": "trung bình 55 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 3.06,
+      "mode": "template_fallback",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 118
+    }
+  ],
+  "seconds": 14.67
+}

@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_4bf894055494.pdf",
+  "layout": "pdf",
+  "read_method": "docling",
+  "needs_ocr": false,
+  "usage": {
+    "input_tokens": 4960,
+    "output_tokens": 1237,
+    "total_tokens": 6197,
+    "calls": 2,
+    "model": "gpt-4o-mini",
+    "seconds": 25.94,
+    "retries": 1,
+    "blank_descriptions": [
+      "kinh nghiệm 'Nhân viên phục vụ'"
+    ]
+  },
+  "vision_usage": {},
+  "notes": [],
+  "not_verbatim": [
+    "(mô tả bị để trống)"
+  ],
+  "profile": {
+    "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+    "education": [
+      {
+        "school": "Trường Đại học FPT Đà Nẵng",
+        "major": "Quản trị kinh doanh",
+        "degree": null,
+        "start": "2021",
+        "end": "2025",
+        "status": null
+      }
+    ],
+    "experiences": [
+      {
+        "organization": "Công ty CP Thương mại Phú Lộc",
+        "title": "Cộng tác viên dữ liệu",
+        "start": "05/2025",
+        "end": "nay",
+        "description": "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+      },
+      {
+        "organization": "Nhà hàng Biển Đông",
+        "title": "Nhân viên phục vụ",
+        "start": "2023",
+        "end": "2024",
+        "description": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Hệ thống quản lý mỹ phẩm",
+        "role": null,
+        "description": "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+        "technologies": []
+      }
+    ],
+    "skills": [
+      "SQL cơ bản",
+      "Pandas",
+      "JavaScript",
+      "Tự động hóa: Make",
+      "REST API",
+      "Phân tích yêu cầu, thiết kế database",
+      "Power BI",
+      "Giao tiếp tốt, làm việc nhóm",
+      "Microsoft Office"
+    ],
+    "certifications": [],
+    "activities": [
+      "Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)"
+    ]
+  }
+}

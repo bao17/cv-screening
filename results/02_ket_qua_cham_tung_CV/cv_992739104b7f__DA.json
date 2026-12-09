@@ -1,0 +1,2676 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_992739104b7f.pdf",
+  "cv_id": "cv_992739104b7f",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_992739104b7f.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2237,
+      "output_tokens": 397,
+      "total_tokens": 2634,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.21,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Công nghệ thông tin",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Nhà sách Trí Tuệ Việt",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "01/2025",
+          "end": "nay",
+          "description": "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý chuỗi cà phê",
+          "start": "2024",
+          "end": null,
+          "description": "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ."
+        },
+        {
+          "organization": "Trung tâm Gia sư Hòa Khánh",
+          "title": "Gia sư Toán",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "Tự động hóa: Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Looker Studio",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "IELTS 6.5"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5796,
+          "bm25": 34.293,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.5187,
+          "bm25": 27.4,
+          "rrf": 0.03226,
+          "synonyms": [
+            "window function"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4366,
+          "bm25": 3.608,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.435,
+          "bm25": 3.608,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3399,
+          "bm25": 5.645,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.3822,
+          "bm25": 2.755,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3744,
+          "bm25": 2.85,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.327,
+          "bm25": 2.624,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3317,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2901,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2568,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5814,
+          "bm25": 16.889,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tự động hóa",
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.4384,
+          "bm25": 11.196,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.434,
+          "bm25": 13.023,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.448,
+          "bm25": 5.302,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4195,
+          "bm25": 5.412,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.389,
+          "bm25": 4.781,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.381,
+          "bm25": 5.194,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3479,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3109,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2957,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2949,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4864,
+          "bm25": 16.436,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4839,
+          "bm25": 26.37,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4265,
+          "bm25": 1.804,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.395,
+          "bm25": 3.642,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4148,
+          "bm25": 1.804,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3579,
+          "bm25": 2.343,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.4047,
+          "bm25": 1.767,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2883,
+          "bm25": 2.471,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3252,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.325,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2748,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.4975,
+          "bm25": 11.001,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4522,
+          "bm25": 9.021,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5823,
+          "bm25": 7.642,
+          "rrf": 0.03154,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4439,
+          "bm25": 9.021,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.367,
+          "bm25": 8.834,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4408,
+          "bm25": 7.126,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3653,
+          "bm25": 8.414,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3233,
+          "bm25": 2.203,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3127,
+          "bm25": 2.123,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3426,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2758,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5646,
+          "bm25": 15.11,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.4609,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.3758,
+          "bm25": 5.662,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4015,
+          "bm25": 5.627,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3651,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3525,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3435,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3198,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3013,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2759,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2299,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5541,
+          "bm25": 36.449,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.5128,
+          "bm25": 16.504,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4952,
+          "bm25": 9.864,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.46,
+          "bm25": 10.04,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4721,
+          "bm25": 7.216,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3903,
+          "bm25": 11.124,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4596,
+          "bm25": 7.397,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3769,
+          "bm25": 8.809,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3448,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.312,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3313,
+          "bm25": 3.861,
+          "rrf": 0.03132,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4957,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.3998,
+          "bm25": 2.014,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3984,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3909,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.3819,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3392,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3268,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3094,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.303,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2842,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5098,
+          "bm25": 22.35,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.459,
+          "bm25": 5.485,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5297,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4201,
+          "bm25": 13.726,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4402,
+          "bm25": 5.984,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.414,
+          "bm25": 12.228,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3925,
+          "bm25": 3.646,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.4064,
+          "bm25": 0.848,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3677,
+          "bm25": 1.114,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3359,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3061,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_992739104b7f",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_992739104b7f:skills:0",
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4729,
+          "bm25": 1.735,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_992739104b7f:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_992739104b7f:experience:6",
+          "parent": "cv_992739104b7f:experience#2",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3887,
+          "bm25": 11.095,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:3",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "dense_sim": 0.3964,
+          "bm25": 7.744,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:0",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "dense_sim": 0.4117,
+          "bm25": 6.523,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:4",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3201,
+          "bm25": 4.948,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:summary:0",
+          "parent": "cv_992739104b7f:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3756,
+          "bm25": 1.147,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:5",
+          "parent": "cv_992739104b7f:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3018,
+          "bm25": 2.271,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:1",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4274,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:experience:2",
+          "parent": "cv_992739104b7f:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3852,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:certification:0",
+          "parent": "cv_992739104b7f:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3452,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_992739104b7f:education:0",
+          "parent": "cv_992739104b7f:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.2957,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_992739104b7f",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 63.33,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức độ, từ việc liệt kê SQL đến việc viết truy vấn phức tạp và thiết kế bảng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1728,
+            "output_tokens": 236,
+            "seconds": 5.19
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.19,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc tạo workflow với công cụ Make, chứng minh được khả năng tích hợp và tự động hóa luồng dữ liệu. Tuy nhiên, không có bằng chứng cho việc thực hiện nhiều luồng hoặc pipeline ETL chạy định kỳ với xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1728,
+            "output_tokens": 195,
+            "seconds": 2.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1697,
+            "output_tokens": 143,
+            "seconds": 3.47
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.47,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc xử lý dữ liệu lớn với 350 nghìn dòng đơn hàng, nhưng không có thông tin về quy mô dữ liệu lớn (số GB) và kho dữ liệu đám mây.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1746,
+            "output_tokens": 226,
+            "seconds": 4.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu lớn (số GB) và kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ BI như Looker Studio, nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1707,
+            "output_tokens": 174,
+            "seconds": 4.31
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.31,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'phân tích yêu cầu' và 'thiết kế database', nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1894,
+            "output_tokens": 154,
+            "seconds": 4.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Nhà sách Trí Tuệ Việt (01/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và có viết script xử lý dữ liệu, nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1688,
+            "output_tokens": 152,
+            "seconds": 3.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "SQL cơ bản, Pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV thể hiện sự quan tâm tới quản trị doanh nghiệp nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1769,
+            "output_tokens": 134,
+            "seconds": 3.24
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.24,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:summary#0",
+              "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2024 – ?)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với câu tự nhận 'Giao tiếp tốt'.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1602,
+            "output_tokens": 129,
+            "seconds": 3.31
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.31,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_992739104b7f:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 15559,
+      "output_tokens": 1543
+    },
+    "parallel": 8,
+    "sequential_seconds": 34.71,
+    "seconds": 5.94,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 51.84,
+      "reference": "trung bình 19 hồ sơ đã chấm",
+      "total": 63.33,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.42,
+          "evidence": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 3.95,
+          "evidence": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 3.16,
+          "evidence": "Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.",
+          "missing_for_next": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.46,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.4,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.14,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.53,
+          "evidence": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghìn dòng đơn hàng.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu lớn (số GB) và kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.53,
+          "evidence": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.09,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA5",
+              "name": "Báo cáo và dashboard",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA6",
+              "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 63.33 so với hồ sơ tham chiếu 51.84 (trung bình 19 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.4 (\"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG)\"); DA3 Làm việc với API +4.0 (\"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng p\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +3.2 (\"Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhó\")\nKéo điểm xuống: DA5 Báo cáo và dashboard -2.5 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.4 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống); DA9 Trình bày báo cáo và phối hợp -1.1 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nPhản thực: nếu DA5 Báo cáo và dashboard từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm)."
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 63.33/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 350 nghì\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhóm.\"\n+ Làm việc với API: \"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\"\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n- Phân tích yêu cầu và thiết kế hệ thống dữ liệu (ghi chú Assessor: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 63.33 so với hồ sơ tham chiếu 51.84 (trung bình 19 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.4 (\"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG)\"); DA3 Làm việc với API +4.0 (\"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng p\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +3.2 (\"Tạo workflow Make gửi dữ liệu form đăng ký sang Haravan và báo qua email cho nhó\")\nKéo điểm xuống: DA5 Báo cáo và dashboard -2.5 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.4 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống); DA9 Trình bày báo cáo và phối hợp -1.1 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nPhản thực: nếu DA5 Báo cáo và dashboard từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm)."
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 22.85,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2237,
+      "output_tokens": 397
+    },
+    {
+      "node": "index",
+      "seconds": 0.65,
+      "reused": false,
+      "chunks": 11,
+      "embedding_tokens": 637
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.46,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.94,
+      "llm_calls": 9,
+      "input_tokens": 15559,
+      "output_tokens": 1543,
+      "decision": "review",
+      "total": 63.33,
+      "sequential_seconds": 34.71
+    },
+    {
+      "node": "explain",
+      "seconds": 0.11,
+      "llm_calls": 0,
+      "reference": "trung bình 19 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 30.05
+}

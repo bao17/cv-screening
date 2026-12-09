@@ -1,0 +1,2551 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_afa79e42fba9.pdf",
+  "cv_id": "cv_afa79e42fba9",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_afa79e42fba9.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2331,
+      "output_tokens": 452,
+      "total_tokens": 2783,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.68,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Marketing",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Nhân viên part-time vận hành",
+          "start": "05/2026",
+          "end": "nay",
+          "description": "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": null,
+          "description": "- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Giao tiếp tốt",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Business Analysis Fundamentals (Udemy)",
+        "TOEIC 650"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.506,
+          "bm25": 24.774,
+          "rrf": 0.03252,
+          "synonyms": [
+            "business analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5668,
+          "bm25": 20.603,
+          "rrf": 0.03227,
+          "synonyms": [
+            "user story"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4986,
+          "bm25": 22.64,
+          "rrf": 0.032,
+          "synonyms": [
+            "yêu cầu",
+            "BRD",
+            "SRS"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4795,
+          "bm25": 15.524,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.4534,
+          "bm25": 17.49,
+          "rrf": 0.03055,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650"
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "matched_lines": [
+            "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+            "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.4657,
+          "bm25": 6.148,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.41,
+          "bm25": 1.075,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3462,
+          "bm25": 1.664,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3501,
+          "bm25": 1.528,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4594,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4067,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3865,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.516,
+          "bm25": 28.196,
+          "rrf": 0.03252,
+          "synonyms": [
+            "quy trình",
+            "swimlane"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5743,
+          "bm25": 11.183,
+          "rrf": 0.03202,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4417,
+          "bm25": 19.184,
+          "rrf": 0.0315,
+          "synonyms": [
+            "workflow"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4142,
+          "bm25": 24.325,
+          "rrf": 0.03105,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.473,
+          "bm25": 1.702,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "matched_lines": [
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+            "- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4301,
+          "bm25": 2.062,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.3525,
+          "bm25": 8.719,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.3601,
+          "bm25": 2.265,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3853,
+          "bm25": 2.062,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.3885,
+          "bm25": 2.031,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4363,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3313,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3146,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4605,
+          "bm25": 17.923,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4183,
+          "bm25": 18.96,
+          "rrf": 0.03178,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4333,
+          "bm25": 15.513,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4216,
+          "bm25": 5.953,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4172,
+          "bm25": 8.1,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4459,
+          "bm25": 1.544,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.3803,
+          "bm25": 5.713,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3715,
+          "bm25": 2.406,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.365,
+          "bm25": 2.492,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.3698,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.3475,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3226,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3015,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5035,
+          "bm25": 22.416,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.4699,
+          "bm25": 13.204,
+          "rrf": 0.03226,
+          "synonyms": [
+            "SQL",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.3653,
+          "bm25": 5.637,
+          "rrf": 0.03009,
+          "synonyms": [
+            "dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "matched_lines": [
+            "- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+            "- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4265,
+          "bm25": 9.491,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.4354,
+          "bm25": 3.899,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4107,
+          "bm25": 6.398,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.357,
+          "bm25": 1.836,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3329,
+          "bm25": 0.845,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.3791,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.3755,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3624,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3375,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2724,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.475,
+          "bm25": 10.525,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "matched_lines": [
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4028,
+          "bm25": 10.913,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4243,
+          "bm25": 4.274,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3638,
+          "bm25": 10.807,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4,
+          "bm25": 1.502,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.3761,
+          "bm25": 5.448,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.3708,
+          "bm25": 1.189,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3325,
+          "bm25": 5.891,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3393,
+          "bm25": 1.145,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.3845,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3623,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3543,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.3454,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.5343,
+          "bm25": 35.581,
+          "rrf": 0.03279,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5045,
+          "bm25": 14.672,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.4746,
+          "bm25": 6.351,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4567,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "matched_lines": [
+            "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+            "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.432,
+          "bm25": 1.928,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.4123,
+          "bm25": 2.15,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3627,
+          "bm25": 3.835,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3436,
+          "bm25": 1.502,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3588,
+          "bm25": 1.145,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.4233,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.3987,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3774,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3242,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_afa79e42fba9",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_afa79e42fba9:certification:0",
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "dense_sim": 0.5156,
+          "bm25": 13.829,
+          "rrf": 0.03279,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_afa79e42fba9:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_afa79e42fba9:skills:0",
+          "parent": "cv_afa79e42fba9:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4155,
+          "bm25": 2.807,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:education:0",
+          "parent": "cv_afa79e42fba9:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3971,
+          "bm25": 8.314,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:5",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4065,
+          "bm25": 1.934,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:2",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "dense_sim": 0.3652,
+          "bm25": 3.586,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:summary:0",
+          "parent": "cv_afa79e42fba9:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3882,
+          "bm25": 2.509,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:1",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3262,
+          "bm25": 1.598,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:2",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.282,
+          "bm25": 1.664,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:project:0",
+          "parent": "cv_afa79e42fba9:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3106,
+          "bm25": 1.528,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:4",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "dense_sim": 0.411,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:0",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3747,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:3",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "dense_sim": 0.3623,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_afa79e42fba9:experience:1",
+          "parent": "cv_afa79e42fba9:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "dense_sim": 0.3266,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_afa79e42fba9",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 88.33,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "BA7"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "phân tích yêu cầu"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 3,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+            }
+          ],
+          "reasoning": "CV có nhiều bằng chứng cho thấy ứng viên đã thực hiện phân tích nghiệp vụ và thu thập yêu cầu cho nhiều dự án khác nhau, bao gồm việc viết BRD và SRS, cũng như làm việc trực tiếp với khách hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2018,
+            "output_tokens": 203,
+            "seconds": 4.79
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "phân tích yêu cầu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"phân tích yêu cầu\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 3,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "phân tích yêu cầu"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"phân tích yêu cầu\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 4.79,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650"
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+              "matched_lines": [
+                "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+                "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 1,
+              "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 1,
+              "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức cao nhất là mức 3 do có mô hình hóa quy trình và dựng workflow liên quan đến quy trình nghiệp vụ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1994,
+            "output_tokens": 228,
+            "seconds": 5.18
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+                },
+                {
+                  "source": 1,
+                  "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 1,
+              "text": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+            },
+            {
+              "source": 1,
+              "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.18,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+              "matched_lines": [
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+                "- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc viết tài liệu cụ thể, nhưng chưa có thông tin về việc bộ tài liệu đó được sử dụng để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1657,
+            "output_tokens": 158,
+            "seconds": 3.8
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 2,
+              "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+            },
+            {
+              "source": 2,
+              "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức, với mức 3 là phân tích dữ liệu ra kết luận và khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1837,
+            "output_tokens": 193,
+            "seconds": 4.45
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 2,
+              "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+            },
+            {
+              "source": 2,
+              "text": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.45,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Giao tiếp tốt, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+              "matched_lines": [
+                "- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+                "- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Là nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)"
+            },
+            {
+              "source": 1,
+              "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+            },
+            {
+              "source": 1,
+              "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu tự nhận giải quyết vấn đề tốt, mức 2 có đề xuất cải tiến quy trình chuẩn hóa biểu mẫu nhập liệu, và mức 3 có kết quả đo được là giảm 35% lỗi sai dữ liệu đơn hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1754,
+            "output_tokens": 219,
+            "seconds": 5.03
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Là nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Là nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+            },
+            {
+              "source": 1,
+              "text": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "Là nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Là nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 5.03,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+              "matched_lines": [
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho thấy ứng viên đã làm việc trực tiếp với khách hàng, tiếp nhận yêu cầu thay đổi và hỗ trợ triển khai, đáp ứng đủ các điều kiện cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1937,
+            "output_tokens": 238,
+            "seconds": 5.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+                },
+                {
+                  "source": 1,
+                  "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 5.97,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (05/2026 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\n- Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.\n- Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.\n- Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.\n- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+              "matched_lines": [
+                "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+                "- Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_afa79e42fba9:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng và viết 24 user story cho ứng dụng đặt lịch logistics trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Quy tắc tra bảng: Không có mục học vấn khớp bảng ngành.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:education#0",
+              "text": "Học vấn: Marketing (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_afa79e42fba9:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1515,
+            "output_tokens": 126,
+            "seconds": 3.31
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.31,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_afa79e42fba9:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy); TOEIC 650"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 0,
+      "input_tokens": 12712,
+      "output_tokens": 1365
+    },
+    "parallel": 8,
+    "sequential_seconds": 32.53,
+    "seconds": 6.02,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.48,
+      "reference": "trung bình 44 hồ sơ đã chấm",
+      "total": 88.33,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.94,
+          "evidence": "Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 3,
+          "points": 25.0,
+          "shap": 8.52,
+          "evidence": "Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product backlog trên Jira.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 6.74,
+          "evidence": "Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp dụng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.39,
+          "evidence": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.09,
+          "evidence": "Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được trưởng phòng áp dụng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.88,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 1.59,
+          "evidence": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "missing_for_next": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.45,
+          "evidence": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA7",
+              "name": "Ngành học phù hợp",
+              "from": 0,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 90.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 88.33 so với hồ sơ tham chiếu 56.48 (trung bình 44 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +8.9 (\"Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất \"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.5 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\"); BA5 Cải tiến quy trình, giải quyết vấn đề +6.7 (\"Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp d\")\nKéo điểm xuống: BA7 Ngành học phù hợp -2.9\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA7\nPhản thực: nếu BA7 Ngành học phù hợp từ mức 0 lên 1 thì đề xuất chuyển thành đạt (90.0 điểm)."
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Chúng tôi xin thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi rất trân trọng thời gian và nỗ lực của bạn trong quá trình ứng tuyển. Chúc bạn sẽ tìm được cơ hội phù hợp trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 119,
+      "seconds": 2.2
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 88.33/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: BA7\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thống quản lý nhà sách; quản lý product back\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất Gỗ Thông, đang được 30 nhân viên sử dụng\"\n+ Làm việc với dữ liệu: \"Phân tích 120 nghìn dòng đơn hàng bằng SQL và Power BI, chỉ ra 3 nhóm sản phẩm lỗ và khuyến nghị điều chỉnh giá, được tr\"\n- Ngành học phù hợp (ghi chú Assessor: )\n\nGiải thích: điểm 88.33 so với hồ sơ tham chiếu 56.48 (trung bình 44 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +8.9 (\"Dựng workflow phê duyệt đề xuất trên n8n và Lark Base cho Công ty TNHH Nội thất \"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.5 (\"Làm việc với Nhà sách Trí Tuệ Việt thu thập yêu cầu, viết BRD và SRS cho hệ thốn\"); BA5 Cải tiến quy trình, giải quyết vấn đề +6.7 (\"Chuẩn hóa biểu mẫu nhập liệu, giảm 35% lỗi sai dữ liệu đơn hàng sau 2 tháng áp d\")\nKéo điểm xuống: BA7 Ngành học phù hợp -2.9\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA7\nPhản thực: nếu BA7 Ngành học phù hợp từ mức 0 lên 1 thì đề xuất chuyển thành đạt (90.0 điểm).",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 14.95,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2331,
+      "output_tokens": 452
+    },
+    {
+      "node": "index",
+      "seconds": 0.56,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 835
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.37,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.02,
+      "llm_calls": 7,
+      "input_tokens": 12712,
+      "output_tokens": 1365,
+      "decision": "reject_flag",
+      "total": 88.33,
+      "sequential_seconds": 32.53
+    },
+    {
+      "node": "explain",
+      "seconds": 0.2,
+      "llm_calls": 0,
+      "reference": "trung bình 44 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.21,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 119
+    }
+  ],
+  "seconds": 24.32
+}

@@ -1,0 +1,2944 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9d26ef0def54.pdf",
+  "cv_id": "cv_9d26ef0def54",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9d26ef0def54.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2255,
+      "output_tokens": 364,
+      "total_tokens": 2619,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.81,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Hệ thống thông tin",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Nhân viên part-time vận hành",
+          "start": "06/2026",
+          "end": "nay",
+          "description": "- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý giáo dục",
+          "role": null,
+          "description": "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": [
+            "Google Apps Script",
+            "JavaScript"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "Pandas",
+        "JavaScript",
+        "Zapier",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Looker Studio",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Microsoft Excel Expert (MOS)",
+        "Scrum Fundamentals Certified (SFC)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5769,
+          "bm25": 26.392,
+          "rrf": 0.03252,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.4855,
+          "bm25": 40.092,
+          "rrf": 0.03252,
+          "synonyms": [
+            "SQL",
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "matched_lines": [
+            "- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.4076,
+          "bm25": 5.749,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3902,
+          "bm25": 3.045,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3616,
+          "bm25": 5.134,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3698,
+          "bm25": 2.389,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.412,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4109,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3969,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3721,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3205,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2498,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5516,
+          "bm25": 4.707,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4223,
+          "bm25": 10.379,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.4145,
+          "bm25": 6.244,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4401,
+          "bm25": 2.073,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4061,
+          "bm25": 5.691,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3234,
+          "bm25": 11.55,
+          "rrf": 0.03028,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.385,
+          "bm25": 10.104,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4489,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4001,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.3975,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3924,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4905,
+          "bm25": 16.046,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4168,
+          "bm25": 7.047,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4318,
+          "bm25": 2.92,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3985,
+          "bm25": 3.388,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.3887,
+          "bm25": 4.07,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4458,
+          "bm25": 2.466,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3914,
+          "bm25": 2.674,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3852,
+          "bm25": 2.646,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3214,
+          "bm25": 2.674,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3716,
+          "bm25": 2.076,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3151,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4572,
+          "bm25": 13.83,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5515,
+          "bm25": 5.91,
+          "rrf": 0.03202,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4519,
+          "bm25": 7.612,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "matched_lines": [
+            "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.4453,
+          "bm25": 5.434,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3562,
+          "bm25": 10.289,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3882,
+          "bm25": 4.438,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.387,
+          "bm25": 5.256,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3451,
+          "bm25": 2.138,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3088,
+          "bm25": 2.97,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3174,
+          "bm25": 2.138,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4087,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3777,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5318,
+          "bm25": 14.229,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4211,
+          "bm25": 13.456,
+          "rrf": 0.032,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4395,
+          "bm25": 2.92,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3865,
+          "bm25": 2.466,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4063,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.401,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.3932,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.378,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3427,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.338,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3049,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2527,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5309,
+          "bm25": 34.435,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4489,
+          "bm25": 12.235,
+          "rrf": 0.03175,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4886,
+          "bm25": 8.146,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4378,
+          "bm25": 11.797,
+          "rrf": 0.03102,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "matched_lines": [
+            "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.449,
+          "bm25": 6.641,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.406,
+          "bm25": 9.437,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4379,
+          "bm25": 6.28,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4078,
+          "bm25": 7.437,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.4362,
+          "bm25": 6.777,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.407,
+          "bm25": 5.84,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4044,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.2924,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.5311,
+          "bm25": 21.201,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.5057,
+          "bm25": 25.106,
+          "rrf": 0.03227,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5211,
+          "bm25": 3.056,
+          "rrf": 0.032,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4518,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Google Apps Script, JavaScript",
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "matched_lines": [
+            "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.3584,
+          "bm25": 2.106,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3717,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3672,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3509,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3361,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3211,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3209,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.2985,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.4698,
+          "bm25": 3.98,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4932,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4628,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "matched_lines": [
+            "- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "matched_lines": [
+            "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4408,
+          "bm25": 5.748,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4214,
+          "bm25": 5.263,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4132,
+          "bm25": 4.853,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3881,
+          "bm25": 5.263,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4164,
+          "bm25": 0.681,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3554,
+          "bm25": 4.949,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3987,
+          "bm25": 3.388,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4113,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3162,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9d26ef0def54",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_9d26ef0def54:project:0",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4661,
+          "bm25": 38.674,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:skills:0",
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4586,
+          "bm25": 1.793,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_9d26ef0def54:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:0",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "dense_sim": 0.4491,
+          "bm25": 5.967,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:1",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4046,
+          "bm25": 9.703,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:experience:1",
+          "parent": "cv_9d26ef0def54:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4246,
+          "bm25": 9.179,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:2",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.436,
+          "bm25": 2.364,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:4",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3664,
+          "bm25": 2.582,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:activity:0",
+          "parent": "cv_9d26ef0def54:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 - 2025)",
+          "dense_sim": 0.3326,
+          "bm25": 2.97,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:project:3",
+          "parent": "cv_9d26ef0def54:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3185,
+          "bm25": 2.364,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:certification:0",
+          "parent": "cv_9d26ef0def54:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+          "dense_sim": 0.4417,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:summary:0",
+          "parent": "cv_9d26ef0def54:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3639,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9d26ef0def54:education:0",
+          "parent": "cv_9d26ef0def54:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3108,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_9d26ef0def54",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 48.33,
+    "system_decision": "reject",
+    "decision": "reject",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1703,
+            "output_tokens": 200,
+            "seconds": 4.85
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.85,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+              "matched_lines": [
+                "- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+            }
+          ],
+          "reasoning": "Ứng viên đã liệt kê MySQL trong mục kỹ năng và có kinh nghiệm viết truy vấn SQL với JOIN và GROUP BY, nhưng không có bằng chứng về thiết kế bảng, truy vấn phức tạp hoặc tối ưu truy vấn.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ Zapier mà không có bằng chứng về việc dựng luồng tự động hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1608,
+            "output_tokens": 178,
+            "seconds": 4.36
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.36,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê công cụ Zapier mà không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu hoặc chi tiết về các pipeline ETL.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng nào cho việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1573,
+            "output_tokens": 131,
+            "seconds": 3.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng REST API mà không có thông tin về việc gọi API để lấy dữ liệu hoặc tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc xử lý và chuẩn hóa bộ dữ liệu, nhưng không có thông tin về quy mô dữ liệu lớn và kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1754,
+            "output_tokens": 205,
+            "seconds": 5.23
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu lớn (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.24,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:summary#0",
+              "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+              "matched_lines": [
+                "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có nêu kỹ năng liên quan đến xử lý dữ liệu như MySQL và Pandas, đáp ứng mức 1. Ngoài ra, ứng viên đã xử lý và chuẩn hóa một bộ dữ liệu cụ thể, đáp ứng mức 2. Tuy nhiên, không có thông tin về việc xử lý dữ liệu lớn với quy mô cụ thể hoặc sử dụng kho dữ liệu đám mây, nên không đạt mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ BI là Looker Studio, nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1687,
+            "output_tokens": 170,
+            "seconds": 3.03
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.03,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:project#0",
+              "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database' nhưng không có bằng chứng cho các yêu cầu cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1899,
+            "output_tokens": 141,
+            "seconds": 3.82
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.83,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:summary#0",
+              "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+              "matched_lines": [
+                "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:project#0",
+              "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình JavaScript, có viết script xử lý dữ liệu nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1736,
+            "output_tokens": 145,
+            "seconds": 4.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:project#0",
+              "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Google Apps Script, JavaScript",
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:certification#0",
+              "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+              "matched_lines": [
+                "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+            }
+          ],
+          "reasoning": "CV chỉ nêu quan tâm tới quản trị doanh nghiệp thông qua đồ án môn học, nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1724,
+            "output_tokens": 172,
+            "seconds": 4.64
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.65,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Chuỗi cà phê Hạt Mộc (06/2026 – nay)\n- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+              "matched_lines": [
+                "- Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:certification#0",
+              "text": "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)",
+              "matched_lines": [
+                "Chứng chỉ: Microsoft Excel Expert (MOS); Scrum Fundamentals Certified (SFC)"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về giao tiếp tốt và phối hợp với bộ phận khác trong dự án, nhưng không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1716,
+            "output_tokens": 161,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9d26ef0def54:project#0",
+              "text": "Dự án: Hệ thống quản lý giáo dục\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_9d26ef0def54:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 4,
+      "input_tokens": 22038,
+      "output_tokens": 2296
+    },
+    "parallel": 8,
+    "sequential_seconds": 37.43,
+    "seconds": 6.95,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 4,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6638,
+        "output_tokens": 793
+      },
+      "seconds": 2.72
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.86,
+      "reference": "trung bình 35 hồ sơ đã chấm",
+      "total": 48.33,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.29,
+          "evidence": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.29,
+          "evidence": "Kỹ năng: MySQL, Pandas, JavaScript, Zapier, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.0,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.9,
+          "evidence": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.62,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.95,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu lớn (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.67,
+          "evidence": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.62,
+          "evidence": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.48,
+          "evidence": "Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 48.33 so với hồ sơ tham chiếu 52.86 (trung bình 35 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +1.9 (\"Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn C\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +0.9 (\"Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\"); DA7 Nền tảng lập trình +0.7 (\"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -2.3 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA3 Làm việc với API -2.0 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3, DA3 Làm việc với API từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA2, DA3, DA1, DA4"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "template_fallback",
+    "email": {
+      "subject": "[Yspace] Kết quả ứng tuyển vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian quan tâm và ứng tuyển vị trí Data Analyst tại Yspace. Sau khi cân nhắc, chúng tôi rất tiếc chưa thể tiếp tục với hồ sơ của bạn ở đợt tuyển dụng này.\n\nChúng tôi trân trọng sự quan tâm của bạn dành cho Yspace và mong có dịp đồng hành cùng bạn ở những cơ hội phù hợp hơn trong tương lai. Chúc bạn nhiều sức khỏe và thành công.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "rejected_llm_email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Data Analyst tại Yspace. Sau quá trình xem xét, chúng tôi rất tiếc phải thông báo rằng bạn không được mời tham gia phỏng vấn lần này.\n\nChúng tôi ghi nhận sự nỗ lực của bạn và chúc bạn sẽ tìm được cơ hội phù hợp trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [
+      "Email từ chối nhưng có câu mời phỏng vấn / trúng tuyển"
+    ],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 116,
+      "seconds": 2.4
+    },
+    "hr_summary": "Đề xuất: reject | tổng 48.33/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn Cơ sở dữ liệu về nội thất.\"\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\"\n+ Nền tảng lập trình: \"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n\nGiải thích: điểm 48.33 so với hồ sơ tham chiếu 52.86 (trung bình 35 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +1.9 (\"Viết truy vấn SQL (JOIN, GROUP BY) tổng hợp doanh thu theo tháng cho đồ án môn C\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +0.9 (\"Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\"); DA7 Nền tảng lập trình +0.7 (\"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -2.3 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA5 Báo cáo và dashboard -2.3 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA3 Làm việc với API -2.0 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3, DA3 Làm việc với API từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA2, DA3, DA1, DA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 14.03,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2255,
+      "output_tokens": 364
+    },
+    {
+      "node": "index",
+      "seconds": 0.82,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 549
+    },
+    {
+      "node": "retrieve",
+      "seconds": 1.3,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.96,
+      "llm_calls": 9,
+      "input_tokens": 15400,
+      "output_tokens": 1503,
+      "decision": "reject",
+      "total": 48.33,
+      "sequential_seconds": 37.43
+    },
+    {
+      "node": "review",
+      "seconds": 2.74,
+      "llm_calls": 4,
+      "input_tokens": 6638,
+      "output_tokens": 793,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 4,
+      "decision_before": "reject",
+      "decision": "reject"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.99,
+      "llm_calls": 0,
+      "reference": "trung bình 35 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.41,
+      "mode": "template_fallback",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 116
+    }
+  ],
+  "seconds": 29.28
+}

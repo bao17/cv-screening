@@ -1,0 +1,2926 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_fb6618927f05.docx",
+  "cv_id": "cv_fb6618927f05",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_fb6618927f05.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2317,
+      "output_tokens": 453,
+      "total_tokens": 2770,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 7.11,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "04/2026",
+          "end": "nay",
+          "description": "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý logistics",
+          "start": "2025",
+          "end": null,
+          "description": "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2025",
+          "end": "2026",
+          "description": "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+        },
+        {
+          "organization": "Cửa hàng thời trang Mây",
+          "title": "Nhân viên bán hàng",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "Power Automate",
+        "Power BI",
+        "Giao tiếp tốt",
+        "làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Chứng chỉ tin học văn phòng MOS Word"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5141,
+          "bm25": 22.617,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4016,
+          "bm25": 10.176,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.3804,
+          "bm25": 4.777,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4067,
+          "bm25": 3.002,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4015,
+          "bm25": 3.687,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3686,
+          "bm25": 3.694,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3442,
+          "bm25": 1.462,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2854,
+          "bm25": 3.107,
+          "rrf": 0.02885,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.3619,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3537,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3425,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3217,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3081,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2344,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5438,
+          "bm25": 8.066,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3934,
+          "bm25": 13.816,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3897,
+          "bm25": 11.525,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4303,
+          "bm25": 7.824,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.3964,
+          "bm25": 4.638,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3562,
+          "bm25": 7.942,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3753,
+          "bm25": 6.802,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3136,
+          "bm25": 11.455,
+          "rrf": 0.02957,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3113,
+          "bm25": 5.612,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3835,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3476,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3378,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.3375,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3317,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3674,
+          "bm25": 4.881,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4004,
+          "bm25": 2.799,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3223,
+          "bm25": 3.468,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.3914,
+          "bm25": 2.071,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.3466,
+          "bm25": 2.546,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3628,
+          "bm25": 1.844,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3053,
+          "bm25": 2.737,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3442,
+          "bm25": 2.267,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3543,
+          "bm25": 1.2,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3119,
+          "bm25": 2.506,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.433,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3027,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.2836,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2804,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.5045,
+          "bm25": 17.32,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5459,
+          "bm25": 10.507,
+          "rrf": 0.03202,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4506,
+          "bm25": 11.337,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.4782,
+          "bm25": 8.629,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "matched_lines": [
+            "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4459,
+          "bm25": 17.137,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3797,
+          "bm25": 10.025,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4402,
+          "bm25": 9.236,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.363,
+          "bm25": 9.922,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3793,
+          "bm25": 7.767,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.3566,
+          "bm25": 5.829,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3363,
+          "bm25": 2.296,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3191,
+          "bm25": 5.568,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2717,
+          "bm25": 3.044,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3243,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.426,
+          "bm25": 28.54,
+          "rrf": 0.03227,
+          "synonyms": [
+            "báo cáo",
+            "Tableau",
+            "báo cáo trực quan"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.4817,
+          "bm25": 15.341,
+          "rrf": 0.03226,
+          "synonyms": [
+            "dashboard",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.511,
+          "bm25": 9.822,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.365,
+          "bm25": 15.152,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.32,
+          "bm25": 5.415,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.392,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3789,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3619,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.341,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3277,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3175,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.2945,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2674,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2321,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5029,
+          "bm25": 18.753,
+          "rrf": 0.03279,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4985,
+          "bm25": 11.961,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4598,
+          "bm25": 11.628,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.4454,
+          "bm25": 14.099,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4486,
+          "bm25": 8.398,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4329,
+          "bm25": 9.07,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4063,
+          "bm25": 9.567,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3911,
+          "bm25": 10.453,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.407,
+          "bm25": 5.091,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4062,
+          "bm25": 2.401,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4449,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3592,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3461,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2662,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4929,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3375,
+          "bm25": 5.11,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.3045,
+          "bm25": 4.445,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3648,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3579,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3538,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3187,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3121,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.3057,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3007,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.299,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2958,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.2838,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.2615,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4717,
+          "bm25": 26.064,
+          "rrf": 0.03178,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4997,
+          "bm25": 6.589,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5058,
+          "bm25": 5.921,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4774,
+          "bm25": 6.589,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5002,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4104,
+          "bm25": 11.875,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.4471,
+          "bm25": 6.128,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.3978,
+          "bm25": 3.866,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3846,
+          "bm25": 1.153,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3389,
+          "bm25": 1.093,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4184,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3751,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3506,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2678,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_fb6618927f05",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:4",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "dense_sim": 0.4281,
+          "bm25": 27.439,
+          "rrf": 0.03202,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:7",
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4545,
+          "bm25": 17.601,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:0",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "dense_sim": 0.4425,
+          "bm25": 21.229,
+          "rrf": 0.032,
+          "synonyms": [
+            "trình bày",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:skills:0",
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4594,
+          "bm25": 2.192,
+          "rrf": 0.03089,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+          ]
+        },
+        {
+          "parent": "cv_fb6618927f05:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_fb6618927f05:experience:3",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4024,
+          "bm25": 12.728,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:8",
+          "parent": "cv_fb6618927f05:experience#3",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3913,
+          "bm25": 4.959,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:6",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3639,
+          "bm25": 4.472,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:5",
+          "parent": "cv_fb6618927f05:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3456,
+          "bm25": 2.486,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:activity:0",
+          "parent": "cv_fb6618927f05:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3006,
+          "bm25": 3.044,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:summary:0",
+          "parent": "cv_fb6618927f05:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3112,
+          "bm25": 1.267,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:1",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4022,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:certification:0",
+          "parent": "cv_fb6618927f05:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3725,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:experience:2",
+          "parent": "cv_fb6618927f05:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3679,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_fb6618927f05:education:0",
+          "parent": "cv_fb6618927f05:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2774,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_fb6618927f05",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 36.67,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "DA3"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "SQL cơ bản"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL cơ bản trong mục kỹ năng, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1556,
+            "output_tokens": 136,
+            "seconds": 3.27
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "SQL cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "SQL cơ bản"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.27,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ Power Automate mà không có bằng chứng về việc dựng luồng tự động hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1578,
+            "output_tokens": 164,
+            "seconds": 3.84
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.84,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas, Power Automate, Power BI"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên một số công cụ xử lý dữ liệu mà không có bằng chứng về việc làm sạch hay xử lý dữ liệu cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1782,
+            "output_tokens": 146,
+            "seconds": 3.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "SQL cơ bản, Pandas, Power Automate, Power BI"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas, Power Automate, Power BI"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+              "matched_lines": [
+                "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc sử dụng công cụ BI và tạo báo cáo, nhưng chưa có thông tin về việc tạo nhiều dashboard phục vụ người dùng thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1788,
+            "output_tokens": 212,
+            "seconds": 4.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+                },
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có nhắc đến việc xử lý và chuẩn hóa dữ liệu, nhưng không có bằng chứng về thiết kế mô hình dữ liệu hay tự thiết kế hệ thống dữ liệu.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1800,
+            "output_tokens": 160,
+            "seconds": 3.77
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.77,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê ngôn ngữ lập trình mà không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1534,
+            "output_tokens": 141,
+            "seconds": 3.39
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.39,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Nêu quan tâm tới quản trị doanh nghiệp"
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn liên quan đến quản trị doanh nghiệp và đã thực hiện đồ án về quy trình CRM, nhưng chưa có kinh nghiệm thực tế với hệ thống quản trị cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1774,
+            "output_tokens": 171,
+            "seconds": 3.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Nêu quan tâm tới quản trị doanh nghiệp"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Nêu quan tâm tới quản trị doanh nghiệp\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "Nêu quan tâm tới quản trị doanh nghiệp"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Nêu quan tâm tới quản trị doanh nghiệp\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 4,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về trình bày báo cáo và làm việc với khách hàng, bộ phận khác trong dự án, và mức 3 có câu trích về việc thường xuyên trình bày cho quản lý và tổ chức hướng dẫn cho nhân viên.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1898,
+            "output_tokens": 260,
+            "seconds": 5.74
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 4,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+                },
+                {
+                  "source": 3,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 4,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_fb6618927f05:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý logistics (2025 – ?)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Chuỗi cà phê Hạt Mộc (04/2026 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên."
+              ]
+            },
+            {
+              "parent": "cv_fb6618927f05:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 0,
+      "input_tokens": 13710,
+      "output_tokens": 1390
+    },
+    "parallel": 8,
+    "sequential_seconds": 32.46,
+    "seconds": 5.78,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.69,
+      "reference": "trung bình 18 hồ sơ đã chấm",
+      "total": 36.67,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -6.39,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.19,
+          "evidence": "SQL cơ bản",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.96,
+          "evidence": "SQL cơ bản, Pandas, Power Automate, Power BI",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.96,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.31,
+          "evidence": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.94,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, Power Automate, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.67,
+          "evidence": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.48,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.93,
+          "evidence": "Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.",
+          "missing_for_next": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 36.67 so với hồ sơ tham chiếu 52.69 (trung bình 18 hồ sơ đã chấm).\nKéo điểm lên: DA9 Trình bày báo cáo và phối hợp +2.3 (\"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướ\"); DA8 Hiểu biết vận hành và quản trị doanh nghiệp +1.7 (\"Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khá\"); DA5 Báo cáo và dashboard +0.9 (\"Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\")\nKéo điểm xuống: DA3 Làm việc với API -6.4; DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -3.0 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt."
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Data Analyst tại Yspace. Chúng tôi rất tiếc phải thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi sẽ lưu hồ sơ của bạn để xem xét cho các cơ hội trong tương lai. Chúc bạn thành công trong quá trình tìm kiếm công việc.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 114,
+      "seconds": 2.06
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 36.67/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: DA3\n+ Trình bày báo cáo và phối hợp: \"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 15 nhân viên.\"\n+ Báo cáo và dashboard: \"Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\"\n+ Hiểu biết vận hành và quản trị doanh nghiệp: \"Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\"\n- Làm việc với API (ghi chú Assessor: )\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n\nGiải thích: điểm 36.67 so với hồ sơ tham chiếu 52.69 (trung bình 18 hồ sơ đã chấm).\nKéo điểm lên: DA9 Trình bày báo cáo và phối hợp +2.3 (\"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướ\"); DA8 Hiểu biết vận hành và quản trị doanh nghiệp +1.7 (\"Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khá\"); DA5 Báo cáo và dashboard +0.9 (\"Làm báo cáo trực quan trên Tableau về hành vi mua hàng của khách khách sạn.\")\nKéo điểm xuống: DA3 Làm việc với API -6.4; DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -3.0 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 7.39,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2317,
+      "output_tokens": 453
+    },
+    {
+      "node": "index",
+      "seconds": 0.6,
+      "reused": false,
+      "chunks": 14,
+      "embedding_tokens": 755
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.37,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "DA3"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 5.78,
+      "llm_calls": 8,
+      "input_tokens": 13710,
+      "output_tokens": 1390,
+      "decision": "reject_flag",
+      "total": 36.67,
+      "sequential_seconds": 32.46
+    },
+    {
+      "node": "explain",
+      "seconds": 0.11,
+      "llm_calls": 0,
+      "reference": "trung bình 18 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.07,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 114
+    }
+  ],
+  "seconds": 16.35
+}

@@ -1,0 +1,3092 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_506c92c4179b.pdf",
+  "cv_id": "cv_506c92c4179b",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_506c92c4179b.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2302,
+      "output_tokens": 429,
+      "total_tokens": 2731,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.44,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học Bách khoa - Đại học Đà Nẵng",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Chuỗi cà phê Hạt Mộc",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "03/2025",
+          "end": "nay",
+          "description": "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý bán lẻ",
+          "role": null,
+          "description": "- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": [
+            "Zapier",
+            "PostgreSQL"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Business Analysis Fundamentals (Udemy)",
+        "Power BI Data Analyst Associate (PL-300)",
+        "TOEIC 650"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.6342,
+          "bm25": 29.013,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4819,
+          "bm25": 23.136,
+          "rrf": 0.03175,
+          "synonyms": [
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4898,
+          "bm25": 10.469,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.5326,
+          "bm25": 6.098,
+          "rrf": 0.03151,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.4446,
+          "bm25": 4.421,
+          "rrf": 0.03031,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+            "Công nghệ: Zapier, PostgreSQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4001,
+          "bm25": 9.799,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.382,
+          "bm25": 4.662,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.398,
+          "bm25": 1.369,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3943,
+          "bm25": 3.17,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3757,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.3379,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2511,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.5136,
+          "bm25": 20.46,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.5446,
+          "bm25": 18.693,
+          "rrf": 0.03226,
+          "synonyms": [
+            "ETL",
+            "pipeline"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.5553,
+          "bm25": 7.447,
+          "rrf": 0.0311,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.479,
+          "bm25": 11.128,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.5049,
+          "bm25": 6.477,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+          "matched_lines": [
+            "- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4122,
+          "bm25": 13.751,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.5068,
+          "bm25": 4.421,
+          "rrf": 0.02971,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 9.631,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3141,
+          "bm25": 11.948,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4038,
+          "bm25": 7.615,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4405,
+          "bm25": 4.131,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3744,
+          "bm25": 6.062,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.5606,
+          "bm25": 24.819,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "OAuth"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.4961,
+          "bm25": 16.585,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4759,
+          "bm25": 4.528,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.4827,
+          "bm25": 2.993,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+          "matched_lines": [
+            "Công nghệ: Zapier, PostgreSQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4255,
+          "bm25": 3.641,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4315,
+          "bm25": 3.493,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.414,
+          "bm25": 3.29,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.4496,
+          "bm25": 2.447,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.39,
+          "bm25": 2.794,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3464,
+          "bm25": 2.731,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3491,
+          "bm25": 2.021,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3154,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.597,
+          "bm25": 21.023,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4743,
+          "bm25": 14.662,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.6143,
+          "bm25": 9.126,
+          "rrf": 0.03132,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4644,
+          "bm25": 19.213,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4938,
+          "bm25": 9.451,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4652,
+          "bm25": 10.103,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4162,
+          "bm25": 9.872,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4486,
+          "bm25": 8.753,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4399,
+          "bm25": 7.924,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.4261,
+          "bm25": 2.469,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.4024,
+          "bm25": 4.452,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2937,
+          "bm25": 3.066,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.5133,
+          "bm25": 15.048,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.5492,
+          "bm25": 6.565,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4611,
+          "bm25": 10.739,
+          "rrf": 0.032,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4553,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4333,
+          "bm25": 2.035,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.3616,
+          "bm25": 5.539,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4232,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4109,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.3869,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3741,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2466,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.5992,
+          "bm25": 39.522,
+          "rrf": 0.03279,
+          "synonyms": [
+            "thiết kế hệ thống dữ liệu",
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.5645,
+          "bm25": 38.084,
+          "rrf": 0.03226,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.519,
+          "bm25": 17.393,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4702,
+          "bm25": 10.035,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4688,
+          "bm25": 7.949,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4249,
+          "bm25": 11.697,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4432,
+          "bm25": 8.58,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4246,
+          "bm25": 8.96,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4244,
+          "bm25": 8.082,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.3785,
+          "bm25": 5.985,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.3625,
+          "bm25": 4.894,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.2819,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.5248,
+          "bm25": 3.238,
+          "rrf": 0.03252,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4163,
+          "bm25": 3.778,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4081,
+          "bm25": 2.452,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4163,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.4105,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.402,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.374,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.361,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3453,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3177,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.2856,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.5131,
+          "bm25": 13.559,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4629,
+          "bm25": 27.257,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4591,
+          "bm25": 15.869,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4732,
+          "bm25": 9.11,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.4969,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+          ]
+        },
+        {
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.4443,
+          "bm25": 5.985,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4264,
+          "bm25": 5.21,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4298,
+          "bm25": 2.228,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.3756,
+          "bm25": 4.894,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4221,
+          "bm25": 0.575,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3365,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3163,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_506c92c4179b",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_506c92c4179b:experience:2",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4121,
+          "bm25": 16.357,
+          "rrf": 0.03178,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "matched_lines": [
+            "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_506c92c4179b:project:1",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4346,
+          "bm25": 4.71,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:0",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4419,
+          "bm25": 1.872,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:2",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4113,
+          "bm25": 4.527,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:0",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.",
+          "dense_sim": 0.3394,
+          "bm25": 5.091,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:project:3",
+          "parent": "cv_506c92c4179b:project#0",
+          "text": "Dự án: Hệ thống quản lý bán lẻ\nCông nghệ: Zapier, PostgreSQL",
+          "dense_sim": 0.345,
+          "bm25": 2.731,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:experience:1",
+          "parent": "cv_506c92c4179b:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.397,
+          "bm25": 1.502,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:activity:0",
+          "parent": "cv_506c92c4179b:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2022 - 2024)",
+          "dense_sim": 0.3265,
+          "bm25": 3.066,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:skills:0",
+          "parent": "cv_506c92c4179b:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+          "dense_sim": 0.4367,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:certification:0",
+          "parent": "cv_506c92c4179b:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4143,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:summary:0",
+          "parent": "cv_506c92c4179b:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_506c92c4179b:education:0",
+          "parent": "cv_506c92c4179b:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.2711,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_506c92c4179b",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 71.67,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1948,
+            "output_tokens": 187,
+            "seconds": 5.08
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.08,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:project#0",
+              "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+                "Công nghệ: Zapier, PostgreSQL"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            },
+            {
+              "source": 2,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            }
+          ],
+          "reasoning": "Ứng viên đã liệt kê MySQL trong kỹ năng, viết truy vấn JOIN và GROUP BY, và có kinh nghiệm thiết kế cơ sở dữ liệu, đáp ứng đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Zapier, PostgreSQL"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức độ, từ việc nêu tên công cụ đến việc thiết kế nhiều luồng ETL có xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1999,
+            "output_tokens": 185,
+            "seconds": 5.06
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Zapier, PostgreSQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Zapier, PostgreSQL"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.06,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:project#0",
+              "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+              "matched_lines": [
+                "- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Zapier, PostgreSQL"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho thấy ứng viên đã thiết kế nhiều luồng dữ liệu tự động, bao gồm cả việc xử lý lỗi và chạy định kỳ, đáp ứng đầy đủ yêu cầu của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "reasoning": "CV có đầy đủ bằng chứng cho cả 3 mức độ, từ việc nhắc đến API cho đến việc tích hợp nhiều API và xử lý xác thực, phân trang.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1902,
+            "output_tokens": 200,
+            "seconds": 5.34
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.34,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:project#0",
+              "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+              "matched_lines": [
+                "Công nghệ: Zapier, PostgreSQL"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng rõ ràng cho việc tích hợp nhiều API, xử lý xác thực, phân trang và lỗi, đáp ứng đầy đủ yêu cầu của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và mô tả việc làm sạch và xử lý dữ liệu cụ thể, nhưng thiếu thông tin về quy mô dữ liệu lớn và việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1916,
+            "output_tokens": 186,
+            "seconds": 5.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có thông tin về quy mô dữ liệu lớn (số dòng, GB) và sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "Ứng viên đã nêu tên BigQuery và mô tả việc làm sạch dữ liệu cụ thể, nhưng không có thông tin về quy mô dữ liệu lớn hoặc việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "reasoning": "CV có đề cập đến chứng chỉ Power BI, nhưng không có thông tin về việc dựng dashboard hoặc báo cáo cụ thể nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1846,
+            "output_tokens": 133,
+            "seconds": 4.05
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Power BI Data Analyst Associate (PL-300)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.05,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 3 được chứng minh bởi câu trích mô tả việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1979,
+            "output_tokens": 219,
+            "seconds": 5.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:project#0",
+              "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và mô tả việc viết script xử lý dữ liệu, nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1746,
+            "output_tokens": 199,
+            "seconds": 5.31
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.31,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            }
+          ],
+          "reasoning": "CV thể hiện sự quan tâm tới quản trị doanh nghiệp thông qua mục tiêu hỗ trợ doanh nghiệp ra quyết định, nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1910,
+            "output_tokens": 167,
+            "seconds": 4.77
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.77,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy); Power BI Data Analyst Associate (PL-300); TOEIC 650"
+              ]
+            },
+            {
+              "parent": "cv_506c92c4179b:project#0",
+              "text": "Dự án: Hệ thống quản lý bán lẻ\n- Dựng luồng Zapier tự động chép đơn hàng mới từ KiotViet sang Google Sheets.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Zapier, PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Không có bằng chứng nào trong CV chứng minh cho các mức độ yêu cầu của tiêu chí DA9.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1801,
+            "output_tokens": 142,
+            "seconds": 3.73
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh 'giao tiếp tốt'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.01,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_506c92c4179b:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Chuỗi cà phê Hạt Mộc (03/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+              "matched_lines": [
+                "- Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 10,
+      "review_calls": 4,
+      "input_tokens": 26514,
+      "output_tokens": 2650
+    },
+    "parallel": 8,
+    "sequential_seconds": 46.43,
+    "seconds": 10.07,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7765,
+        "output_tokens": 885
+      },
+      "seconds": 2.76
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.87,
+      "reference": "trung bình 52 hồ sơ đã chấm",
+      "total": 71.67,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.5,
+          "evidence": "Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 6.92,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.81,
+          "evidence": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.85,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh 'giao tiếp tốt'.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.24,
+          "evidence": "Power BI Data Analyst Associate (PL-300)",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.28,
+          "evidence": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.83,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "Cần có thông tin về quy mô dữ liệu lớn (số dòng, GB) và sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.71,
+          "evidence": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.26,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 65.0,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        }
+      ],
+      "check": -0.0,
+      "text": "Giải thích: điểm 71.67 so với hồ sơ tham chiếu 55.87 (trung bình 52 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +7.5 (\"Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAu\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +6.9 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Pytho\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.8 (\"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -2.9 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.7 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst",
+      "body": "Chào bạn,\n\nChúng tôi xin thông báo rằng bạn đã được chọn để tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian: [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm về cơ hội hợp tác.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107,
+      "seconds": 2.28
+    },
+    "hr_summary": "Đề xuất: pass | tổng 71.67/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm DA1 mức 3, Assessor mức 2: Ứng viên đã liệt kê MySQL trong kỹ năng, viết truy vấn JOIN và GROUP BY, và có kinh nghiệm thiết kế cơ sở dữ liệu, đáp ứ\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự ch\"\n+ Làm việc với API: \"Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang \"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập yêu cầu với chủ doanh nghiệp, thiết kế \"\n- Trình bày báo cáo và phối hợp (ghi chú Assessor: Câu trích chứng minh 'giao tiếp tốt'.)\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 71.67 so với hồ sơ tham chiếu 55.87 (trung bình 52 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +7.5 (\"Tích hợp API TikTok Shop và Google Sheets API vào hệ thống báo cáo: xác thực OAu\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +6.9 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Haravan, làm sạch bằng Pytho\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.8 (\"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty CP Du lịch Biển Xanh: thu thập\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -2.9 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.7 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 11.3,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2302,
+      "output_tokens": 429
+    },
+    {
+      "node": "index",
+      "seconds": 0.74,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 653
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.22,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 10.07,
+      "llm_calls": 10,
+      "input_tokens": 18749,
+      "output_tokens": 1765,
+      "decision": "pass",
+      "total": 71.67,
+      "sequential_seconds": 46.43
+    },
+    {
+      "node": "review",
+      "seconds": 2.76,
+      "llm_calls": 4,
+      "input_tokens": 7765,
+      "output_tokens": 885,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 3,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.09,
+      "llm_calls": 0,
+      "reference": "trung bình 52 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.28,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107
+    }
+  ],
+  "seconds": 27.47
+}

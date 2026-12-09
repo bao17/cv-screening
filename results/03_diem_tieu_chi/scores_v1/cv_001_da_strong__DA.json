@@ -1,0 +1,652 @@
+{
+  "cv_id": "cv_001_da_strong",
+  "job_id": "DA",
+  "rubric_version": "0.1.1-draft",
+  "model": "gpt-4o-mini",
+  "total": 93.33,
+  "system_decision": "pass",
+  "decision": "needs_review",
+  "required_zero": [],
+  "flagged_criteria": [
+    "DA6"
+  ],
+  "criteria": [
+    {
+      "criterion_id": "DA1",
+      "name": "SQL và cơ sở dữ liệu quan hệ",
+      "type": "required",
+      "weight": 20.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA1",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng."
+          }
+        ],
+        "reasoning": "Người ứng viên đã thể hiện khả năng thiết kế bảng và viết truy vấn phức tạp bằng cách sử dụng window function trong công việc thực tế. Điều này cho thấy họ có kinh nghiệm vững vàng trong việc làm việc với cơ sở dữ liệu quan hệ và SQL.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1273,
+          "output_tokens": 118,
+          "seconds": 3.04
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.",
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA2",
+      "name": "Tích hợp và tự động hóa luồng dữ liệu",
+      "type": "required",
+      "weight": 15.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA2",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 2,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+          }
+        ],
+        "reasoning": "Ứng viên đã mô tả rõ ràng việc dựng 6 kịch bản trên Make để đồng bộ dữ liệu giữa hai ứng dụng (website Haravan và CRM), có tính năng chạy định kỳ và cảnh báo khi có lỗi, điều này cho thấy khả năng tích hợp và tự động hóa luồng dữ liệu ở mức cao.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1284,
+          "output_tokens": 126,
+          "seconds": 2.71
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 2,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.",
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA3",
+      "name": "Làm việc với API",
+      "type": "required",
+      "weight": 15.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA3",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+          }
+        ],
+        "reasoning": "Ứng viên đã mô tả rõ ràng việc gọi REST API để lấy dữ liệu từ Haravan và Google Sheets, đồng thời xử lý phân trang và token hết hạn, cho thấy khả năng tích hợp nhiều API vào hệ thống.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1213,
+          "output_tokens": 98,
+          "seconds": 1.69
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA4",
+      "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA4",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          }
+        ],
+        "reasoning": "Ứng viên đã xử lý một bộ dữ liệu lớn với quy mô 2,3 triệu dòng và sử dụng BigQuery, đáp ứng đầy đủ yêu cầu của tiêu chí DA4 ở mức cao nhất.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1332,
+          "output_tokens": 88,
+          "seconds": 1.38
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#1",
+            "text": "Kinh nghiệm: Thực tập sinh phân tích dữ liệu tại Công ty CP Logistics Sông Hàn (01/2024 – 06/2024)\nLàm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành.\nTrình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần.",
+            "matched_lines": [
+              "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA5",
+      "name": "Báo cáo và dashboard",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA5",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 2,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          }
+        ],
+        "reasoning": "Ứng viên đã tạo ra báo cáo trực quan trên Looker Studio và cập nhật hằng ngày, cho thấy khả năng làm việc với dashboard phục vụ cho việc ra quyết định trong công việc. Điều này đáp ứng tiêu chí mức 3 vì báo cáo được sử dụng trong họp giao ban và có tính định kỳ.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1208,
+          "output_tokens": 119,
+          "seconds": 1.92
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 2,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA6",
+      "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 2,
+      "flags": [
+        "validator_failed"
+      ],
+      "assessment": {
+        "criterion_id": "DA6",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng."
+          },
+          {
+            "source": 1,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu."
+          }
+        ],
+        "reasoning": "Mức 2 vì ứng viên đã thiết kế lược đồ dữ liệu cho hệ thống quản lý đơn hàng và thu thập yêu cầu để đồng bộ hóa dữ liệu từ nhiều nguồn khác nhau. Tuy nhiên, không có bằng chứng cho thấy ứng viên tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1404,
+          "output_tokens": 146,
+          "seconds": 2.6
+        }
+      },
+      "validation": {
+        "ok": false,
+        "issues": [
+          "Câu trích không có nguyên văn trong ngữ cảnh: \"Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng.\"",
+          "Câu trích không có nguyên văn trong ngữ cảnh: \"Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu.\"",
+          "Chấm 2 điểm nhưng không có câu trích hợp lệ nào làm bằng chứng"
+        ],
+        "valid_quotes": [],
+        "invalid_quotes": [
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng."
+          },
+          {
+            "source": 1,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu."
+          }
+        ],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 2,
+          "issues": [
+            "Câu trích không có nguyên văn trong ngữ cảnh: \"Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng.\"",
+            "Câu trích không có nguyên văn trong ngữ cảnh: \"Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu.\"",
+            "Chấm 2 điểm nhưng không có câu trích hợp lệ nào làm bằng chứng"
+          ]
+        },
+        {
+          "score": 2,
+          "issues": [
+            "Câu trích không có nguyên văn trong ngữ cảnh: \"Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng.\"",
+            "Câu trích không có nguyên văn trong ngữ cảnh: \"Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu.\"",
+            "Chấm 2 điểm nhưng không có câu trích hợp lệ nào làm bằng chứng"
+          ]
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.",
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:summary#0",
+            "text": "Mục tiêu: Xây dựng hệ thống dữ liệu giúp doanh nghiệp vừa và nhỏ ra quyết định nhanh hơn.",
+            "matched_lines": [
+              "Mục tiêu: Xây dựng hệ thống dữ liệu giúp doanh nghiệp vừa và nhỏ ra quyết định nhanh hơn."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA7",
+      "name": "Nền tảng lập trình",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 2,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA7",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Python (pandas, requests)"
+          }
+        ],
+        "reasoning": "Người ứng viên đã liệt kê ngôn ngữ lập trình Python trong phần kỹ năng, và có kinh nghiệm gọi REST API bằng Python, điều này cho thấy họ có khả năng viết script xử lý dữ liệu. Tuy nhiên, không có thông tin cụ thể về việc viết script hoàn chỉnh cho các tác vụ xử lý dữ liệu, nên không thể đạt mức 3.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1204,
+          "output_tokens": 107,
+          "seconds": 1.57
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Python (pandas, requests)"
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 2,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA8",
+      "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+      "type": "preferred",
+      "weight": 5.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA8",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+          },
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng."
+          }
+        ],
+        "reasoning": "Ứng viên đã thực hiện các công việc liên quan đến hệ thống quản trị doanh nghiệp thực tế, như đồng bộ đơn hàng từ CRM và thiết kế lược đồ cho hệ thống quản lý đơn hàng, cho thấy họ có kinh nghiệm làm việc với hệ thống quản trị doanh nghiệp.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1256,
+          "output_tokens": 161,
+          "seconds": 2.96
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+          },
+          {
+            "source": 1,
+            "text": "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.",
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA9",
+      "name": "Trình bày báo cáo và phối hợp",
+      "type": "preferred",
+      "weight": 5.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA9",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          },
+          {
+            "source": 2,
+            "text": "Trình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần."
+          }
+        ],
+        "reasoning": "Ứng viên đã có kinh nghiệm trình bày báo cáo cho ban giám đốc và trưởng phòng vận hành, cho thấy khả năng giao tiếp và phối hợp hiệu quả với các bộ phận khác. Điều này đáp ứng yêu cầu của mức 3 khi thường xuyên trình bày cho quản lý hoặc khách hàng.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1265,
+          "output_tokens": 146,
+          "seconds": 1.79
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          },
+          {
+            "source": 2,
+            "text": "Trình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#1",
+            "text": "Kinh nghiệm: Thực tập sinh phân tích dữ liệu tại Công ty CP Logistics Sông Hàn (01/2024 – 06/2024)\nLàm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành.\nTrình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần.",
+            "matched_lines": [
+              "Trình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần."
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "assessor_calls": 10,
+    "review_calls": 0,
+    "input_tokens": 12712,
+    "output_tokens": 1264
+  },
+  "query_embedding_tokens": 0,
+  "seconds": 24.02
+}

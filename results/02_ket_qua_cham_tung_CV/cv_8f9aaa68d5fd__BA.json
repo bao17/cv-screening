@@ -1,0 +1,2434 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_8f9aaa68d5fd.docx",
+  "cv_id": "cv_8f9aaa68d5fd",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_8f9aaa68d5fd.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2236,
+      "output_tokens": 334,
+      "total_tokens": 2570,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 4.98,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Marketing",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Thực tập sinh Phân tích nghiệp vụ",
+          "start": "06/2026",
+          "end": "nay",
+          "description": "- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        },
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": null,
+          "description": "- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "technologies": [
+            "Excel",
+            "Google Sheets"
+          ]
+        }
+      ],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Giải quyết vấn đề tốt",
+        "Giao tiếp tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Chứng chỉ tin học văn phòng MOS Word"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2023 – 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5777,
+          "bm25": 20.152,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4993,
+          "bm25": 23.13,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4796,
+          "bm25": 17.271,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4796,
+          "bm25": 15.387,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4712,
+          "bm25": 10.34,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+            "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.403,
+          "bm25": 17.118,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.4074,
+          "bm25": 5.275,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.3979,
+          "bm25": 1.886,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3629,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.2607,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4141,
+          "bm25": 24.176,
+          "rrf": 0.03227,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.3309,
+          "bm25": 18.775,
+          "rrf": 0.03041,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.458,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3861,
+          "bm25": 6.692,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3916,
+          "bm25": 5.293,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3677,
+          "bm25": 5.545,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.4145,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.365,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3647,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3313,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3223,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4683,
+          "bm25": 15.524,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4184,
+          "bm25": 18.743,
+          "rrf": 0.03154,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4468,
+          "bm25": 10.264,
+          "rrf": 0.03151,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4452,
+          "bm25": 11.535,
+          "rrf": 0.0315,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4413,
+          "bm25": 13.263,
+          "rrf": 0.0315,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4265,
+          "bm25": 4.058,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3526,
+          "bm25": 4.058,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.352,
+          "bm25": 3.724,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.327,
+          "bm25": 2.696,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.3682,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3015,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5705,
+          "bm25": 24.549,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.5514,
+          "bm25": 23.418,
+          "rrf": 0.032,
+          "synonyms": [
+            "số liệu",
+            "Excel"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.5465,
+          "bm25": 23.559,
+          "rrf": 0.032,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4519,
+          "bm25": 8.643,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.\nCông nghệ: Excel, Google Sheets",
+          "matched_lines": [
+            "- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+            "Công nghệ: Excel, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4266,
+          "bm25": 9.409,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4404,
+          "bm25": 3.826,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4275,
+          "bm25": 3.826,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.3354,
+          "bm25": 4.481,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4312,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3375,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.2855,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.4708,
+          "bm25": 34.427,
+          "rrf": 0.03279,
+          "synonyms": [
+            "cải tiến",
+            "giảm thời gian xử lý"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3646,
+          "bm25": 26.365,
+          "rrf": 0.032,
+          "synonyms": [
+            "giải quyết vấn đề"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4027,
+          "bm25": 10.853,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.3635,
+          "bm25": 1.288,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3325,
+          "bm25": 5.878,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3334,
+          "bm25": 2.998,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.3356,
+          "bm25": 1.029,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3496,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3314,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3206,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.2995,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4518,
+          "bm25": 7.39,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4235,
+          "bm25": 8.88,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.428,
+          "bm25": 2.785,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.354,
+          "bm25": 8.566,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3686,
+          "bm25": 5.301,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.3194,
+          "bm25": 4.53,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.3396,
+          "bm25": 1.288,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3774,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3541,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.324,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3015,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_8f9aaa68d5fd",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:skills:0",
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4722,
+          "bm25": 7.076,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:certification:0",
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3416,
+          "bm25": 24.223,
+          "rrf": 0.0311,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8f9aaa68d5fd:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8f9aaa68d5fd:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "matched_lines": [
+            "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:education:0",
+          "parent": "cv_8f9aaa68d5fd:education#0",
+          "text": "Học vấn: Marketing (2022 – 2026)",
+          "dense_sim": 0.3971,
+          "bm25": 8.262,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:summary:0",
+          "parent": "cv_8f9aaa68d5fd:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3882,
+          "bm25": 2.498,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:1",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Excel, Google Sheets",
+          "dense_sim": 0.3569,
+          "bm25": 4.68,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:activity:0",
+          "parent": "cv_8f9aaa68d5fd:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3232,
+          "bm25": 7.137,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:0",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "dense_sim": 0.3198,
+          "bm25": 1.714,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:project:0",
+          "parent": "cv_8f9aaa68d5fd:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "dense_sim": 0.2884,
+          "bm25": 1.506,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:1",
+          "parent": "cv_8f9aaa68d5fd:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3955,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:2",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3684,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8f9aaa68d5fd:experience:3",
+          "parent": "cv_8f9aaa68d5fd:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.344,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_8f9aaa68d5fd",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 43.33,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "BA2"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu (BA)' nhưng không có bằng chứng cụ thể về việc thu thập và phân tích yêu cầu cho một dự án.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1815,
+            "output_tokens": 167,
+            "seconds": 4.51
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.51,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#1",
+              "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+                "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nhắc đến kỹ năng phân tích yêu cầu (BA) một cách chung chung mà không có thông tin cụ thể về việc thu thập, phân tích yêu cầu cho một dự án cụ thể hoặc làm việc với khách hàng thật.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ liên quan đến phân tích quy trình mà không có bằng chứng cụ thể về việc vẽ quy trình nghiệp vụ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1714,
+            "output_tokens": 161,
+            "seconds": 4.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc cải tiến quy trình xử lý đơn hoàn trả, nhưng không có thông tin về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc 'Viết tài liệu', nhưng không có bằng chứng cụ thể nào về việc viết tài liệu SOP hay tài liệu theo chuẩn để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1813,
+            "output_tokens": 142,
+            "seconds": 3.42
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.42,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#1",
+              "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng viết tài liệu chung chung, không có bằng chứng về việc viết tài liệu cụ thể như SOP hay đặc tả chức năng, và cũng không có thông tin về việc chuyển giao tài liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 2,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng Excel nâng cao và cụ thể trong việc tổng hợp số liệu bán hàng, nhưng chưa có bằng chứng về phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1741,
+            "output_tokens": 163,
+            "seconds": 4.25
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 2,
+              "text": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.25,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.\nCông nghệ: Excel, Google Sheets",
+              "matched_lines": [
+                "- Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+                "Công nghệ: Excel, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giải quyết vấn đề tốt"
+            },
+            {
+              "source": 1,
+              "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+            },
+            {
+              "source": 1,
+              "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về việc tự nhận giải quyết vấn đề tốt. Mức 2 và 3 đều có câu trích về việc cải tiến quy trình và kết quả đo được là giảm thời gian xử lý.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1678,
+            "output_tokens": 196,
+            "seconds": 4.7
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giải quyết vấn đề tốt"
+            },
+            {
+              "source": 1,
+              "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+            },
+            {
+              "source": 1,
+              "text": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày."
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với kỹ năng giao tiếp tốt, không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1573,
+            "output_tokens": 130,
+            "seconds": 4.23
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm việc với khách hàng hoặc người dùng trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.23,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:education#0",
+              "text": "Học vấn: Marketing (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "reasoning": "CV có chứng minh cho việc ham học hỏi nhưng không có bằng chứng cho các khóa học hoặc chứng chỉ ngoài chương trình chính khóa.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1597,
+            "output_tokens": 123,
+            "seconds": 4.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8f9aaa68d5fd:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8f9aaa68d5fd:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+              "matched_lines": [
+                "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 3,
+      "input_tokens": 17273,
+      "output_tokens": 1586
+    },
+    "parallel": 8,
+    "sequential_seconds": 29.65,
+    "seconds": 4.71,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 2,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 5342,
+        "output_tokens": 504
+      },
+      "seconds": 2.38
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 57.19,
+      "reference": "trung bình 45 hồ sơ đã chấm",
+      "total": 43.33,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.33,
+          "evidence": "Phân tích yêu cầu (BA)",
+          "missing_for_next": "CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 6.59,
+          "evidence": "Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.59,
+          "evidence": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.44,
+          "evidence": "Viết tài liệu",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.37,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Làm việc với khách hàng hoặc người dùng trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.22,
+          "evidence": "Ham học hỏi",
+          "missing_for_next": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.15,
+          "evidence": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.67,
+          "evidence": "Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.",
+          "missing_for_next": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 4,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 43.33 so với hồ sơ tham chiếu 57.19 (trung bình 45 hồ sơ đã chấm).\nKéo điểm lên: BA5 Cải tiến quy trình, giải quyết vấn đề +6.6 (\"Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ng\"); BA4 Làm việc với dữ liệu +0.7 (\"Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng k\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng ); BA2 Mô hình hóa quy trình, xây dựng workflow -4.6 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.4 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 1 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 43.33/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): BA2 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm BA2 mức 2, Assessor mức 1: CV có đề cập đến việc cải tiến quy trình xử lý đơn hoàn trả, nhưng không có thông tin về việc thiết kế quy trình liên ph\n+ Cải tiến quy trình, giải quyết vấn đề: \"Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ngày.\"\n+ Làm việc với dữ liệu: \"Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng kinh doanh.\"\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n\nGiải thích: điểm 43.33 so với hồ sơ tham chiếu 57.19 (trung bình 45 hồ sơ đã chấm).\nKéo điểm lên: BA5 Cải tiến quy trình, giải quyết vấn đề +6.6 (\"Cải tiến quy trình xử lý đơn hoàn trả, giảm thời gian xử lý từ 4 ngày xuống 1 ng\"); BA4 Làm việc với dữ liệu +0.7 (\"Dùng Excel (PivotTable, XLOOKUP) tổng hợp số liệu bán hàng hằng tuần cho phòng k\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng ); BA2 Mô hình hóa quy trình, xây dựng workflow -4.6 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.4 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 1 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.06,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2236,
+      "output_tokens": 334
+    },
+    {
+      "node": "index",
+      "seconds": 0.62,
+      "reused": false,
+      "chunks": 11,
+      "embedding_tokens": 515
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.35,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 4.71,
+      "llm_calls": 7,
+      "input_tokens": 11931,
+      "output_tokens": 1082,
+      "decision": "reject",
+      "total": 43.33,
+      "sequential_seconds": 29.65
+    },
+    {
+      "node": "review",
+      "seconds": 2.38,
+      "llm_calls": 3,
+      "input_tokens": 5342,
+      "output_tokens": 504,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3"
+      ],
+      "agreed": 2,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.07,
+      "llm_calls": 0,
+      "reference": "trung bình 45 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 13.22
+}

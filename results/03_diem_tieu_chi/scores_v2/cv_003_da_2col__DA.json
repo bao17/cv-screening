@@ -1,0 +1,827 @@
+{
+  "cv_id": "cv_003_da_2col",
+  "job_id": "DA",
+  "rubric_version": "0.1.2-draft",
+  "model": "gpt-4o-mini",
+  "total": 31.67,
+  "system_decision": "reject_flag",
+  "decision": "reject_flag",
+  "required_zero": [
+    "DA2"
+  ],
+  "flagged_criteria": [],
+  "criteria": [
+    {
+      "criterion_id": "DA1",
+      "name": "SQL và cơ sở dữ liệu quan hệ",
+      "type": "required",
+      "weight": 20.0,
+      "score": 1,
+      "claimed_score": 1,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA1",
+        "score": 1,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          }
+        ],
+        "reasoning": "CV có liệt kê kỹ năng SQL, nhưng không có bằng chứng nào cho việc viết truy vấn hay thiết kế bảng.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1424,
+          "output_tokens": 149,
+          "seconds": 2.14
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 1,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 1,
+          "supported": 1,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:skills#0",
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+            "matched_lines": [
+              "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA2",
+      "name": "Tích hợp và tự động hóa luồng dữ liệu",
+      "type": "required",
+      "weight": 15.0,
+      "score": 0,
+      "claimed_score": 0,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA2",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "CV không cung cấp bất kỳ thông tin nào về công cụ tích hợp và tự động hóa luồng dữ liệu.",
+        "confidence": "low",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1446,
+          "output_tokens": 137,
+          "seconds": 1.77
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": false,
+            "quotes": [],
+            "missing": "Nêu tên công cụ (n8n, Make, Zapier)"
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 0,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 0,
+          "supported": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:skills#0",
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+            "matched_lines": [
+              "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA3",
+      "name": "Làm việc với API",
+      "type": "required",
+      "weight": 15.0,
+      "score": 1,
+      "claimed_score": 1,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA3",
+        "score": 1,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "API"
+          }
+        ],
+        "reasoning": "CV chỉ đề cập đến từ 'API' mà không có bằng chứng nào cho việc gọi API hay tích hợp API vào hệ thống.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1481,
+          "output_tokens": 127,
+          "seconds": 1.66
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "API"
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể."
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi."
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 1,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "API"
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 1,
+          "supported": 1,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:experience#0",
+            "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+            "matched_lines": [
+              "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA4",
+      "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 1,
+      "claimed_score": 1,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA4",
+        "score": 1,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Công nghệ: Python, pandas"
+          }
+        ],
+        "reasoning": "CV chỉ nêu tên công cụ xử lý dữ liệu là pandas, không có thông tin về việc làm sạch hay xử lý một bộ dữ liệu cụ thể, cũng như không có thông tin về quy mô dữ liệu lớn hay kho dữ liệu đám mây.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1505,
+          "output_tokens": 161,
+          "seconds": 1.97
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "Công nghệ: Python, pandas"
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 1,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Công nghệ: Python, pandas"
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 1,
+          "supported": 1,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:project#0",
+            "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+            "matched_lines": [
+              "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+              "Công nghệ: Python, pandas"
+            ]
+          },
+          {
+            "parent": "cv_003_da_2col:summary#0",
+            "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+            "matched_lines": [
+              "Mục tiêu: Ứng tuyển: Data Analyst"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA5",
+      "name": "Báo cáo và dashboard",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 2,
+      "claimed_score": 2,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA5",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 2,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          },
+          {
+            "source": 1,
+            "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+          }
+        ],
+        "reasoning": "CV có đề cập đến việc xây dựng báo cáo Power BI và nêu tên công cụ BI, nhưng chưa có bằng chứng về nhiều dashboard phục vụ người dùng thật.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1525,
+          "output_tokens": 163,
+          "seconds": 1.99
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": true,
+            "quotes": [
+              {
+                "source": 2,
+                "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 2,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Không có bằng chứng về việc nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 2,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 2,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          },
+          {
+            "source": 1,
+            "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 2,
+          "supported": 2,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:experience#0",
+            "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+            "matched_lines": [
+              "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+              "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+            ]
+          },
+          {
+            "parent": "cv_003_da_2col:skills#0",
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+            "matched_lines": [
+              "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA6",
+      "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 0,
+      "claimed_score": 0,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA6",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "CV không cung cấp bất kỳ bằng chứng nào liên quan đến việc phân tích yêu cầu và thiết kế hệ thống dữ liệu.",
+        "confidence": "low",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1442,
+          "output_tokens": 162,
+          "seconds": 1.84
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": false,
+            "quotes": [],
+            "missing": "CV không có bằng chứng cho 'phân tích yêu cầu' hoặc 'thiết kế database' chung chung."
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "CV không có bằng chứng cho 'thiết kế mô hình dữ liệu (ERD)' hoặc 'thu thập yêu cầu cho một hệ thống'."
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "CV không có bằng chứng cho 'tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng'."
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 0,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 0,
+          "supported": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:summary#0",
+            "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+            "matched_lines": [
+              "Mục tiêu: Ứng tuyển: Data Analyst"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA7",
+      "name": "Nền tảng lập trình",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 2,
+      "claimed_score": 2,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA7",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          },
+          {
+            "source": 2,
+            "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+          }
+        ],
+        "reasoning": "CV có liệt kê ngôn ngữ lập trình Python, và có dự án phân tích dữ liệu sử dụng Python, nhưng không có thông tin về dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1487,
+          "output_tokens": 168,
+          "seconds": 1.89
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 2,
+            "met": true,
+            "quotes": [
+              {
+                "source": 2,
+                "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 2,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          },
+          {
+            "source": 2,
+            "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 2,
+          "supported": 2,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:skills#0",
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+            "matched_lines": [
+              "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            ]
+          },
+          {
+            "parent": "cv_003_da_2col:project#0",
+            "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+            "matched_lines": [
+              "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+              "Công nghệ: Python, pandas"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA8",
+      "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+      "type": "preferred",
+      "weight": 5.0,
+      "score": 0,
+      "claimed_score": 0,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA8",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "CV không cung cấp bằng chứng nào cho các mức độ yêu cầu về hiểu biết vận hành và quản trị doanh nghiệp.",
+        "confidence": "low",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1511,
+          "output_tokens": 116,
+          "seconds": 1.58
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": false,
+            "quotes": [],
+            "missing": "Nêu quan tâm tới quản trị doanh nghiệp."
+          },
+          {
+            "level": 2,
+            "met": false,
+            "quotes": [],
+            "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM."
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp."
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 0,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 0,
+          "supported": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:experience#0",
+            "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+            "matched_lines": [
+              "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+            ]
+          },
+          {
+            "parent": "cv_003_da_2col:skills#0",
+            "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+            "matched_lines": [
+              "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "DA9",
+      "name": "Trình bày báo cáo và phối hợp",
+      "type": "preferred",
+      "weight": 5.0,
+      "score": 2,
+      "claimed_score": 2,
+      "method": "llm",
+      "flags": [],
+      "assessment": {
+        "criterion_id": "DA9",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+          }
+        ],
+        "reasoning": "CV có bằng chứng về việc trình bày báo cáo nhưng không có thông tin về việc thường xuyên trình bày cho quản lý hoặc khách hàng.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1606,
+          "output_tokens": 156,
+          "seconds": 2.15
+        },
+        "levels": [
+          {
+            "level": 1,
+            "met": false,
+            "quotes": [],
+            "missing": "Không có câu trích nào chứng minh tự nhận 'giao tiếp tốt'"
+          },
+          {
+            "level": 2,
+            "met": true,
+            "quotes": [
+              {
+                "source": 1,
+                "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+              }
+            ],
+            "missing": null
+          },
+          {
+            "level": 3,
+            "met": false,
+            "quotes": [],
+            "missing": "Không có câu trích nào chứng minh thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+          }
+        ],
+        "method": "llm"
+      },
+      "validation": {
+        "ok": true,
+        "supported_score": 2,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "claimed": 2,
+          "supported": 2,
+          "issues": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ]
+        },
+        {
+          "claimed": 2,
+          "supported": 2,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_003_da_2col:experience#0",
+            "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+            "matched_lines": [
+              "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+              "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "assessor_calls": 10,
+    "review_calls": 0,
+    "input_tokens": 14947,
+    "output_tokens": 1499
+  },
+  "query_embedding_tokens": 0,
+  "seconds": 21.37
+}

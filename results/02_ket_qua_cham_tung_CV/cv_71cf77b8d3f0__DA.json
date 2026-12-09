@@ -1,0 +1,3046 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_71cf77b8d3f0.docx",
+  "cv_id": "cv_71cf77b8d3f0",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_71cf77b8d3f0.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2272,
+      "output_tokens": 423,
+      "total_tokens": 2695,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.37,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Thương mại điện tử",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "02/2025",
+          "end": "nay",
+          "description": "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": null,
+          "description": "- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "technologies": [
+            "Postman",
+            "API Shopee",
+            "Google Sheets",
+            "MySQL"
+          ]
+        },
+        {
+          "name": "Dự án cá nhân",
+          "role": null,
+          "description": "- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": [
+            "Pandas"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "Python",
+        "Tự động hóa: Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Looker Studio",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Power BI Data Analyst Associate (PL-300)",
+        "TOEIC 650"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5852,
+          "bm25": 33.092,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.5119,
+          "bm25": 11.563,
+          "rrf": 0.03226,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4674,
+          "bm25": 10.85,
+          "rrf": 0.03175,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4063,
+          "bm25": 4.047,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3712,
+          "bm25": 3.395,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3984,
+          "bm25": 3.231,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3,
+          "bm25": 5.536,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3442,
+          "bm25": 3.284,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3507,
+          "bm25": 3.009,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3298,
+          "bm25": 1.846,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3703,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3155,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.2709,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5767,
+          "bm25": 17.219,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tự động hóa",
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.484,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4339,
+          "bm25": 12.316,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4124,
+          "bm25": 12.536,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4027,
+          "bm25": 11.451,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.411,
+          "bm25": 5.774,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3473,
+          "bm25": 11.592,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3827,
+          "bm25": 9.228,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3854,
+          "bm25": 7.093,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4148,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4126,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3987,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3251,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.5299,
+          "bm25": 27.577,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.5155,
+          "bm25": 33.973,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4842,
+          "bm25": 18.203,
+          "rrf": 0.03175,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL",
+            "- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4231,
+          "bm25": 3.234,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.3902,
+          "bm25": 4.16,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.374,
+          "bm25": 2.543,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3481,
+          "bm25": 1.642,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3312,
+          "bm25": 2.338,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3311,
+          "bm25": 1.698,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.32,
+          "bm25": 0.923,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3402,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3259,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2995,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4819,
+          "bm25": 28.668,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4765,
+          "bm25": 25.526,
+          "rrf": 0.03175,
+          "synonyms": [
+            "làm sạch dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5822,
+          "bm25": 7.766,
+          "rrf": 0.03089,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4767,
+          "bm25": 5.938,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.4164,
+          "bm25": 2.813,
+          "rrf": 0.02817,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Pandas",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+            "Công nghệ: Pandas"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4499,
+          "bm25": 17.211,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4414,
+          "bm25": 16.123,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4296,
+          "bm25": 9.177,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4397,
+          "bm25": 8.077,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3854,
+          "bm25": 9.338,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4175,
+          "bm25": 8.395,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3097,
+          "bm25": 3.26,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2967,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4967,
+          "bm25": 14.873,
+          "rrf": 0.03226,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.565,
+          "bm25": 14.667,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4751,
+          "bm25": 14.753,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3556,
+          "bm25": 16.373,
+          "rrf": 0.03089,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4433,
+          "bm25": 2.734,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4354,
+          "bm25": 2.739,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.395,
+          "bm25": 2.48,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3968,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3731,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3536,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2551,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.2489,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5607,
+          "bm25": 38.004,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.404,
+          "bm25": 13.254,
+          "rrf": 0.03037,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Pandas",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4356,
+          "bm25": 10.791,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4187,
+          "bm25": 18.397,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4351,
+          "bm25": 8.176,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4477,
+          "bm25": 6.467,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4343,
+          "bm25": 7.924,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4271,
+          "bm25": 3.692,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4118,
+          "bm25": 7.013,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3784,
+          "bm25": 7.188,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3614,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3178,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2716,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4199,
+          "bm25": 4.191,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5003,
+          "bm25": 1.453,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4675,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3726,
+          "bm25": 2.465,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.3405,
+          "bm25": 2.506,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3897,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3743,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.372,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3559,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3423,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3065,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3045,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2463,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5448,
+          "bm25": 25.949,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.4511,
+          "bm25": 7.847,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5291,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3618,
+          "bm25": 16.679,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4193,
+          "bm25": 1.126,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3889,
+          "bm25": 7.119,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.3999,
+          "bm25": 6.405,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.4084,
+          "bm25": 0.931,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.304,
+          "bm25": 6.2,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.3785,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3331,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3041,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.2814,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_71cf77b8d3f0",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:1",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4314,
+          "bm25": 31.781,
+          "rrf": 0.03227,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:skills:0",
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4735,
+          "bm25": 1.835,
+          "rrf": 0.0311,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_71cf77b8d3f0:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:2",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+          "dense_sim": 0.3748,
+          "bm25": 3.545,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:4",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3888,
+          "bm25": 2.361,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:3",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3151,
+          "bm25": 5.477,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:0",
+          "parent": "cv_71cf77b8d3f0:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3487,
+          "bm25": 3.216,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:activity:0",
+          "parent": "cv_71cf77b8d3f0:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2022 – 2024)",
+          "dense_sim": 0.3291,
+          "bm25": 3.26,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:summary:0",
+          "parent": "cv_71cf77b8d3f0:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3471,
+          "bm25": 2.943,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:0",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "dense_sim": 0.3705,
+          "bm25": 1.541,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:experience:1",
+          "parent": "cv_71cf77b8d3f0:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4466,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:certification:0",
+          "parent": "cv_71cf77b8d3f0:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+          "dense_sim": 0.4101,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:project:5",
+          "parent": "cv_71cf77b8d3f0:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Pandas",
+          "dense_sim": 0.3069,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_71cf77b8d3f0:education:0",
+          "parent": "cv_71cf77b8d3f0:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2845,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_71cf77b8d3f0",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 60.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1724,
+            "output_tokens": 203,
+            "seconds": 8.69
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 8.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate"
+            }
+          ],
+          "reasoning": "CV có đề cập đến công cụ Power Automate, nhưng không có bằng chứng về việc dựng luồng tự động đồng bộ dữ liệu hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1717,
+            "output_tokens": 148,
+            "seconds": 5.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự động hóa: Power Automate"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Power Automate"
+            },
+            {
+              "source": 2,
+              "text": "Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ Power Automate, đáp ứng mức 1. Có bằng chứng về việc dựng luồng tự động đồng bộ dữ liệu giữa API Shopee và Google Sheets, đáp ứng mức 2. Tuy nhiên, không có thông tin về nhiều luồng hoặc pipeline ETL chạy định kỳ, xử lý lỗi, nên không đạt mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng không đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1703,
+            "output_tokens": 131,
+            "seconds": 2.05
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.05,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL",
+                "- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets."
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1927,
+            "output_tokens": 158,
+            "seconds": 5.9
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.9,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Pandas",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+                "Công nghệ: Pandas"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1728,
+            "output_tokens": 192,
+            "seconds": 2.22
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.22,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300); TOEIC 650"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database', nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1723,
+            "output_tokens": 151,
+            "seconds": 1.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 1.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Pandas",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Python"
+            },
+            {
+              "source": 1,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+            },
+            {
+              "source": 1,
+              "text": "mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với dự án hoàn chỉnh và mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1795,
+            "output_tokens": 153,
+            "seconds": 5.76
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Python"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Python"
+            },
+            {
+              "source": 1,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+            },
+            {
+              "source": 1,
+              "text": "mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.76,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Logistics Tiên Sa (02/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/minhanh-data/price-tracker."
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm việc với hệ thống quản trị thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1752,
+            "output_tokens": 145,
+            "seconds": 2.42
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.42,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "Công nghệ: Postman, API Shopee, Google Sheets, MySQL"
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1715,
+            "output_tokens": 153,
+            "seconds": 6.64
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.64,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_71cf77b8d3f0:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\nCông nghệ: Postman, API Shopee, Google Sheets, MySQL",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_71cf77b8d3f0:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, Python, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Looker Studio, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 1,
+      "input_tokens": 17501,
+      "output_tokens": 1635
+    },
+    "parallel": 8,
+    "sequential_seconds": 41.17,
+    "seconds": 8.7,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 0,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1717,
+        "output_tokens": 201
+      },
+      "seconds": 1.94
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 51.11,
+      "reference": "trung bình 12 hồ sơ đã chấm",
+      "total": 60.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 4.17,
+          "evidence": "Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.89,
+          "evidence": "mã nguồn công khai tại github.com/minhanh-data/price-tracker.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.08,
+          "evidence": "Tự động hóa: Power Automate",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.67,
+          "evidence": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.11,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.83,
+          "evidence": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "missing_for_next": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.83,
+          "evidence": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": 0.42,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.28,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch nhà sách (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 60.0 so với hồ sơ tham chiếu 51.11 (trung bình 12 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +4.2 (\"Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\"); DA7 Nền tảng lập trình +3.9 (\"mã nguồn công khai tại github.com/minhanh-data/price-tracker.\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.7 (\"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo b\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -2.1 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.1 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\nPhản thực: nếu DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA2"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nChúng tôi rất vui mừng thông báo rằng bạn đã được mời tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian sau: [thời gian phỏng vấn]. \n\nChúng tôi mong chờ được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 114,
+      "seconds": 2.5
+    },
+    "hr_summary": "Đề xuất: review | tổng 60.0/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm DA2 mức 2, Assessor mức 1: CV có nêu tên công cụ Power Automate, đáp ứng mức 1. Có bằng chứng về việc dựng luồng tự động đồng bộ dữ liệu giữa API S\n+ Nền tảng lập trình: \"mã nguồn công khai tại github.com/minhanh-data/price-tracker.\"\n+ SQL và cơ sở dữ liệu quan hệ: \"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\"\n+ Làm việc với API: \"Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Phân tích yêu cầu và thiết kế hệ thống dữ liệu (ghi chú Assessor: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 60.0 so với hồ sơ tham chiếu 51.11 (trung bình 12 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +4.2 (\"Dùng Postman thử và gọi API Shopee lấy danh sách sản phẩm về Google Sheets.\"); DA7 Nền tảng lập trình +3.9 (\"mã nguồn công khai tại github.com/minhanh-data/price-tracker.\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.7 (\"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo b\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -2.1 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.1 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\nPhản thực: nếu DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA2",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 8.18,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2272,
+      "output_tokens": 423
+    },
+    {
+      "node": "index",
+      "seconds": 8.75,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 632
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.21,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 8.7,
+      "llm_calls": 9,
+      "input_tokens": 15784,
+      "output_tokens": 1434,
+      "decision": "review",
+      "total": 60.0,
+      "sequential_seconds": 41.17
+    },
+    {
+      "node": "review",
+      "seconds": 1.95,
+      "llm_calls": 1,
+      "input_tokens": 1717,
+      "output_tokens": 201,
+      "reviewed": [
+        "DA2"
+      ],
+      "agreed": 0,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.29,
+      "llm_calls": 0,
+      "reference": "trung bình 12 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 28.12,
+  "hr_decision": "pass"
+}

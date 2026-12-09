@@ -1,0 +1,1741 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6e76fb94d231.pdf",
+  "cv_id": "cv_6e76fb94d231",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6e76fb94d231.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2044,
+      "output_tokens": 196,
+      "total_tokens": 2240,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 3.79,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Seeking a business analysis internship to learn how to work with real clients.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "Management Information Systems",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Hoa Khanh Tutoring Center",
+          "title": "Math tutor",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Supported daily data entry and document checks."
+        }
+      ],
+      "projects": [
+        {
+          "name": "e-commerce management system",
+          "role": null,
+          "description": "- Contacted the project client to confirm requirements and the delivery schedule.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Requirements analysis (BA)",
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Problem solving",
+        "Good communication",
+        "Eager to learn",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)"
+      ],
+      "activities": [
+        "Member of IT Club (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5653,
+          "bm25": 25.294,
+          "rrf": 0.03252,
+          "synonyms": [
+            "requirements analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.5269,
+          "bm25": 24.937,
+          "rrf": 0.032,
+          "synonyms": [
+            "business analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "matched_lines": [
+            "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.437,
+          "bm25": 25.972,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4068,
+          "bm25": 2.513,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3695,
+          "bm25": 4.855,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3351,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.2767,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5645,
+          "bm25": 10.084,
+          "rrf": 0.03279,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.362,
+          "bm25": 7.358,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.3455,
+          "bm25": 4.356,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3618,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.344,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3331,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.3314,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.3681,
+          "bm25": 4.356,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.2818,
+          "bm25": 6.782,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4376,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3789,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3532,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.3215,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3152,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5385,
+          "bm25": 22.599,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4783,
+          "bm25": 7.893,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "matched_lines": [
+            "- Supported daily data entry and document checks."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.4173,
+          "bm25": 7.257,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.296,
+          "bm25": 9.311,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3255,
+          "bm25": 4.855,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3428,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.3173,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4162,
+          "bm25": 15.784,
+          "rrf": 0.03279,
+          "synonyms": [
+            "problem solving"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3642,
+          "bm25": 5.594,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.3158,
+          "bm25": 10.39,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3317,
+          "bm25": 4.855,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.3474,
+          "bm25": 3.155,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.3272,
+          "bm25": 4.356,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3098,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.4256,
+          "bm25": 23.178,
+          "rrf": 0.03252,
+          "synonyms": [
+            "client"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "matched_lines": [
+            "- Contacted the project client to confirm requirements and the delivery schedule."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4494,
+          "bm25": 4.096,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3423,
+          "bm25": 4.855,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.403,
+          "bm25": 3.935,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3766,
+          "bm25": 2.513,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.3297,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3229,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_6e76fb94d231",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_6e76fb94d231:certification:0",
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.4999,
+          "bm25": 19.71,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:skills:0",
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5111,
+          "bm25": 2.407,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6e76fb94d231:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_6e76fb94d231:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6e76fb94d231:education:0",
+          "parent": "cv_6e76fb94d231:education#0",
+          "text": "Học vấn: Management Information Systems (2022 – 2026)",
+          "dense_sim": 0.3735,
+          "bm25": 7.997,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:experience:0",
+          "parent": "cv_6e76fb94d231:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4362,
+          "bm25": 2.631,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:project:0",
+          "parent": "cv_6e76fb94d231:project#0",
+          "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+          "dense_sim": 0.3188,
+          "bm25": 5.962,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:summary:0",
+          "parent": "cv_6e76fb94d231:summary#0",
+          "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+          "dense_sim": 0.395,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6e76fb94d231:activity:0",
+          "parent": "cv_6e76fb94d231:activity#0",
+          "text": "Hoạt động: Member of IT Club (2023 - 2025)",
+          "dense_sim": 0.334,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_6e76fb94d231",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 33.33,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "BA3"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến 'phân tích yêu cầu' một cách chung chung mà không có thông tin cụ thể về dự án hay sản phẩm đầu ra.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1619,
+            "output_tokens": 158,
+            "seconds": 3.95
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Requirements analysis (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.95,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6e76fb94d231:summary#0",
+              "text": "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients.",
+              "matched_lines": [
+                "Mục tiêu: Seeking a business analysis internship to learn how to work with real clients."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình là Draw.io, nhưng không có bằng chứng về việc vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1551,
+            "output_tokens": 132,
+            "seconds": 3.08
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.08,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1598,
+            "output_tokens": 145,
+            "seconds": 3.48
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.48,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6e76fb94d231:experience#0",
+              "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2024 – 2025)\n- Supported daily data entry and document checks.",
+              "matched_lines": [
+                "- Supported daily data entry and document checks."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với kỹ năng 'Problem solving'.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1565,
+            "output_tokens": 115,
+            "seconds": 2.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Problem solving"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Contacted the project client to confirm requirements and the delivery schedule."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1528,
+            "output_tokens": 138,
+            "seconds": 3.42
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Contacted the project client to confirm requirements and the delivery schedule."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Contacted the project client to confirm requirements and the delivery schedule."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.42,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:project#0",
+              "text": "Dự án: e-commerce management system\n- Contacted the project client to confirm requirements and the delivery schedule.",
+              "matched_lines": [
+                "- Contacted the project client to confirm requirements and the delivery schedule."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Management Information Systems (2022 – 2026)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'management information systems' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Management Information Systems (2022 – 2026)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Management Information Systems (2022 – 2026)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:education#0",
+              "text": "Học vấn: Management Information Systems (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_6e76fb94d231:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            }
+          ],
+          "reasoning": "CV có câu trích chứng minh cho mức 1, nhưng không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1583,
+            "output_tokens": 122,
+            "seconds": 2.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Eager to learn"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6e76fb94d231:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_6e76fb94d231:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Excel, Google Sheets, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 6,
+      "review_calls": 0,
+      "input_tokens": 9444,
+      "output_tokens": 810
+    },
+    "parallel": 8,
+    "sequential_seconds": 19.63,
+    "seconds": 3.95,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 60.16,
+      "reference": "trung bình 32 hồ sơ đã chấm",
+      "total": 33.33,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -9.38,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.59,
+          "evidence": "Requirements analysis (BA)",
+          "missing_for_next": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.42,
+          "evidence": "Draw.io",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.12,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.25,
+          "evidence": "Eager to learn",
+          "missing_for_next": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.15,
+          "evidence": "Contacted the project client to confirm requirements and the delivery schedule.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.62,
+          "evidence": "Problem solving",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.42,
+          "evidence": "Học vấn: Management Information Systems (2022 – 2026)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 33.33 so với hồ sơ tham chiếu 60.16 (trung bình 32 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +1.1 (\"Contacted the project client to confirm requirements and the delivery schedule.\"); BA7 Ngành học phù hợp +0.4 (\"Học vấn: Management Information Systems (2022 – 2026)\")\nKéo điểm xuống: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -9.4; BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.6 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -5.4 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt."
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Thông báo kết quả tuyển dụng vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Chúng tôi rất tiếc phải thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi chúc bạn sẽ tìm được cơ hội phù hợp trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 105,
+      "seconds": 3.71
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 33.33/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: BA3\n+ Làm việc với khách hàng và xử lý phản hồi: \"Contacted the project client to confirm requirements and the delivery schedule.\"\n+ Ngành học phù hợp: \"Học vấn: Management Information Systems (2022 – 2026)\"\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: )\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n\nGiải thích: điểm 33.33 so với hồ sơ tham chiếu 60.16 (trung bình 32 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +1.1 (\"Contacted the project client to confirm requirements and the delivery schedule.\"); BA7 Ngành học phù hợp +0.4 (\"Học vấn: Management Information Systems (2022 – 2026)\")\nKéo điểm xuống: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -9.4; BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.6 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -5.4 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 4.62,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2044,
+      "output_tokens": 196
+    },
+    {
+      "node": "index",
+      "seconds": 0.46,
+      "reused": false,
+      "chunks": 7,
+      "embedding_tokens": 166
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.17,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA3"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 3.95,
+      "llm_calls": 6,
+      "input_tokens": 9444,
+      "output_tokens": 810,
+      "decision": "reject_flag",
+      "total": 33.33,
+      "sequential_seconds": 19.63
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 32 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 3.72,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 105
+    }
+  ],
+  "seconds": 12.96
+}

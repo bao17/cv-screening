@@ -1,0 +1,2916 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5f49590cfa93.pdf",
+  "cv_id": "cv_5f49590cfa93",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5f49590cfa93.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2160,
+      "output_tokens": 337,
+      "total_tokens": 2497,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.09,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Looking for an internship to sharpen my data processing and visualization skills.",
+      "education": [
+        {
+          "school": "University of Economics - The University of Danang",
+          "major": "Statistics",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Tri Tue Viet Bookstore",
+          "title": "Part-time Operations Assistant",
+          "start": "05/2025",
+          "end": "present",
+          "description": "- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages."
+        },
+        {
+          "organization": null,
+          "title": "Course project: logistics management system",
+          "start": "2024",
+          "end": null,
+          "description": "- Processed and standardized a customer survey dataset before analysis for a course project.\n- Split tasks and tracked progress for a 4-member team.\n- Tested features and fixed bugs before the final defense."
+        },
+        {
+          "organization": "Hoa Khanh Tutoring Center",
+          "title": "Math tutor",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Organized and archived department records.\n- Supported daily data entry and document checks."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "REST API",
+        "Requirements analysis, database design",
+        "Metabase",
+        "Good communication, teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "TOEIC 650"
+      ],
+      "activities": [
+        "Member of Green Summer Volunteer Team (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5933,
+          "bm25": 25.394,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.4605,
+          "bm25": 13.38,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4008,
+          "bm25": 3.14,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3387,
+          "bm25": 6.274,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2845,
+          "bm25": 5.868,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3142,
+          "bm25": 3.44,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3826,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3626,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3604,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3377,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3294,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2699,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.2573,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4501,
+          "bm25": 11.0,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4877,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3655,
+          "bm25": 10.286,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3504,
+          "bm25": 7.519,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.3268,
+          "bm25": 5.625,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2982,
+          "bm25": 3.166,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2874,
+          "bm25": 3.44,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3627,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3326,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3219,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.2966,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2923,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2704,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4206,
+          "bm25": 17.27,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3511,
+          "bm25": 5.89,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3145,
+          "bm25": 5.868,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3258,
+          "bm25": 4.36,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3447,
+          "bm25": 2.571,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.2965,
+          "bm25": 4.555,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3243,
+          "bm25": 3.321,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3126,
+          "bm25": 4.389,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2673,
+          "bm25": 3.44,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3193,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2926,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2795,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.2766,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5218,
+          "bm25": 21.725,
+          "rrf": 0.03252,
+          "synonyms": [
+            "data processing"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5374,
+          "bm25": 6.786,
+          "rrf": 0.03178,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.37,
+          "bm25": 15.429,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3789,
+          "bm25": 13.76,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3886,
+          "bm25": 9.218,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.4116,
+          "bm25": 2.442,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3248,
+          "bm25": 3.321,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2892,
+          "bm25": 3.44,
+          "rrf": 0.02885,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2954,
+          "bm25": 3.166,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3349,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.3171,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2934,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5035,
+          "bm25": 23.474,
+          "rrf": 0.03252,
+          "synonyms": [
+            "visualization"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5119,
+          "bm25": 4.113,
+          "rrf": 0.0311,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3293,
+          "bm25": 7.551,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3412,
+          "bm25": 5.724,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3528,
+          "bm25": 5.52,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.363,
+          "bm25": 5.382,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.303,
+          "bm25": 5.848,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3907,
+          "bm25": 1.733,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2877,
+          "bm25": 5.382,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.2997,
+          "bm25": 2.517,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3326,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2905,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.2378,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5105,
+          "bm25": 34.5,
+          "rrf": 0.03279,
+          "synonyms": [
+            "database",
+            "requirements analysis",
+            "database design"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3983,
+          "bm25": 10.231,
+          "rrf": 0.03101,
+          "synonyms": [
+            "schema"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.4307,
+          "bm25": 14.469,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4307,
+          "bm25": 8.25,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3905,
+          "bm25": 11.088,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3745,
+          "bm25": 10.807,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3767,
+          "bm25": 7.714,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3199,
+          "bm25": 8.12,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2805,
+          "bm25": 3.166,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3683,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.2792,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4999,
+          "bm25": 3.488,
+          "rrf": 0.03252,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3996,
+          "bm25": 5.147,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3557,
+          "bm25": 3.44,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.2956,
+          "bm25": 3.166,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3926,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3874,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3857,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3371,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3363,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3301,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.3152,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.293,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2827,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4647,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4184,
+          "bm25": 11.521,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3841,
+          "bm25": 15.21,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.4035,
+          "bm25": 10.832,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3927,
+          "bm25": 10.555,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3627,
+          "bm25": 16.663,
+          "rrf": 0.03068,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3766,
+          "bm25": 10.722,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3653,
+          "bm25": 0.874,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3631,
+          "bm25": 0.836,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.2705,
+          "bm25": 4.295,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3733,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3165,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2857,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5f49590cfa93",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_5f49590cfa93:skills:0",
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4769,
+          "bm25": 4.61,
+          "rrf": 0.03279,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:4",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4523,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5f49590cfa93:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.\n- Split tasks and tracked progress for a 4-member team.\n- Tested features and fixed bugs before the final defense.",
+          "matched_lines": [
+            "- Split tasks and tracked progress for a 4-member team."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:5",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3736,
+          "bm25": 3.44,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:2",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3699,
+          "bm25": 3.166,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:3",
+          "parent": "cv_5f49590cfa93:experience#1",
+          "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.",
+          "dense_sim": 0.3814,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:summary:0",
+          "parent": "cv_5f49590cfa93:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3591,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:1",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "dense_sim": 0.3535,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:6",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Organized and archived department records.",
+          "dense_sim": 0.3472,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:certification:0",
+          "parent": "cv_5f49590cfa93:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3456,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:7",
+          "parent": "cv_5f49590cfa93:experience#2",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3357,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:experience:0",
+          "parent": "cv_5f49590cfa93:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.3351,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:activity:0",
+          "parent": "cv_5f49590cfa93:activity#0",
+          "text": "Hoạt động: Member of Green Summer Volunteer Team (2022 - 2024)",
+          "dense_sim": 0.309,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5f49590cfa93:education:0",
+          "parent": "cv_5f49590cfa93:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2724,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_5f49590cfa93",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 55.0,
+    "system_decision": "review",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "DA2"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức. Mức 1 có MySQL trong kỹ năng, mức 2 có truy vấn với JOIN và GROUP BY, mức 3 có thiết kế bảng và truy vấn phức tạp với window function.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1694,
+            "output_tokens": 199,
+            "seconds": 4.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            }
+          ],
+          "reasoning": "Ứng viên đã liệt kê MySQL trong mục kỹ năng, đáp ứng mức 1. Ngoài ra, ứng viên đã thiết kế bảng và viết truy vấn phức tạp với window function, đáp ứng mức 3. Tuy nhiên, không có bằng chứng về việc viết truy vấn JOIN hoặc GROUP BY, nên không đạt mức 2.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên một số công cụ mà không có bằng chứng về việc dựng luồng tự động hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1622,
+            "output_tokens": 166,
+            "seconds": 4.48
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.48,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có thông tin về công cụ tích hợp dữ liệu hoặc việc dựng luồng tự động đồng bộ dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến 'REST API' mà không có bằng chứng cụ thể về việc gọi API hay tích hợp nhiều API.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1549,
+            "output_tokens": 125,
+            "seconds": 3.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.52,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng REST API mà không có thông tin về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery, nhưng không có thông tin về việc làm sạch hay xử lý bộ dữ liệu cụ thể, cũng như không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1602,
+            "output_tokens": 155,
+            "seconds": 3.98
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.98,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Metabase"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ BI mà không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1579,
+            "output_tokens": 122,
+            "seconds": 3.43
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Metabase"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Metabase"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.43,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1718,
+            "output_tokens": 158,
+            "seconds": 3.88
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Requirements analysis, database design"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.88,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker."
+            },
+            {
+              "source": 2,
+              "text": "source code public at github.com/thuylinh-da/price-tracker."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức, với mức 3 có mã nguồn công khai cho dự án hoàn chỉnh.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1668,
+            "output_tokens": 184,
+            "seconds": 4.57
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "source code public at github.com/thuylinh-da/price-tracker."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker."
+            },
+            {
+              "source": 2,
+              "text": "source code public at github.com/thuylinh-da/price-tracker."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Tri Tue Viet Bookstore (05/2025 – present)\n- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker.\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Developed a Python tool that collects and cleans product price data; source code public at github.com/thuylinh-da/price-tracker."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bất kỳ bằng chứng nào liên quan đến hiểu biết về quản trị doanh nghiệp.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1545,
+            "output_tokens": 109,
+            "seconds": 3.23
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu quan tâm tới quản trị doanh nghiệp"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.23,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến việc quan tâm, học tập hay làm việc với hệ thống quản trị doanh nghiệp.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 nhưng không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1643,
+            "output_tokens": 128,
+            "seconds": 1.82
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 1.82,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5f49590cfa93:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5f49590cfa93:experience#1",
+              "text": "Kinh nghiệm: Course project: logistics management system (2024 – ?)\n- Processed and standardized a customer survey dataset before analysis for a course project.\n- Split tasks and tracked progress for a 4-member team.\n- Tested features and fixed bugs before the final defense.",
+              "matched_lines": [
+                "- Split tasks and tracked progress for a 4-member team."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 4,
+      "input_tokens": 21030,
+      "output_tokens": 1953
+    },
+    "parallel": 8,
+    "sequential_seconds": 33.84,
+    "seconds": 5.08,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA8",
+          "reasons": [
+            "low_confidence"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6410,
+        "output_tokens": 607
+      },
+      "seconds": 2.06
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.73,
+      "reference": "trung bình 36 hồ sơ đã chấm",
+      "total": 55.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.52,
+          "evidence": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.98,
+          "evidence": "source code public at github.com/thuylinh-da/price-tracker.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.41,
+          "evidence": "BigQuery",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.22,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript, REST API, Requirements analysis, database design, Metabase, Good communication, teamwork, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.22,
+          "evidence": "Metabase",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.13,
+          "evidence": "",
+          "missing_for_next": "Nêu quan tâm tới quản trị doanh nghiệp",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.94,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.76,
+          "evidence": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M order rows.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.06,
+          "evidence": "Good communication",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 55.0 so với hồ sơ tham chiếu 52.73 (trung bình 36 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.5 (\"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) t\"); DA7 Nền tảng lập trình +4.0 (\"source code public at github.com/thuylinh-da/price-tracker.\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.8 (\"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) t\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.2 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\nPhản thực: nếu DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3, DA3 Làm việc với API từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA8, DA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 55.0/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): DA2 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm DA2 mức 0, Assessor mức 1: CV không có thông tin về công cụ tích hợp dữ liệu hoặc việc dựng luồng tự động đồng bộ dữ liệu.\n+ SQL và cơ sở dữ liệu quan hệ: \"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M o\"\n+ Nền tảng lập trình: \"source code public at github.com/thuylinh-da/price-tracker.\"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 2.5M o\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Nêu quan tâm tới quản trị doanh nghiệp)\n\nGiải thích: điểm 55.0 so với hồ sơ tham chiếu 52.73 (trung bình 36 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.5 (\"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) t\"); DA7 Nền tảng lập trình +4.0 (\"source code public at github.com/thuylinh-da/price-tracker.\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.8 (\"Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) t\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.2 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\nPhản thực: nếu DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3, DA3 Làm việc với API từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2, DA8, DA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 15.61,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2160,
+      "output_tokens": 337
+    },
+    {
+      "node": "index",
+      "seconds": 0.63,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 415
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.51,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.08,
+      "llm_calls": 9,
+      "input_tokens": 14620,
+      "output_tokens": 1346,
+      "decision": "review",
+      "total": 55.0,
+      "sequential_seconds": 33.84
+    },
+    {
+      "node": "review",
+      "seconds": 2.07,
+      "llm_calls": 4,
+      "input_tokens": 6410,
+      "output_tokens": 607,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA8"
+      ],
+      "agreed": 3,
+      "decision_before": "review",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.26,
+      "llm_calls": 0,
+      "reference": "trung bình 36 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 24.2
+}

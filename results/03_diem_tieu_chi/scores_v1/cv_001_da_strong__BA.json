@@ -1,0 +1,441 @@
+{
+  "cv_id": "cv_001_da_strong",
+  "job_id": "BA",
+  "rubric_version": "0.1.1-draft",
+  "model": "gpt-4o-mini",
+  "total": 18.33,
+  "system_decision": "reject_flag",
+  "decision": "reject_flag",
+  "required_zero": [
+    "BA1",
+    "BA2",
+    "BA3"
+  ],
+  "flagged_criteria": [],
+  "criteria": [
+    {
+      "criterion_id": "BA1",
+      "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+      "type": "required",
+      "weight": 25.0,
+      "score": 0,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA1",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "Không có bằng chứng nào trong CV liên quan đến việc phân tích nghiệp vụ hoặc thu thập yêu cầu từ khách hàng. Các thông tin chỉ đề cập đến việc làm sạch dữ liệu và thiết kế lược đồ cơ sở dữ liệu mà không có liên quan đến phân tích yêu cầu hay dự án cụ thể nào.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1318,
+          "output_tokens": 79,
+          "seconds": 1.76
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#1",
+            "text": "Kinh nghiệm: Thực tập sinh phân tích dữ liệu tại Công ty CP Logistics Sông Hàn (01/2024 – 06/2024)\nLàm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành.\nTrình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần.",
+            "matched_lines": [
+              "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Thiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.",
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "BA2",
+      "name": "Mô hình hóa quy trình, xây dựng workflow",
+      "type": "required",
+      "weight": 20.0,
+      "score": 0,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA2",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+        "confidence": "high",
+        "skipped_llm": true,
+        "usage": {
+          "calls": 0
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": true,
+        "contexts": []
+      }
+    },
+    {
+      "criterion_id": "BA3",
+      "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+      "type": "required",
+      "weight": 15.0,
+      "score": 0,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA3",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+        "confidence": "high",
+        "skipped_llm": true,
+        "usage": {
+          "calls": 0
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": true,
+        "contexts": []
+      }
+    },
+    {
+      "criterion_id": "BA4",
+      "name": "Làm việc với dữ liệu",
+      "type": "required",
+      "weight": 10.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA4",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          },
+          {
+            "source": 1,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          }
+        ],
+        "reasoning": "Ứng viên đã thực hiện các công việc phân tích dữ liệu cụ thể như làm sạch 2,3 triệu dòng dữ liệu và tạo báo cáo trực quan, cho thấy khả năng phân tích dữ liệu và đưa ra kết luận hoặc khuyến nghị nghiệp vụ. Điều này đáp ứng yêu cầu của mức 3.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1321,
+          "output_tokens": 147,
+          "seconds": 1.9
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          },
+          {
+            "source": 1,
+            "text": "Làm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:skills#0",
+            "text": "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI",
+            "matched_lines": [
+              "Kỹ năng: PostgreSQL, MySQL, BigQuery, Make, Zapier, Python (pandas, requests), Apps Script, Looker Studio, Power BI"
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#1",
+            "text": "Kinh nghiệm: Thực tập sinh phân tích dữ liệu tại Công ty CP Logistics Sông Hàn (01/2024 – 06/2024)\nLàm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành.\nTrình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần.",
+            "matched_lines": [
+              "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "BA5",
+      "name": "Cải tiến quy trình, giải quyết vấn đề",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 0,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA5",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+        "confidence": "high",
+        "skipped_llm": true,
+        "usage": {
+          "calls": 0
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": true,
+        "contexts": []
+      }
+    },
+    {
+      "criterion_id": "BA6",
+      "name": "Làm việc với khách hàng và xử lý phản hồi",
+      "type": "preferred",
+      "weight": 10.0,
+      "score": 0,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA6",
+        "score": 0,
+        "quotes": [],
+        "reasoning": "Không có bằng chứng nào trong CV cho thấy ứng viên đã làm việc với khách hàng hoặc xử lý phản hồi từ khách hàng. Các thông tin trong ngữ cảnh chủ yếu liên quan đến công việc kỹ thuật và không đề cập đến việc tương tác với khách hàng.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1155,
+          "output_tokens": 69,
+          "seconds": 1.17
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 0,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Dựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "BA7",
+      "name": "Ngành học phù hợp",
+      "type": "required",
+      "weight": 5.0,
+      "score": 3,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA7",
+        "score": 3,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Cử nhân Hệ thống thông tin quản lý"
+          }
+        ],
+        "reasoning": "Ngành học 'Hệ thống thông tin quản lý' hoàn toàn phù hợp với yêu cầu của vị trí Business Analyst, vì nó thuộc lĩnh vực CNTT và Hệ thống thông tin.",
+        "confidence": "high",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 976,
+          "output_tokens": 72,
+          "seconds": 1.23
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Cử nhân Hệ thống thông tin quản lý"
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 3,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:education#0",
+            "text": "Học vấn: Cử nhân Hệ thống thông tin quản lý (2020 – 2024)",
+            "matched_lines": []
+          }
+        ]
+      }
+    },
+    {
+      "criterion_id": "BA8",
+      "name": "Tự học, tiếp thu kiến thức mới",
+      "type": "preferred",
+      "weight": 5.0,
+      "score": 2,
+      "flags": [],
+      "assessment": {
+        "criterion_id": "BA8",
+        "score": 2,
+        "quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          },
+          {
+            "source": 1,
+            "text": "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+          }
+        ],
+        "reasoning": "CV cho thấy ứng viên đã tự học và áp dụng các công cụ mới như BigQuery và Python để xử lý dữ liệu. Điều này cho thấy khả năng tiếp thu kiến thức mới tốt, nhưng không có thông tin về nhiều chứng chỉ hoặc khóa học chính thức.",
+        "confidence": "medium",
+        "skipped_llm": false,
+        "usage": {
+          "calls": 1,
+          "input_tokens": 1243,
+          "output_tokens": 134,
+          "seconds": 2.09
+        }
+      },
+      "validation": {
+        "ok": true,
+        "issues": [],
+        "valid_quotes": [
+          {
+            "source": 1,
+            "text": "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+          },
+          {
+            "source": 1,
+            "text": "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+          }
+        ],
+        "invalid_quotes": [],
+        "llm_review": null
+      },
+      "attempts": [
+        {
+          "score": 2,
+          "issues": []
+        }
+      ],
+      "evidence": {
+        "no_evidence": false,
+        "contexts": [
+          {
+            "parent": "cv_001_da_strong:experience#0",
+            "text": "Kinh nghiệm: Chuyên viên dữ liệu tại Công ty TNHH Bán Lẻ Miền Trung (07/2024 – nay)\nThiết kế lược đồ 14 bảng trên PostgreSQL cho hệ thống quản lý đơn hàng, viết truy vấn dùng window function để tính doanh thu lũy kế theo cửa hàng.\nDựng 6 kịch bản trên Make đồng bộ đơn hàng từ website Haravan và CRM về kho dữ liệu, chạy mỗi giờ, có cảnh báo khi lỗi.\nGọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn.\nLàm báo cáo trực quan trên Looker Studio cho ban giám đốc, cập nhật hằng ngày, dùng trong họp giao ban.",
+            "matched_lines": [
+              "Gọi REST API của Haravan và Google Sheets bằng Python (thư viện requests), xử lý phân trang và token hết hạn."
+            ]
+          },
+          {
+            "parent": "cv_001_da_strong:experience#1",
+            "text": "Kinh nghiệm: Thực tập sinh phân tích dữ liệu tại Công ty CP Logistics Sông Hàn (01/2024 – 06/2024)\nLàm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành.\nTrình bày kết quả phân tích tỷ lệ giao trễ cho trưởng phòng vận hành mỗi tuần.",
+            "matched_lines": [
+              "Làm sạch 2,3 triệu dòng dữ liệu vận đơn bằng BigQuery, chuẩn hóa mã tỉnh thành."
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "assessor_calls": 5,
+    "review_calls": 0,
+    "input_tokens": 6013,
+    "output_tokens": 501
+  },
+  "query_embedding_tokens": 0,
+  "seconds": 12.43
+}

@@ -1,0 +1,2504 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_8df76b040106.pdf",
+  "cv_id": "cv_8df76b040106",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_8df76b040106.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2239,
+      "output_tokens": 380,
+      "total_tokens": 2619,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.67,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Phần mềm Lam Sơn",
+          "title": "Thực tập sinh Phân tích nghiệp vụ",
+          "start": "03/2026",
+          "end": "nay",
+          "description": "- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        },
+        {
+          "organization": null,
+          "title": null,
+          "start": null,
+          "end": null,
+          "description": "Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Draw.io",
+        "BPMN",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Giải quyết vấn đề tốt",
+        "Giao tiếp tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Microsoft Excel Expert (MOS)",
+        "IELTS 6.5"
+      ],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5939,
+          "bm25": 21.712,
+          "rrf": 0.03252,
+          "synonyms": [
+            "user story"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.5332,
+          "bm25": 32.993,
+          "rrf": 0.03227,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5675,
+          "bm25": 19.222,
+          "rrf": 0.03151,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.5153,
+          "bm25": 20.099,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4754,
+          "bm25": 20.905,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+            "- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho."
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4794,
+          "bm25": 15.442,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.398,
+          "bm25": 5.627,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3904,
+          "bm25": 0.739,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.4252,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4239,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3606,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.2314,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5738,
+          "bm25": 8.098,
+          "rrf": 0.03227,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4142,
+          "bm25": 24.45,
+          "rrf": 0.03227,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4917,
+          "bm25": 1.869,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3694,
+          "bm25": 11.081,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.3868,
+          "bm25": 4.707,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3678,
+          "bm25": 5.781,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3531,
+          "bm25": 4.573,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3412,
+          "bm25": 4.491,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.3471,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3422,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3117,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3063,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.493,
+          "bm25": 14.809,
+          "rrf": 0.03227,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4182,
+          "bm25": 18.991,
+          "rrf": 0.03227,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4379,
+          "bm25": 17.353,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4159,
+          "bm25": 5.419,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4062,
+          "bm25": 2.431,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3385,
+          "bm25": 7.314,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3061,
+          "bm25": 3.829,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.3937,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.3899,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3673,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3483,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3003,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5651,
+          "bm25": 23.502,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.5102,
+          "bm25": 11.253,
+          "rrf": 0.03226,
+          "synonyms": [
+            "Excel"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4711,
+          "bm25": 7.024,
+          "rrf": 0.03126,
+          "synonyms": [
+            "dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4595,
+          "bm25": 8.461,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4598,
+          "bm25": 7.02,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "matched_lines": [
+            "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "matched_lines": [
+            "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4265,
+          "bm25": 9.378,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.426,
+          "bm25": 4.347,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4103,
+          "bm25": 5.126,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3003,
+          "bm25": 2.401,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3543,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3504,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.1955,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.412,
+          "bm25": 24.994,
+          "rrf": 0.03227,
+          "synonyms": [
+            "giải quyết vấn đề"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.4417,
+          "bm25": 15.157,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4027,
+          "bm25": 10.982,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4199,
+          "bm25": 3.682,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3612,
+          "bm25": 9.727,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3711,
+          "bm25": 1.263,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3695,
+          "bm25": 2.154,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.3613,
+          "bm25": 2.855,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3001,
+          "bm25": 5.375,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3339,
+          "bm25": 2.905,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.3442,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.317,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4866,
+          "bm25": 15.302,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.4644,
+          "bm25": 22.256,
+          "rrf": 0.03252,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4599,
+          "bm25": 7.064,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.403,
+          "bm25": 13.176,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4036,
+          "bm25": 5.261,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3397,
+          "bm25": 2.333,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.3112,
+          "bm25": 1.263,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.3849,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3528,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3302,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3241,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3016,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_8df76b040106",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_8df76b040106:certification:0",
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "dense_sim": 0.4278,
+          "bm25": 13.524,
+          "rrf": 0.03252,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_8df76b040106:skills:0",
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4835,
+          "bm25": 6.719,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_8df76b040106:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+          "matched_lines": [
+            "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5"
+          ]
+        },
+        {
+          "parent": "cv_8df76b040106:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_8df76b040106:education:0",
+          "parent": "cv_8df76b040106:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4228,
+          "bm25": 9.665,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:3",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)",
+          "dense_sim": 0.4044,
+          "bm25": 7.169,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:6",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3907,
+          "bm25": 2.77,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:2",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3881,
+          "bm25": 4.367,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:summary:0",
+          "parent": "cv_8df76b040106:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3881,
+          "bm25": 2.517,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:5",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3789,
+          "bm25": 0.593,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:1",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3615,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:0",
+          "parent": "cv_8df76b040106:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "dense_sim": 0.3543,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:experience:4",
+          "parent": "cv_8df76b040106:experience#1",
+          "text": "Kinh nghiệm: \n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.",
+          "dense_sim": 0.3119,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_8df76b040106:activity:0",
+          "parent": "cv_8df76b040106:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.2405,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_8df76b040106",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 50.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu sản phẩm đầu ra để đạt mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1893,
+            "output_tokens": 186,
+            "seconds": 6.28
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+                },
+                {
+                  "source": 2,
+                  "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Có sản phẩm đầu ra (BRD, SRS, backlog)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.28,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+                "- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho."
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc làm với nhiều dự án hoặc khách hàng thật và có sản phẩm đầu ra như BRD, SRS, backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình là Draw.io, nhưng không có bằng chứng về việc vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1760,
+            "output_tokens": 134,
+            "seconds": 3.74
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io, BPMN"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê công cụ vẽ quy trình mà không có ví dụ cụ thể về việc vẽ quy trình nghiệp vụ nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc 'Viết tài liệu', nhưng không có bằng chứng cụ thể nào về việc viết tài liệu SOP hay tài liệu cụ thể nào khác.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1653,
+            "output_tokens": 138,
+            "seconds": 3.72
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng viết tài liệu chung chung, không có thông tin về việc viết tài liệu cụ thể hay chuyển giao tài liệu theo chuẩn.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, đáp ứng yêu cầu mức 1.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1764,
+            "output_tokens": 131,
+            "seconds": 3.57
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:certification#0",
+              "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+              "matched_lines": [
+                "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+              "matched_lines": [
+                "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong công việc cụ thể.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với việc tự nhận 'giải quyết vấn đề tốt'.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1591,
+            "output_tokens": 124,
+            "seconds": 3.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về kỹ năng giao tiếp. Mức 2 và 3 đều có câu trích về việc làm việc với khách hàng và xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1842,
+            "output_tokens": 195,
+            "seconds": 5.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            },
+            {
+              "source": 2,
+              "text": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.03,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý chuỗi cà phê (2025)\n\n- Tìm nguyên nhân đơn hàng giao trễ và đề xuất thay đổi cách phân ca giao hàng.\n- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích nghiệp vụ tại Công ty TNHH Phần mềm Lam Sơn (03/2026 – nay)\n- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ."
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'khoa học dữ liệu' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_8df76b040106:certification#0",
+              "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "reasoning": "CV có chứng minh cho mức 1 nhưng không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1613,
+            "output_tokens": 117,
+            "seconds": 3.38
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.38,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_8df76b040106:certification#0",
+              "text": "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5",
+              "matched_lines": [
+                "Chứng chỉ: Microsoft Excel Expert (MOS); IELTS 6.5"
+              ]
+            },
+            {
+              "parent": "cv_8df76b040106:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 4,
+      "input_tokens": 19186,
+      "output_tokens": 1691
+    },
+    "parallel": 8,
+    "sequential_seconds": 29.28,
+    "seconds": 6.28,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 4,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7070,
+        "output_tokens": 666
+      },
+      "seconds": 2.19
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.54,
+      "reference": "trung bình 41 hồ sơ đã chấm",
+      "total": 50.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.55,
+          "evidence": "Draw.io",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.55,
+          "evidence": "Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.29,
+          "evidence": "Viết tài liệu",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.76,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.22,
+          "evidence": "Ham học hỏi",
+          "missing_for_next": "Có khóa học hoặc chứng chỉ ngoài chương trình chính khóa",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.41,
+          "evidence": "Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "missing_for_next": "Có sản phẩm đầu ra (BRD, SRS, backlog)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.41,
+          "evidence": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.08,
+          "evidence": "Giải quyết vấn đề tốt",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 50.0 so với hồ sơ tham chiếu 56.54 (trung bình 41 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +4.5 (\"Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ tr\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.4 (\"Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục tron\"); BA7 Ngành học phù hợp +0.4 (\"Học vấn: Khoa học dữ liệu (2022 – 2026)\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.5 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể.); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.3 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)); BA4 Làm việc với dữ liệu -2.8 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể.)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 50.0/100 (rubric 0.1.3-draft)\n+ Làm việc với khách hàng và xử lý phản hồi: \"Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ trợ triển khai tại chỗ.\"\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục trong đồ án Phân tích thiết kế hệ thống.\"\n+ Ngành học phù hợp: \"Học vấn: Khoa học dữ liệu (2022 – 2026)\"\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể.)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể.)\n\nGiải thích: điểm 50.0 so với hồ sơ tham chiếu 56.54 (trung bình 41 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +4.5 (\"Phụ trách đầu mối với 4 khách hàng doanh nghiệp, xử lý yêu cầu thay đổi và hỗ tr\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.4 (\"Phỏng vấn 8 người dùng và viết 20 user story cho ứng dụng đặt lịch giáo dục tron\"); BA7 Ngành học phù hợp +0.4 (\"Học vấn: Khoa học dữ liệu (2022 – 2026)\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.5 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể.); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.3 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)); BA4 Làm việc với dữ liệu -2.8 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể.)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 7.12,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2239,
+      "output_tokens": 380
+    },
+    {
+      "node": "index",
+      "seconds": 0.62,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 594
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.36,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.28,
+      "llm_calls": 7,
+      "input_tokens": 12116,
+      "output_tokens": 1025,
+      "decision": "review",
+      "total": 50.0,
+      "sequential_seconds": 29.28
+    },
+    {
+      "node": "review",
+      "seconds": 2.2,
+      "llm_calls": 4,
+      "input_tokens": 7070,
+      "output_tokens": 666,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 4,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.46,
+      "llm_calls": 0,
+      "reference": "trung bình 41 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 17.07
+}

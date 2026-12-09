@@ -1,0 +1,2792 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_196c9226ea5d.pdf",
+  "cv_id": "cv_196c9226ea5d",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_196c9226ea5d.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4424,
+      "output_tokens": 656,
+      "total_tokens": 5080,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 10.76,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Nhân viên part-time vận hành'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Bách khoa - Đại học Đà Nẵng",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Nhà sách Trí Tuệ Việt",
+          "title": "Nhân viên part-time vận hành",
+          "start": "02/2025",
+          "end": "nay",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý phòng khám",
+          "role": null,
+          "description": "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": [
+            "Pandas",
+            "Postman",
+            "Google Sheets"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "Tự động hóa: Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Chứng chỉ tin học văn phòng MOS Word"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6173,
+          "bm25": 25.862,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4001,
+          "bm25": 10.312,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3752,
+          "bm25": 4.338,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3911,
+          "bm25": 3.086,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3709,
+          "bm25": 3.298,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.369,
+          "bm25": 2.989,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4188,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3537,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3354,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.2985,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2516,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5631,
+          "bm25": 18.098,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tự động hóa",
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4696,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Pandas, Postman, Google Sheets"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4259,
+          "bm25": 10.681,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3744,
+          "bm25": 7.164,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3853,
+          "bm25": 6.859,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.33,
+          "bm25": 11.368,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.439,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3663,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3531,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3476,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.55,
+          "bm25": 31.962,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.5067,
+          "bm25": 8.875,
+          "rrf": 0.032,
+          "synonyms": [
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4804,
+          "bm25": 18.742,
+          "rrf": 0.032,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+            "Công nghệ: Pandas, Postman, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4201,
+          "bm25": 4.372,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4131,
+          "bm25": 7.13,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3566,
+          "bm25": 3.505,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3491,
+          "bm25": 2.388,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.331,
+          "bm25": 1.649,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2989,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.2836,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.5006,
+          "bm25": 27.654,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6055,
+          "bm25": 12.228,
+          "rrf": 0.03227,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4939,
+          "bm25": 8.282,
+          "rrf": 0.03126,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4652,
+          "bm25": 11.94,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+            "Công nghệ: Pandas, Postman, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "matched_lines": [
+            "Học vấn: Khoa học dữ liệu (2021 – 2025)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4412,
+          "bm25": 15.429,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4364,
+          "bm25": 8.089,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3634,
+          "bm25": 2.818,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3333,
+          "bm25": 2.763,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2764,
+          "bm25": 3.143,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3242,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.283,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4332,
+          "bm25": 17.022,
+          "rrf": 0.03202,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5055,
+          "bm25": 2.377,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.5001,
+          "bm25": 2.812,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+            "Công nghệ: Pandas, Postman, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4416,
+          "bm25": 6.842,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3555,
+          "bm25": 15.733,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.415,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3276,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3106,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.2562,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2397,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5544,
+          "bm25": 39.153,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4321,
+          "bm25": 17.962,
+          "rrf": 0.032,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4354,
+          "bm25": 10.42,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.4244,
+          "bm25": 9.552,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3925,
+          "bm25": 11.673,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4223,
+          "bm25": 7.617,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4023,
+          "bm25": 6.873,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3793,
+          "bm25": 6.614,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3592,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.3141,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2761,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5202,
+          "bm25": 3.816,
+          "rrf": 0.03252,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4543,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Pandas, Postman, Google Sheets"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4089,
+          "bm25": 9.312,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.34,
+          "bm25": 2.324,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.403,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.3653,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3579,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.3368,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3201,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3064,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.2856,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5448,
+          "bm25": 24.38,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4271,
+          "bm25": 10.841,
+          "rrf": 0.03125,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5103,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3954,
+          "bm25": 10.897,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4463,
+          "bm25": 7.417,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3923,
+          "bm25": 10.881,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3938,
+          "bm25": 6.826,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.3676,
+          "bm25": 1.625,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3751,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.3365,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2783,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_196c9226ea5d",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:2",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4974,
+          "bm25": 30.886,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:skills:0",
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4606,
+          "bm25": 1.876,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_196c9226ea5d:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_196c9226ea5d:project:4",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\nCông nghệ: Pandas, Postman, Google Sheets",
+          "dense_sim": 0.4188,
+          "bm25": 3.335,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:0",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3459,
+          "bm25": 6.88,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:1",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3767,
+          "bm25": 2.896,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:project:3",
+          "parent": "cv_196c9226ea5d:project#0",
+          "text": "Dự án: Hệ thống quản lý phòng khám\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3471,
+          "bm25": 3.069,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:activity:0",
+          "parent": "cv_196c9226ea5d:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.3126,
+          "bm25": 3.143,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:summary:0",
+          "parent": "cv_196c9226ea5d:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3471,
+          "bm25": 2.647,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:certification:0",
+          "parent": "cv_196c9226ea5d:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3726,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:experience:0",
+          "parent": "cv_196c9226ea5d:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Nhà sách Trí Tuệ Việt (02/2025 – nay)",
+          "dense_sim": 0.3455,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_196c9226ea5d:education:0",
+          "parent": "cv_196c9226ea5d:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+          "dense_sim": 0.2711,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_196c9226ea5d",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 46.67,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "DA2"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong mục kỹ năng, nhưng không có bằng chứng nào cho việc viết truy vấn hay thiết kế bảng phức tạp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1590,
+            "output_tokens": 188,
+            "seconds": 4.53
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.53,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê MySQL trong mục kỹ năng mà không có thông tin về việc viết truy vấn hay thiết kế bảng, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ Power Automate, nhưng không có bằng chứng về việc dựng luồng tự động đồng bộ dữ liệu hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1739,
+            "output_tokens": 186,
+            "seconds": 4.66
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.66,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Pandas, Postman, Google Sheets"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không n\u0000eu t\u0000ean c\u0000f4ng c\u0000ee cụ t\u0000edch hợp v\u0000e0 đồng bộ d\u0000eef liệu như n8n, Make, Zapier, v\u0000ec vậy kh\u0000f4ng \u000111\u001ea\u001f mức 1. C\u000169ng kh\u0000f4ng c\u0000f3 b\u001eb1ng ch\u001ee9ng v\u001ec \u000111\u001ea\u001f mức 2 ho\u001eb7c 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có nhắc đến API và có kinh nghiệm gọi API để lấy dữ liệu, nhưng chưa có bằng chứng về việc tích hợp nhiều API hoặc xử lý xác thực, phân trang, lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1725,
+            "output_tokens": 154,
+            "seconds": 3.98
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.98,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+                "Công nghệ: Pandas, Postman, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có nhắc đến REST API và việc gọi API Lark để lấy dữ liệu, nhưng không có thông tin về tích hợp nhiều API, xử lý xác thực, phân trang hay lỗi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và đã làm sạch một bộ dữ liệu cụ thể, nhưng không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1790,
+            "output_tokens": 172,
+            "seconds": 4.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.51,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+                "Công nghệ: Pandas, Postman, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2021 – 2025)",
+              "matched_lines": [
+                "Học vấn: Khoa học dữ liệu (2021 – 2025)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có nêu tên BigQuery và đã làm sạch một bộ dữ liệu cụ thể, nhưng không có thông tin về xử lý dữ liệu lớn với quy mô cụ thể hoặc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên các công cụ BI như MySQL, BigQuery, Power Automate nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1716,
+            "output_tokens": 177,
+            "seconds": 4.83
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.83,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+                "Công nghệ: Pandas, Postman, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database', nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1761,
+            "output_tokens": 151,
+            "seconds": 4.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+            },
+            {
+              "source": 2,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và có viết script xử lý dữ liệu, nhưng không có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1695,
+            "output_tokens": 165,
+            "seconds": 4.37
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript"
+            },
+            {
+              "source": 2,
+              "text": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.37,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Pandas, Postman, Google Sheets"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm việc với hệ thống quản trị thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1782,
+            "output_tokens": 145,
+            "seconds": 4.09
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.09,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets."
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 và mức 1, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1732,
+            "output_tokens": 144,
+            "seconds": 3.47
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.47,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_196c9226ea5d:project#0",
+              "text": "Dự án: Hệ thống quản lý phòng khám\n- Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Pandas, Postman, Google Sheets",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_196c9226ea5d:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 4,
+      "input_tokens": 22374,
+      "output_tokens": 2311
+    },
+    "parallel": 8,
+    "sequential_seconds": 38.48,
+    "seconds": 7.51,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6844,
+        "output_tokens": 829
+      },
+      "seconds": 3.43
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 50.0,
+      "reference": "trung bình 14 hồ sơ đã chấm",
+      "total": 46.67,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.76,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 4.29,
+          "evidence": "Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.38,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.43,
+          "evidence": "Kỹ năng: MySQL, BigQuery, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.95,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.83,
+          "evidence": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.48,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": 0.36,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.24,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": true
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 46.67 so với hồ sơ tham chiếu 50.0 (trung bình 14 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +4.3 (\"Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\"); DA9 Trình bày báo cáo và phối hợp +0.8 (\"Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\"); DA7 Nền tảng lập trình +0.5 (\"Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.8 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA5 Báo cáo và dashboard -2.4 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA2 Tích hợp và tự động hóa luồng dữ liệu -1.4 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA3, DA2, DA4"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 46.67/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): DA2 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm DA2 mức 0, Assessor mức 1: CV không n\u0000eu t\u0000ean c\u0000f4ng c\u0000ee cụ t\u0000edch hợp v\u0000e0 đồng bộ d\u0000eef liệu như n8n, Make, Zapier, v\u0000ec vậy kh\u0000f4ng \u000111\u001ea\u001f mức\n+ Làm việc với API: \"Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\"\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\"\n+ Nền tảng lập trình: \"Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n\nGiải thích: điểm 46.67 so với hồ sơ tham chiếu 50.0 (trung bình 14 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +4.3 (\"Dùng Postman thử và gọi API Lark lấy danh sách sản phẩm về Google Sheets.\"); DA9 Trình bày báo cáo và phối hợp +0.8 (\"Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\"); DA7 Nền tảng lập trình +0.5 (\"Làm sạch bộ dữ liệu giao dịch phòng khám (xử lý giá trị thiếu, dòng trùng, chuẩn\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.8 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA5 Báo cáo và dashboard -2.4 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA2 Tích hợp và tự động hóa luồng dữ liệu -1.4 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA3, DA2, DA4"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 68.86,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4424,
+      "output_tokens": 656
+    },
+    {
+      "node": "index",
+      "seconds": 0.59,
+      "reused": false,
+      "chunks": 11,
+      "embedding_tokens": 475
+    },
+    {
+      "node": "retrieve",
+      "seconds": 1.46,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.51,
+      "llm_calls": 9,
+      "input_tokens": 15530,
+      "output_tokens": 1482,
+      "decision": "reject",
+      "total": 46.67,
+      "sequential_seconds": 38.48
+    },
+    {
+      "node": "review",
+      "seconds": 3.44,
+      "llm_calls": 4,
+      "input_tokens": 6844,
+      "output_tokens": 829,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 3,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.12,
+      "llm_calls": 0,
+      "reference": "trung bình 14 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 82.01
+}

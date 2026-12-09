@@ -1,0 +1,1821 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9820d34e8db3.pdf",
+  "cv_id": "cv_9820d34e8db3",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9820d34e8db3.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2008,
+      "output_tokens": 155,
+      "total_tokens": 2163,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 2.84,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Aspiring Business Analyst who bridges users and the development team.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "Accounting",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Hoa Khanh Tutoring Center",
+          "title": "Math tutor",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Took part in month-end stock counts with the warehouse team."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Requirements analysis (BA)",
+        "Documentation",
+        "Problem solving",
+        "Good communication",
+        "Eager to learn",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "MOS Word Certificate",
+        "SQL for Data Analysis (Coursera)"
+      ],
+      "activities": [
+        "Member of IT Club (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.5947,
+          "bm25": 21.732,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Business Analyst"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.572,
+          "bm25": 27.652,
+          "rrf": 0.03252,
+          "synonyms": [
+            "requirements analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "matched_lines": [
+            "Mục tiêu: Aspiring Business Analyst who bridges users and the development team."
+          ]
+        },
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.3925,
+          "bm25": 10.966,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3786,
+          "bm25": 6.199,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3468,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.2751,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4539,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.4431,
+          "bm25": 11.223,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.2942,
+          "bm25": 2.8,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.3397,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3342,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.2809,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4648,
+          "bm25": 11.097,
+          "rrf": 0.03279,
+          "synonyms": [
+            "documentation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.3711,
+          "bm25": 3.449,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3464,
+          "bm25": 2.8,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.2901,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5053,
+          "bm25": 23.356,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.472,
+          "bm25": 3.218,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4145,
+          "bm25": 6.199,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.4372,
+          "bm25": 3.449,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3672,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3263,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.3964,
+          "bm25": 16.998,
+          "rrf": 0.03279,
+          "synonyms": [
+            "problem solving"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.3449,
+          "bm25": 3.449,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.2922,
+          "bm25": 6.199,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3299,
+          "bm25": 5.916,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3359,
+          "bm25": 3.154,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2845,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.4735,
+          "bm25": 12.634,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4624,
+          "bm25": 4.5,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "matched_lines": [
+            "Mục tiêu: Aspiring Business Analyst who bridges users and the development team."
+          ]
+        },
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3446,
+          "bm25": 6.199,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3334,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3223,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.3166,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_9820d34e8db3",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_9820d34e8db3:certification:0",
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.497,
+          "bm25": 26.814,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ",
+            "certificate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:skills:0",
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "dense_sim": 0.474,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9820d34e8db3:certification#0",
+          "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_9820d34e8db3:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9820d34e8db3:education:0",
+          "parent": "cv_9820d34e8db3:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3888,
+          "bm25": 8.267,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:experience:0",
+          "parent": "cv_9820d34e8db3:experience#0",
+          "text": "Kinh nghiệm: Math tutor tại Hoa Khanh Tutoring Center (2023 – 2024)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4198,
+          "bm25": 2.8,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:summary:0",
+          "parent": "cv_9820d34e8db3:summary#0",
+          "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+          "dense_sim": 0.3626,
+          "bm25": 3.449,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9820d34e8db3:activity:0",
+          "parent": "cv_9820d34e8db3:activity#0",
+          "text": "Hoạt động: Member of IT Club (2022 - 2024)",
+          "dense_sim": 0.3338,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_9820d34e8db3",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 35.0,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "BA2"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến phân tích yêu cầu một cách chung chung mà không có bằng chứng cụ thể về việc thu thập và phân tích yêu cầu cho dự án nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1597,
+            "output_tokens": 161,
+            "seconds": 4.43
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Requirements analysis (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.43,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:summary#0",
+              "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+              "matched_lines": [
+                "Mục tiêu: Aspiring Business Analyst who bridges users and the development team."
+              ]
+            },
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis (BA)"
+            }
+          ],
+          "reasoning": "CV chỉ nhắc đến kỹ năng 'Requirements analysis (BA)' mà không có thông tin về việc thu thập, phân tích yêu cầu cho dự án cụ thể hay làm việc với khách hàng thật.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ vẽ quy trình mà không có bằng chứng cụ thể nào về việc vẽ quy trình nghiệp vụ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1533,
+            "output_tokens": 143,
+            "seconds": 3.8
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến việc mô hình hóa quy trình hay xây dựng workflow, không nêu tên công cụ vẽ quy trình, không có ví dụ về quy trình nghiệp vụ cụ thể đã vẽ, và cũng không có thông tin về thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Documentation"
+            }
+          ],
+          "reasoning": "CV chỉ nêu chung chung về kỹ năng viết tài liệu mà không có bằng chứng cụ thể nào về việc viết tài liệu SOP hay tài liệu khác.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1559,
+            "output_tokens": 132,
+            "seconds": 3.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Documentation"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Documentation"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng Documentation mà không có thông tin về việc viết tài liệu cụ thể nào như SOP hay đặc tả chức năng, cũng như không có thông tin về việc chuyển giao tài liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu có kỹ năng Microsoft Office, không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong một việc cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1573,
+            "output_tokens": 134,
+            "seconds": 3.4
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.4,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:certification#0",
+              "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Microsoft Office, không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong công việc cụ thể.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng 'Problem solving' mà không có bằng chứng cụ thể nào về việc đề xuất cải tiến quy trình hay giải quyết vấn đề cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1547,
+            "output_tokens": 132,
+            "seconds": 3.57
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Problem solving"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với kỹ năng giao tiếp tốt, không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1577,
+            "output_tokens": 128,
+            "seconds": 3.73
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm việc với khách hàng hoặc người dùng trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:summary#0",
+              "text": "Mục tiêu: Aspiring Business Analyst who bridges users and the development team.",
+              "matched_lines": [
+                "Mục tiêu: Aspiring Business Analyst who bridges users and the development team."
+              ]
+            },
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:education#0",
+              "text": "Học vấn: Accounting (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_9820d34e8db3:certification#0",
+              "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 với chứng chỉ SQL for Data Analysis và thể hiện sự ham học hỏi qua cụm từ 'Eager to learn'. Tuy nhiên, không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1569,
+            "output_tokens": 147,
+            "seconds": 3.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Eager to learn"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.97,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9820d34e8db3:certification#0",
+              "text": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_9820d34e8db3:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 4,
+      "input_tokens": 17217,
+      "output_tokens": 1592
+    },
+    "parallel": 8,
+    "sequential_seconds": 26.41,
+    "seconds": 4.44,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6262,
+        "output_tokens": 615
+      },
+      "seconds": 2.02
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 57.08,
+      "reference": "trung bình 40 hồ sơ đã chấm",
+      "total": 35.0,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.13,
+          "evidence": "Requirements analysis (BA)",
+          "missing_for_next": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.67,
+          "evidence": "Kỹ năng: Requirements analysis (BA), Documentation, Problem solving, Good communication, Eager to learn, Microsoft Office",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.38,
+          "evidence": "Documentation",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.83,
+          "evidence": "Microsoft Office",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.17,
+          "evidence": "Good communication",
+          "missing_for_next": "Làm việc với khách hàng hoặc người dùng trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.29,
+          "evidence": "Chứng chỉ: MOS Word Certificate; SQL for Data Analysis (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.46,
+          "evidence": "SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.08,
+          "evidence": "Problem solving",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 35.0 so với hồ sơ tham chiếu 57.08 (trung bình 40 hồ sơ đã chấm).\nKéo điểm lên: BA8 Tự học, tiếp thu kiến thức mới +0.5 (\"SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.1 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -4.7 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.4 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA3, BA4"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 35.0/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): BA2 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm BA2 mức 0, Assessor mức 1: CV không có thông tin nào liên quan đến việc mô hình hóa quy trình hay xây dựng workflow, không nêu tên công cụ vẽ quy t\n+ Tự học, tiếp thu kiến thức mới: \"SQL for Data Analysis (Coursera)\"\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n\nGiải thích: điểm 35.0 so với hồ sơ tham chiếu 57.08 (trung bình 40 hồ sơ đã chấm).\nKéo điểm lên: BA8 Tự học, tiếp thu kiến thức mới +0.5 (\"SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.1 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -4.7 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.4 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA3, BA4"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 4.4,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2008,
+      "output_tokens": 155
+    },
+    {
+      "node": "index",
+      "seconds": 0.41,
+      "reused": false,
+      "chunks": 6,
+      "embedding_tokens": 135
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.35,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 4.44,
+      "llm_calls": 7,
+      "input_tokens": 10955,
+      "output_tokens": 977,
+      "decision": "reject",
+      "total": 35.0,
+      "sequential_seconds": 26.41
+    },
+    {
+      "node": "review",
+      "seconds": 2.03,
+      "llm_calls": 4,
+      "input_tokens": 6262,
+      "output_tokens": 615,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 3,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.07,
+      "llm_calls": 0,
+      "reference": "trung bình 40 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 11.71
+}

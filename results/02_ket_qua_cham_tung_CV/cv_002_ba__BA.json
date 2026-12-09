@@ -1,0 +1,2102 @@
+{
+  "cv_path": "data\\samples\\cv_002_ba.pdf",
+  "cv_id": "cv_002_ba",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "data\\samples\\cv_002_ba.pdf",
+    "layout": "one_column",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2161,
+      "output_tokens": 344,
+      "total_tokens": 2505,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 3.51,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "not_verbatim": [],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế, ĐH Đà Nẵng",
+          "major": "Thương mại điện tử",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": "sinh viên năm 4"
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty Phần mềm Hải Châu",
+          "title": "Thực tập sinh phân tích nghiệp vụ",
+          "start": "03/2025",
+          "end": "08/2025",
+          "description": "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Phân tích doanh số cửa hàng thời trang",
+          "role": null,
+          "description": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "technologies": [
+            "Excel",
+            "SQL cơ bản"
+          ]
+        }
+      ],
+      "skills": [
+        "Excel",
+        "Google Sheets",
+        "SQL cơ bản",
+        "draw.io",
+        "Lark Base"
+      ],
+      "certifications": [
+        "Chứng chỉ Google Data Analytics (Coursera, 2024)"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.6277,
+          "bm25": 17.405,
+          "rrf": 0.03252,
+          "synonyms": [
+            "user story"
+          ],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.5922,
+          "bm25": 26.829,
+          "rrf": 0.03252,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.5856,
+          "bm25": 7.934,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+            "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+            "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.5365,
+          "bm25": 7.934,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.4838,
+          "bm25": 6.98,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.4777,
+          "bm25": 7.934,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.4272,
+          "bm25": 6.871,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.4149,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.4122,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3563,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.6373,
+          "bm25": 35.25,
+          "rrf": 0.03279,
+          "synonyms": [
+            "quy trình",
+            "BPMN",
+            "swimlane",
+            "draw.io",
+            "quy trình phê duyệt"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.4664,
+          "bm25": 6.051,
+          "rrf": 0.032,
+          "synonyms": [
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.4255,
+          "bm25": 15.429,
+          "rrf": 0.03175,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+            "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+          ]
+        },
+        {
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "matched_lines": [
+            "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.433,
+          "bm25": 2.166,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.3786,
+          "bm25": 5.064,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.4201,
+          "bm25": 2.233,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.3476,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3439,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.3134,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.2848,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.5292,
+          "bm25": 31.409,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tài liệu",
+            "SOP",
+            "tài liệu hướng dẫn",
+            "bàn giao"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.3981,
+          "bm25": 7.419,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.399,
+          "bm25": 2.462,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.3964,
+          "bm25": 3.549,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.3858,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.3632,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3183,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.3047,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.2879,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.2832,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.6382,
+          "bm25": 19.098,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets",
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.5722,
+          "bm25": 16.313,
+          "rrf": 0.032,
+          "synonyms": [
+            "Excel",
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.5141,
+          "bm25": 18.747,
+          "rrf": 0.032,
+          "synonyms": [
+            "Excel",
+            "pivot table",
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "matched_lines": [
+            "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+          ]
+        },
+        {
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.\nCông nghệ: Excel, SQL cơ bản",
+          "matched_lines": [
+            "Công nghệ: Excel, SQL cơ bản",
+            "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.5071,
+          "bm25": 4.425,
+          "rrf": 0.03101,
+          "synonyms": [
+            "dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.4784,
+          "bm25": 5.457,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.453,
+          "bm25": 2.912,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.4336,
+          "bm25": 1.544,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.4296,
+          "bm25": 1.45,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.3926,
+          "bm25": 1.45,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3395,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.4597,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.4355,
+          "bm25": 15.006,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.4248,
+          "bm25": 12.407,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.4332,
+          "bm25": 7.097,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.3767,
+          "bm25": 11.016,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3096,
+          "bm25": 3.759,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.3005,
+          "bm25": 2.316,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.4296,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.2913,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.2589,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.5661,
+          "bm25": 29.912,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phản hồi",
+            "UAT"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.5355,
+          "bm25": 1.302,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+            "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.3206,
+          "bm25": 4.54,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.3291,
+          "bm25": 1.977,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.4338,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.4147,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3881,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.3606,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.3193,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.3097,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_002_ba",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics",
+      "hits": [
+        {
+          "chunk_id": "cv_002_ba:certification:0",
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "dense_sim": 0.6052,
+          "bm25": 34.675,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ",
+            "Google Data Analytics"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:skills:0",
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "dense_sim": 0.4581,
+          "bm25": 2.535,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:2",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.",
+          "dense_sim": 0.4736,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_002_ba:certification#0",
+          "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+          "matched_lines": [
+            "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)"
+          ]
+        },
+        {
+          "parent": "cv_002_ba:skills#0",
+          "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+          "matched_lines": [
+            "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+          ]
+        },
+        {
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "matched_lines": [
+            "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_002_ba:education:0",
+          "parent": "cv_002_ba:education#0",
+          "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+          "dense_sim": 0.3709,
+          "bm25": 8.822,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:1",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+          "dense_sim": 0.4347,
+          "bm25": 1.618,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:1",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\nCông nghệ: Excel, SQL cơ bản",
+          "dense_sim": 0.3358,
+          "bm25": 3.935,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:0",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+          "dense_sim": 0.4094,
+          "bm25": 1.526,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:project:0",
+          "parent": "cv_002_ba:project#0",
+          "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.",
+          "dense_sim": 0.2906,
+          "bm25": 3.022,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:4",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+          "dense_sim": 0.4236,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_002_ba:experience:3",
+          "parent": "cv_002_ba:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.",
+          "dense_sim": 0.3618,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_002_ba",
+    "job_id": "BA",
+    "rubric_version": "0.1.2-draft",
+    "model": "gpt-4o-mini",
+    "total": 88.33,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "phân tích nghiệp vụ"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+            },
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng không có thông tin về nhiều dự án hoặc sản phẩm đầu ra cụ thể.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1753,
+            "output_tokens": 202,
+            "seconds": 3.19
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "phân tích nghiệp vụ"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+                },
+                {
+                  "source": 1,
+                  "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "phân tích nghiệp vụ"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+            },
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.",
+                "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+                "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+            },
+            {
+              "source": 1,
+              "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức. Mức 1 có tên công cụ vẽ quy trình là draw.io. Mức 2 có quy trình cụ thể được vẽ là quy trình phê duyệt chi phí. Mức 3 cũng được chứng minh bởi quy trình liên phòng ban được thiết kế.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1747,
+            "output_tokens": 212,
+            "seconds": 2.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+            },
+            {
+              "source": 1,
+              "text": "Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.",
+                "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+              ]
+            },
+            {
+              "parent": "cv_002_ba:skills#0",
+              "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+              "matched_lines": [
+                "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho việc viết tài liệu SOP và bàn giao thông tin cho đội phát triển và đội dữ liệu, đáp ứng yêu cầu của mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1697,
+            "output_tokens": 164,
+            "seconds": 2.28
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"viết tài liệu\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "viết tài liệu"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"viết tài liệu\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets, SQL cơ bản"
+            },
+            {
+              "source": 2,
+              "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%."
+            },
+            {
+              "source": 2,
+              "text": "đề xuất giảm tồn kho 15%."
+            },
+            {
+              "source": 2,
+              "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm"
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với việc phân tích dữ liệu và đưa ra khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1628,
+            "output_tokens": 186,
+            "seconds": 1.89
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets, SQL cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "đề xuất giảm tồn kho 15%."
+                },
+                {
+                  "source": 2,
+                  "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm"
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets, SQL cơ bản"
+            },
+            {
+              "source": 2,
+              "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%."
+            },
+            {
+              "source": 2,
+              "text": "đề xuất giảm tồn kho 15%."
+            },
+            {
+              "source": 2,
+              "text": "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:skills#0",
+              "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+              "matched_lines": [
+                "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+              ]
+            },
+            {
+              "parent": "cv_002_ba:project#0",
+              "text": "Dự án: Phân tích doanh số cửa hàng thời trang\ndùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%.\nCông nghệ: Excel, SQL cơ bản",
+              "matched_lines": [
+                "Công nghệ: Excel, SQL cơ bản",
+                "dùng Excel (pivot table, XLOOKUP) và SQL cơ bản để tìm nhóm sản phẩm bán chậm, đề xuất giảm tồn kho 15%."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giải quyết vấn đề tốt"
+            },
+            {
+              "source": 1,
+              "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+            },
+            {
+              "source": 1,
+              "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu tự nhận về khả năng giải quyết vấn đề, mức 2 có đề xuất cải tiến quy trình cụ thể, và mức 3 có kết quả đo được về thời gian giảm duyệt.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1683,
+            "output_tokens": 200,
+            "seconds": 2.39
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giải quyết vấn đề tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+            },
+            {
+              "source": 1,
+              "text": "Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giải quyết vấn đề tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giải quyết vấn đề tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            },
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về làm việc với người dùng, và mức 3 có câu trích về xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1708,
+            "output_tokens": 182,
+            "seconds": 1.98
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            },
+            {
+              "source": 1,
+              "text": "Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+                "• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'thương mại điện tử' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:education#0",
+              "text": "Học vấn: Thương mại điện tử (2022 – 2026), sinh viên năm 4",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_002_ba:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự nhận \"ham học hỏi\""
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)"
+            }
+          ],
+          "reasoning": "CV có chứng chỉ Google Data Analytics, thể hiện khả năng tự học và tiếp thu kiến thức mới. Tuy nhiên, không có nhiều chứng chỉ liên quan hoặc bằng chứng về việc tự học công cụ mới và áp dụng vào công việc.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1755,
+            "output_tokens": 165,
+            "seconds": 1.82
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự nhận \"ham học hỏi\""
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Tự nhận \"ham học hỏi\"\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự nhận \"ham học hỏi\""
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Tự nhận \"ham học hỏi\"\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_002_ba:certification#0",
+              "text": "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)",
+              "matched_lines": [
+                "Chứng chỉ: Chứng chỉ Google Data Analytics (Coursera, 2024)"
+              ]
+            },
+            {
+              "parent": "cv_002_ba:skills#0",
+              "text": "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base",
+              "matched_lines": [
+                "Kỹ năng: Excel, Google Sheets, SQL cơ bản, draw.io, Lark Base"
+              ]
+            },
+            {
+              "parent": "cv_002_ba:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh phân tích nghiệp vụ tại Công ty Phần mềm Hải Châu (03/2025 – 08/2025)\n• Phỏng vấn 8 trưởng bộ phận để khảo sát quy trình mua hàng, viết 25 user story cho phân hệ đề xuất mua.\n• Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\n• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\n• Đề xuất gộp hai bước duyệt trùng lặp, giảm thời gian duyệt từ 3 ngày xuống 1 ngày.\n• Tổng hợp phản hồi của người dùng trong giai đoạn UAT và cập nhật yêu cầu thay đổi.",
+              "matched_lines": [
+                "• Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 0,
+      "input_tokens": 11971,
+      "output_tokens": 1311
+    },
+    "seconds": 17.68
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã nộp hồ sơ ứng tuyển vị trí Business Analyst (Intern). Chúng tôi nhận thấy bạn có những điểm mạnh nổi bật như khả năng mô hình hóa quy trình, xây dựng workflow và viết tài liệu chuyển giao. Những kinh nghiệm này rất phù hợp với yêu cầu của vị trí.\n\nChúng tôi muốn mời bạn tham gia phỏng vấn vào thời gian [thời gian phỏng vấn]. \n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 530,
+      "output_tokens": 132,
+      "seconds": 1.67
+    },
+    "hr_summary": "Đề xuất: pass | tổng 88.33/100 (rubric 0.1.2-draft)\n+ Mô hình hóa quy trình, xây dựng workflow: \"Vẽ sơ đồ swimlane BPMN cho quy trình phê duyệt chi phí liên phòng ban trên draw.io.\"\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Soạn bộ SOP và tài liệu hướng dẫn sử dụng, bàn giao cho đội phát triển và đội dữ liệu.\"\n+ Làm việc với dữ liệu: \"đề xuất giảm tồn kho 15%.\"",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 0.0,
+      "reused": true,
+      "llm_calls": 0
+    },
+    {
+      "node": "index",
+      "seconds": 0.01,
+      "reused": true,
+      "chunks": 10,
+      "embedding_tokens": 0
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.03,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 17.68,
+      "llm_calls": 7,
+      "input_tokens": 11971,
+      "output_tokens": 1311,
+      "decision": "pass",
+      "total": 88.33
+    },
+    {
+      "node": "feedback",
+      "seconds": 1.68,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 530,
+      "output_tokens": 132
+    }
+  ],
+  "seconds": 19.42
+}

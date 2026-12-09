@@ -1,0 +1,1743 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_877c2b1c2e76.pdf",
+  "cv_id": "cv_877c2b1c2e76",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_877c2b1c2e76.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2076,
+      "output_tokens": 189,
+      "total_tokens": 2265,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 3.95,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Kế toán",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Trang tin sinh viên Đà Nẵng",
+          "title": "Cộng tác viên nội dung",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Giao tiếp tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "SQL for Data Analysis (Coursera)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4795,
+          "bm25": 15.088,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.4358,
+          "bm25": 12.715,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4287,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3838,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3686,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3451,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3097,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4141,
+          "bm25": 25.177,
+          "rrf": 0.03279,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3995,
+          "bm25": 3.574,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3813,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3765,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3677,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3237,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2917,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.5166,
+          "bm25": 12.999,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4183,
+          "bm25": 19.346,
+          "rrf": 0.03227,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+          ]
+        },
+        {
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4484,
+          "bm25": 3.019,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3769,
+          "bm25": 6.81,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3563,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.298,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.287,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5466,
+          "bm25": 25.129,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4264,
+          "bm25": 7.868,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4072,
+          "bm25": 2.737,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3517,
+          "bm25": 0.988,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4213,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3971,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.2977,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4027,
+          "bm25": 11.28,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3719,
+          "bm25": 6.262,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3917,
+          "bm25": 2.926,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3563,
+          "bm25": 5.926,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3426,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3392,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2818,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3861,
+          "bm25": 4.25,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3873,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3841,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.3421,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3241,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3214,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.312,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_877c2b1c2e76",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:certification:0",
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5009,
+          "bm25": 23.945,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_877c2b1c2e76:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_877c2b1c2e76:skills:0",
+          "parent": "cv_877c2b1c2e76:skills#0",
+          "text": "Kỹ năng: Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4271,
+          "bm25": 7.376,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:education:0",
+          "parent": "cv_877c2b1c2e76:education#0",
+          "text": "Học vấn: Kế toán (2022 – 2026)",
+          "dense_sim": 0.3998,
+          "bm25": 8.248,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:summary:0",
+          "parent": "cv_877c2b1c2e76:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3881,
+          "bm25": 2.541,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:1",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3864,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:experience:0",
+          "parent": "cv_877c2b1c2e76:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3848,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_877c2b1c2e76:activity:0",
+          "parent": "cv_877c2b1c2e76:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 - 2025)",
+          "dense_sim": 0.367,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_877c2b1c2e76",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 28.33,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "BA1",
+      "BA2",
+      "BA4"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến việc phát triển kỹ năng phân tích quy trình mà không có bằng chứng cụ thể về việc thu thập và phân tích yêu cầu cho dự án.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1557,
+            "output_tokens": 181,
+            "seconds": 5.01
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến việc phân tích yêu cầu hoặc làm BA, chỉ có mục tiêu phát triển kỹ năng phân tích quy trình và viết tài liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phát triển kỹ năng phân tích quy trình"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên kỹ năng phân tích quy trình mà không có bằng chứng cụ thể về việc vẽ quy trình nghiệp vụ hay thiết kế workflow.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1529,
+            "output_tokens": 131,
+            "seconds": 3.88
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phát triển kỹ năng phân tích quy trình"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phát triển kỹ năng phân tích quy trình"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.88,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc sử dụng công cụ vẽ quy trình, vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ nêu chung chung về việc viết tài liệu mà không có bằng chứng cụ thể nào về tài liệu đã viết.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1637,
+            "output_tokens": 144,
+            "seconds": 3.87
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.87,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+              ]
+            },
+            {
+              "parent": "cv_877c2b1c2e76:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ nêu mục tiêu phát triển kỹ năng viết tài liệu mà không có bằng chứng về việc viết tài liệu cụ thể nào như SOP hay đặc tả chức năng, cũng không có thông tin về việc chuyển giao tài liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến chứng chỉ SQL mà không có thông tin về việc sử dụng Excel hoặc phân tích dữ liệu cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1511,
+            "output_tokens": 147,
+            "seconds": 3.86
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc sử dụng Excel nâng cao hoặc SQL cơ bản trong một việc cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.86,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV chỉ có chứng chỉ SQL for Data Analysis, không có thông tin về việc sử dụng Excel hoặc Google Sheets, cũng như không có thông tin về việc sử dụng SQL trong công việc cụ thể hoặc phân tích dữ liệu ra kết luận.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:education#0",
+              "text": "Học vấn: Kế toán (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_877c2b1c2e76:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1507,
+            "output_tokens": 127,
+            "seconds": 3.72
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_877c2b1c2e76:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 5,
+      "review_calls": 4,
+      "input_tokens": 13975,
+      "output_tokens": 1306
+    },
+    "parallel": 8,
+    "sequential_seconds": 20.35,
+    "seconds": 5.02,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 1,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6234,
+        "output_tokens": 576
+      },
+      "seconds": 1.8
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 50.97,
+      "reference": "trung bình 12 hồ sơ đã chấm",
+      "total": 28.33,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -4.86,
+          "evidence": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "missing_for_next": "CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -4.17,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -3.89,
+          "evidence": "Phát triển kỹ năng phân tích quy trình",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.89,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Không có bằng chứng về việc sử dụng Excel nâng cao hoặc SQL cơ bản trong một việc cụ thể.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.33,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.5,
+          "evidence": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.11,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.11,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 28.33 so với hồ sơ tham chiếu 50.97 (trung bình 12 hồ sơ đã chấm).\nKéo điểm lên: BA8 Tự học, tiếp thu kiến thức mới +1.1 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -4.9 (còn thiếu: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng ); BA5 Cải tiến quy trình, giải quyết vấn đề -4.2; BA2 Mô hình hóa quy trình, xây dựng workflow -3.9 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA4, BA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 28.33/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): BA1 [reviewer_changes_decision], BA2 [reviewer_changes_decision], BA4 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm BA1 mức 0, Assessor mức 1: CV không có thông tin nào liên quan đến việc phân tích yêu cầu hoặc làm BA, chỉ có mục tiêu phát triển kỹ năng phân tích\nReviewer (gpt-4o) chấm BA2 mức 0, Assessor mức 1: CV không có thông tin nào về việc sử dụng công cụ vẽ quy trình, vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liê\nReviewer (gpt-4o) chấm BA4 mức 0, Assessor mức 1: CV chỉ có chứng chỉ SQL for Data Analysis, không có thông tin về việc sử dụng Excel hoặc Google Sheets, cũng như không c\n+ Tự học, tiếp thu kiến thức mới: \"Chứng chỉ: SQL for Data Analysis (Coursera)\"\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n\nGiải thích: điểm 28.33 so với hồ sơ tham chiếu 50.97 (trung bình 12 hồ sơ đã chấm).\nKéo điểm lên: BA8 Tự học, tiếp thu kiến thức mới +1.1 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -4.9 (còn thiếu: CV không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng ); BA5 Cải tiến quy trình, giải quyết vấn đề -4.2; BA2 Mô hình hóa quy trình, xây dựng workflow -3.9 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA4, BA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.27,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2076,
+      "output_tokens": 189
+    },
+    {
+      "node": "index",
+      "seconds": 0.63,
+      "reused": false,
+      "chunks": 7,
+      "embedding_tokens": 259
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.26,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5",
+        "BA6"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 5.02,
+      "llm_calls": 5,
+      "input_tokens": 7741,
+      "output_tokens": 730,
+      "decision": "reject",
+      "total": 28.33,
+      "sequential_seconds": 20.35
+    },
+    {
+      "node": "review",
+      "seconds": 1.81,
+      "llm_calls": 4,
+      "input_tokens": 6234,
+      "output_tokens": 576,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 1,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 12 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 13.04
+}

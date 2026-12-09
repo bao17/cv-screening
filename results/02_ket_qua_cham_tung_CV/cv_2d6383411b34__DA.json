@@ -1,0 +1,3027 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_2d6383411b34.pdf",
+  "cv_id": "cv_2d6383411b34",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_2d6383411b34.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4375,
+      "output_tokens": 697,
+      "total_tokens": 5072,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 10.02,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Waiter'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Looking for an internship to sharpen my data processing and visualization skills.",
+      "education": [
+        {
+          "school": "Duy Tan University",
+          "major": "Management Information Systems",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Central Digital Solutions JSC",
+          "title": "Data Analyst Intern",
+          "start": "01/2025",
+          "end": "present",
+          "description": "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team."
+        },
+        {
+          "organization": "Bien Dong Restaurant",
+          "title": "Waiter",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "cosmetics management system",
+          "role": null,
+          "description": "- Customer Relationship Management (CRM) course assignment on the retail customer care process.\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested features and fixed bugs before the final defense.",
+          "technologies": [
+            "Power BI"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "Python",
+        "Automation: n8n",
+        "REST API",
+        "Requirements analysis, database design",
+        "Power BI",
+        "Good communication, teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5747,
+          "bm25": 23.695,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.5127,
+          "bm25": 8.242,
+          "rrf": 0.032,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4612,
+          "bm25": 9.153,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4728,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+            "- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+            "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3901,
+          "bm25": 6.249,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4008,
+          "bm25": 3.176,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3476,
+          "bm25": 5.935,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3982,
+          "bm25": 2.353,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.3153,
+          "bm25": 3.278,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2788,
+          "bm25": 3.508,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.3581,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.2834,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2592,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5522,
+          "bm25": 18.084,
+          "rrf": 0.03252,
+          "synonyms": [
+            "n8n",
+            "automation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4884,
+          "bm25": 21.41,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ETL",
+            "pipeline"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4618,
+          "bm25": 13.785,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4501,
+          "bm25": 10.979,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+            "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.4155,
+          "bm25": 14.533,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.39,
+          "bm25": 11.971,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4244,
+          "bm25": 10.546,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.4348,
+          "bm25": 3.377,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2875,
+          "bm25": 3.508,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3233,
+          "bm25": 2.564,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.2931,
+          "bm25": 3.278,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3276,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.27,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4454,
+          "bm25": 24.869,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "OAuth"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4404,
+          "bm25": 15.41,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3701,
+          "bm25": 9.274,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3496,
+          "bm25": 11.868,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.3602,
+          "bm25": 7.934,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3306,
+          "bm25": 10.113,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3511,
+          "bm25": 5.921,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.2944,
+          "bm25": 3.278,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2702,
+          "bm25": 3.508,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.287,
+          "bm25": 3.081,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.3935,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3196,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2808,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.5603,
+          "bm25": 23.961,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5218,
+          "bm25": 21.742,
+          "rrf": 0.03175,
+          "synonyms": [
+            "data processing"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4601,
+          "bm25": 27.715,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.4926,
+          "bm25": 20.5,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.551,
+          "bm25": 9.048,
+          "rrf": 0.03105,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+            "- Took part in month-end stock counts with the warehouse team.",
+            "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4665,
+          "bm25": 17.695,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4548,
+          "bm25": 17.152,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.348,
+          "bm25": 5.645,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.4419,
+          "bm25": 3.377,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2927,
+          "bm25": 3.508,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.2982,
+          "bm25": 3.278,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3242,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2747,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.4979,
+          "bm25": 24.21,
+          "rrf": 0.03202,
+          "synonyms": [
+            "dashboard",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5035,
+          "bm25": 23.337,
+          "rrf": 0.032,
+          "synonyms": [
+            "visualization"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4727,
+          "bm25": 14.613,
+          "rrf": 0.03126,
+          "synonyms": [
+            "reporting"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.5141,
+          "bm25": 10.998,
+          "rrf": 0.03105,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5235,
+          "bm25": 8.52,
+          "rrf": 0.03089,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Power BI",
+          "matched_lines": [
+            "- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+            "Công nghệ: Power BI"
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.4566,
+          "bm25": 13.174,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4709,
+          "bm25": 12.265,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4372,
+          "bm25": 11.08,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4028,
+          "bm25": 10.785,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.312,
+          "bm25": 6.106,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.3191,
+          "bm25": 3.278,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3229,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.247,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.5645,
+          "bm25": 29.726,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4943,
+          "bm25": 31.218,
+          "rrf": 0.03252,
+          "synonyms": [
+            "database",
+            "requirements analysis",
+            "database design"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.4706,
+          "bm25": 11.549,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4703,
+          "bm25": 14.365,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+            "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+            "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4035,
+          "bm25": 15.381,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4199,
+          "bm25": 9.703,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3713,
+          "bm25": 11.107,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4307,
+          "bm25": 8.234,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.3536,
+          "bm25": 10.379,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.3974,
+          "bm25": 8.604,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3164,
+          "bm25": 9.612,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3692,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2822,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5151,
+          "bm25": 2.21,
+          "rrf": 0.03132,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4202,
+          "bm25": 1.691,
+          "rrf": 0.03083,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3576,
+          "bm25": 6.249,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3612,
+          "bm25": 5.505,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4189,
+          "bm25": 2.353,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.3891,
+          "bm25": 2.598,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3265,
+          "bm25": 3.508,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.2823,
+          "bm25": 3.278,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3926,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.2916,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.2856,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2624,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.4267,
+          "bm25": 32.744,
+          "rrf": 0.03227,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.484,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Power BI",
+          "matched_lines": [
+            "- Customer Relationship Management (CRM) course assignment on the retail customer care process."
+          ]
+        },
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.4486,
+          "bm25": 13.001,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.4166,
+          "bm25": 12.314,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4067,
+          "bm25": 11.106,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3415,
+          "bm25": 14.384,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.3575,
+          "bm25": 3.244,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3373,
+          "bm25": 9.347,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.3507,
+          "bm25": 1.015,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.327,
+          "bm25": 3.619,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3465,
+          "bm25": 0.585,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3201,
+          "bm25": 2.939,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3733,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2d6383411b34",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_2d6383411b34:skills:0",
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4845,
+          "bm25": 4.296,
+          "rrf": 0.03252,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2d6383411b34:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2d6383411b34:experience:0",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3719,
+          "bm25": 4.096,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:2",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "dense_sim": 0.3883,
+          "bm25": 2.598,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:4",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3572,
+          "bm25": 6.249,
+          "rrf": 0.03068,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:3",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3824,
+          "bm25": 2.554,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:0",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "dense_sim": 0.3613,
+          "bm25": 3.278,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:2",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3511,
+          "bm25": 3.508,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:1",
+          "parent": "cv_2d6383411b34:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3595,
+          "bm25": 2.353,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:3",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\nCông nghệ: Power BI",
+          "dense_sim": 0.4012,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:project:1",
+          "parent": "cv_2d6383411b34:project#0",
+          "text": "Dự án: cosmetics management system\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3641,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:summary:0",
+          "parent": "cv_2d6383411b34:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3591,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:education:0",
+          "parent": "cv_2d6383411b34:education#0",
+          "text": "Học vấn: Management Information Systems (2021 – 2025)",
+          "dense_sim": 0.3239,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2d6383411b34:experience:5",
+          "parent": "cv_2d6383411b34:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2866,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_2d6383411b34",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 75.0,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1795,
+            "output_tokens": 149,
+            "seconds": 3.77
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "MySQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "MySQL"
+            },
+            {
+              "source": 2,
+              "text": "Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.77,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+                "- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+                "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong mục kỹ năng và có viết truy vấn JOIN, GROUP BY trong công việc. Tuy nhiên, không có bằng chứng về thiết kế bảng, truy vấn phức tạp hoặc tối ưu truy vấn.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Automation: n8n"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, từ việc nêu tên công cụ n8n đến việc thiết kế pipeline ETL và có xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1840,
+            "output_tokens": 180,
+            "seconds": 4.4
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Automation: n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Automation: n8n"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.4,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+                "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức 3 là cao nhất do có tích hợp nhiều API và xử lý xác thực, phân trang.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1735,
+            "output_tokens": 176,
+            "seconds": 4.32
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.32,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và mô tả việc xử lý dữ liệu, nhưng không có thông tin về quy mô dữ liệu lớn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1825,
+            "output_tokens": 159,
+            "seconds": 2.39
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.39,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+                "- Took part in month-end stock counts with the warehouse team.",
+                "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Power BI"
+            },
+            {
+              "source": 1,
+              "text": "Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc sử dụng Power BI để tạo dashboard, nhưng không có thông tin về việc nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1856,
+            "output_tokens": 150,
+            "seconds": 4.47
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Power BI"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Power BI"
+            },
+            {
+              "source": 1,
+              "text": "Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.47,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:project#0",
+              "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Power BI",
+              "matched_lines": [
+                "- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+                "Công nghệ: Power BI"
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 và mức 1, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1819,
+            "output_tokens": 149,
+            "seconds": 3.89
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Requirements analysis, database design"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.89,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+                "- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+                "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình Python, và có mô tả việc viết script xử lý dữ liệu bằng Python trong dự án ETL. Tuy nhiên, không có thông tin về dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1726,
+            "output_tokens": 207,
+            "seconds": 4.95
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.95,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Central Digital Solutions JSC (01/2025 – present)\n- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\n- Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+            },
+            {
+              "source": 1,
+              "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn liên quan đến quản trị doanh nghiệp thông qua đồ án CRM, nhưng chưa có bằng chứng về việc làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1636,
+            "output_tokens": 160,
+            "seconds": 4.06
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "CV không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+            },
+            {
+              "source": 1,
+              "text": "Customer Relationship Management (CRM) course assignment on the retail customer care process."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.06,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:project#0",
+              "text": "Dự án: cosmetics management system\n- Customer Relationship Management (CRM) course assignment on the retail customer care process.\n- Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Power BI",
+              "matched_lines": [
+                "- Customer Relationship Management (CRM) course assignment on the retail customer care process."
+              ]
+            },
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "reasoning": "CV chỉ có thông tin về kỹ năng giao tiếp tốt, không có bằng chứng về trình bày báo cáo hay phối hợp với bộ phận khác.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1580,
+            "output_tokens": 138,
+            "seconds": 3.38
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.38,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2d6383411b34:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 1,
+      "input_tokens": 17607,
+      "output_tokens": 1677
+    },
+    "parallel": 8,
+    "sequential_seconds": 35.63,
+    "seconds": 5.86,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1795,
+        "output_tokens": 209
+      },
+      "seconds": 1.91
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 53.95,
+      "reference": "trung bình 43 hồ sơ đã chấm",
+      "total": 75.0,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.67,
+          "evidence": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.67,
+          "evidence": "Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.86,
+          "evidence": "Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.63,
+          "evidence": "Drew an 8-entity ERD for a e-commerce management system in the Systems Analysis and Design course.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.2,
+          "evidence": "Good communication",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.09,
+          "evidence": "Customer Relationship Management (CRM) course assignment on the retail customer care process.",
+          "missing_for_next": "CV không có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.01,
+          "evidence": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.01,
+          "evidence": "Built a Power BI dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.31,
+          "evidence": "Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 75.0 so với hồ sơ tham chiếu 53.95 (trung bình 43 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.7 (\"Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python\"); DA3 Làm việc với API +7.7 (\"Integrated the API TikTok Shop and Google Sheets API into a reporting system: OA\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.9 (\"Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data f\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -1.2 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA1"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vị trí Data Analyst tại Yspace. Chúng tôi rất vui mừng thông báo rằng bạn đã được mời tham gia phỏng vấn. Xin vui lòng xác nhận thời gian phỏng vấn là [thời gian phỏng vấn]. \n\nChúng tôi mong chờ được gặp bạn và trao đổi thêm về cơ hội hợp tác.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 127,
+      "seconds": 2.23
+    },
+    "hr_summary": "Đề xuất: pass | tổng 75.0/100 (rubric 0.1.3-draft)\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python and load it into BigQuery, with logging\"\n+ Làm việc với API: \"Integrated the API TikTok Shop and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, p\"\n+ SQL và cơ sở dữ liệu quan hệ: \"Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data for the sales team.\"\n- Trình bày báo cáo và phối hợp (ghi chú Assessor: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\n\nGiải thích: điểm 75.0 so với hồ sơ tham chiếu 53.95 (trung bình 43 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.7 (\"Designed a nightly ETL pipeline: extract data from HubSpot, clean it with Python\"); DA3 Làm việc với API +7.7 (\"Integrated the API TikTok Shop and Google Sheets API into a reporting system: OA\"); DA1 SQL và cơ sở dữ liệu quan hệ +1.9 (\"Wrote SELECT, JOIN and GROUP BY statements on PostgreSQL to extract order data f\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -1.2 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA1",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 16.7,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4375,
+      "output_tokens": 697
+    },
+    {
+      "node": "index",
+      "seconds": 0.63,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 429
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.78,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.86,
+      "llm_calls": 9,
+      "input_tokens": 15812,
+      "output_tokens": 1468,
+      "decision": "pass",
+      "total": 75.0,
+      "sequential_seconds": 35.63
+    },
+    {
+      "node": "review",
+      "seconds": 1.92,
+      "llm_calls": 1,
+      "input_tokens": 1795,
+      "output_tokens": 209,
+      "reviewed": [
+        "DA1"
+      ],
+      "agreed": 1,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.14,
+      "llm_calls": 0,
+      "reference": "trung bình 43 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.24,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 127
+    }
+  ],
+  "seconds": 28.31
+}

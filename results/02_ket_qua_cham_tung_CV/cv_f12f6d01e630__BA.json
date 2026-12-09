@@ -1,0 +1,2452 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_f12f6d01e630.pdf",
+  "cv_id": "cv_f12f6d01e630",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_f12f6d01e630.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4548,
+      "output_tokens": 786,
+      "total_tokens": 5334,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 12.07,
+      "retries": 1,
+      "blank_descriptions": [
+        "dự án 'None'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Ngôn ngữ Anh",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Nội thất Gỗ Thông",
+          "title": "Cộng tác viên BA",
+          "start": "03/2025",
+          "end": "nay",
+          "description": "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        },
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý thương mại điện tử",
+          "role": null,
+          "description": "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "technologies": []
+        },
+        {
+          "name": null,
+          "role": null,
+          "description": "",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Draw.io",
+        "BPMN",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)"
+      ],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.5953,
+          "bm25": 30.191,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu",
+            "user story",
+            "SRS"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5669,
+          "bm25": 22.369,
+          "rrf": 0.03226,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4702,
+          "bm25": 4.812,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.422,
+          "bm25": 10.924,
+          "rrf": 0.0308,
+          "synonyms": [
+            "use case"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4962,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "matched_lines": [
+            "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4285,
+          "bm25": 10.046,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3695,
+          "bm25": 4.809,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3186,
+          "bm25": 2.489,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4225,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.2948,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2396,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5814,
+          "bm25": 9.325,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.558,
+          "bm25": 25.929,
+          "rrf": 0.03252,
+          "synonyms": [
+            "quy trình",
+            "swimlane"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.4792,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3838,
+          "bm25": 2.902,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3884,
+          "bm25": 1.909,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4284,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3968,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.344,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3215,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.307,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.2692,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4946,
+          "bm25": 13.108,
+          "rrf": 0.03227,
+          "synonyms": [
+            "SOP"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.4654,
+          "bm25": 13.393,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4945,
+          "bm25": 12.363,
+          "rrf": 0.03175,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3938,
+          "bm25": 25.082,
+          "rrf": 0.03154,
+          "synonyms": [
+            "đặc tả",
+            "specification"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4518,
+          "bm25": 10.931,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "matched_lines": [
+            "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.429,
+          "bm25": 2.972,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3936,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3258,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3152,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.3114,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3028,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.581,
+          "bm25": 27.321,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.4501,
+          "bm25": 4.423,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3793,
+          "bm25": 1.455,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3255,
+          "bm25": 4.809,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.399,
+          "bm25": 0.926,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.3614,
+          "bm25": 3.335,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3745,
+          "bm25": 1.078,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3418,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.3028,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3021,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2119,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.494,
+          "bm25": 10.562,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3931,
+          "bm25": 5.719,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3855,
+          "bm25": 6.189,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3317,
+          "bm25": 4.809,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3321,
+          "bm25": 2.903,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.2991,
+          "bm25": 5.547,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3085,
+          "bm25": 1.032,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.4329,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3857,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.3817,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3231,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.5112,
+          "bm25": 12.043,
+          "rrf": 0.03279,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4453,
+          "bm25": 9.625,
+          "rrf": 0.03226,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+            "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4393,
+          "bm25": 5.006,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4341,
+          "bm25": 2.68,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.3423,
+          "bm25": 4.809,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.3861,
+          "bm25": 1.032,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4446,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4339,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3379,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.3263,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_f12f6d01e630",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_f12f6d01e630:certification:0",
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "dense_sim": 0.4999,
+          "bm25": 19.256,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:skills:0",
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.493,
+          "bm25": 7.824,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:1",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "dense_sim": 0.4513,
+          "bm25": 1.143,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_f12f6d01e630:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_f12f6d01e630:education:0",
+          "parent": "cv_f12f6d01e630:education#0",
+          "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+          "dense_sim": 0.3843,
+          "bm25": 7.772,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:2",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "dense_sim": 0.4271,
+          "bm25": 1.938,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:1",
+          "parent": "cv_f12f6d01e630:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3079,
+          "bm25": 2.489,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:project:0",
+          "parent": "cv_f12f6d01e630:project#0",
+          "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+          "dense_sim": 0.305,
+          "bm25": 1.752,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:3",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4349,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:0",
+          "parent": "cv_f12f6d01e630:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "dense_sim": 0.4223,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:experience:4",
+          "parent": "cv_f12f6d01e630:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3698,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_f12f6d01e630:activity:0",
+          "parent": "cv_f12f6d01e630:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2388,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_f12f6d01e630",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 68.33,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            },
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, từ việc nhắc đến phân tích yêu cầu đến việc tham gia nhiều dự án thực tế với sản phẩm đầu ra rõ ràng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1863,
+            "output_tokens": 191,
+            "seconds": 4.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            },
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:project#0",
+              "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+              "matched_lines": [
+                "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình và đã mô hình hóa một quy trình nghiệp vụ cụ thể, nhưng chưa có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1746,
+            "output_tokens": 193,
+            "seconds": 4.49
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.49,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io, BPMN"
+            },
+            {
+              "source": 2,
+              "text": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình (Draw.io, BPMN) và mô tả việc vẽ một quy trình nghiệp vụ cụ thể (quy trình nhập kho). Tuy nhiên, không có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 3,
+              "text": "Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho việc viết tài liệu SOP theo chuẩn và đặc tả chức năng, đáp ứng yêu cầu của mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1861,
+            "output_tokens": 194,
+            "seconds": 4.63
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+                },
+                {
+                  "source": 3,
+                  "text": "Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 1,
+              "text": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+            },
+            {
+              "source": 3,
+              "text": "Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.63,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:project#0",
+              "text": "Dự án: Hệ thống quản lý thương mại điện tử\n- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án.",
+              "matched_lines": [
+                "- Viết đặc tả chức năng (use case specification) cho module thanh toán của đồ án."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1725,
+            "output_tokens": 145,
+            "seconds": 3.8
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets mà không có thông tin về việc sử dụng các công cụ này ở mức độ nâng cao hoặc trong một công việc cụ thể. Không có bằng chứng về việc phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng cho bất kỳ mức nào trong tiêu chí BA5.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1753,
+            "output_tokens": 138,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh cho việc tự nhận 'giải quyết vấn đề tốt'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh cho việc đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh cho việc cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giải quyết vấn đề tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.95,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Validator đã phải yêu cầu chấm lại",
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc tự nhận giải quyết vấn đề tốt, đề xuất cải tiến quy trình hoặc xử lý vấn đề cụ thể, hay cải tiến có kết quả đo được.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1684,
+            "output_tokens": 153,
+            "seconds": 3.92
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+                "- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+            }
+          ],
+          "reasoning": "CV có bằng chứng tham gia làm việc với khách hàng trong các dự án phần mềm, nhưng không có thông tin về việc thường xuyên làm việc trực tiếp với khách hàng hay xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:education#0",
+              "text": "Học vấn: Ngôn ngữ Anh (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_f12f6d01e630:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1753,
+            "output_tokens": 129,
+            "seconds": 3.17
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.17,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_f12f6d01e630:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Agile with Atlassian Jira (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_f12f6d01e630:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\n- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\n- Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 4,
+      "input_tokens": 20844,
+      "output_tokens": 1916
+    },
+    "parallel": 8,
+    "sequential_seconds": 31.52,
+    "seconds": 6.96,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA5",
+          "reasons": [
+            "low_confidence",
+            "validator_retry",
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA6",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 4,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6807,
+        "output_tokens": 650
+      },
+      "seconds": 1.92
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.2,
+      "reference": "trung bình 43 hồ sơ đã chấm",
+      "total": 68.33,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 3,
+          "points": 25.0,
+          "shap": 8.72,
+          "evidence": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 6.74,
+          "evidence": "Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.33,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh cho việc tự nhận 'giải quyết vấn đề tốt'.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.64,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 2.33,
+          "evidence": "Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.",
+          "missing_for_next": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.24,
+          "evidence": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.09,
+          "evidence": "Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.",
+          "missing_for_next": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.47,
+          "evidence": "Chứng chỉ: Agile with Atlassian Jira (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 1,
+          "new_total": 75.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA4",
+              "name": "Làm việc với dữ liệu",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA7",
+              "name": "Ngành học phù hợp",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 68.33 so với hồ sơ tham chiếu 56.2 (trung bình 43 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.7 (\"Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy \"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +6.7 (\"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để\"); BA2 Mô hình hóa quy trình, xây dựng workflow +2.3 (\"Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\")\nKéo điểm xuống: BA5 Cải tiến quy trình, giải quyết vấn đề -3.3 (còn thiếu: Câu trích chứng minh cho việc tự nhận 'giải quyết vấn đề tốt'.); BA4 Làm việc với dữ liệu -2.6 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.2\nPhản thực: nếu BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3 thì đề xuất chuyển thành đạt (75.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA5, BA4, BA2, BA6"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 68.33/100 (rubric 0.1.3-draft)\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy trì backlog hơn 100 user story.\"\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để đào tạo nhân viên mới.\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\"\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n- Ngành học phù hợp (ghi chú Assessor: )\n- Cải tiến quy trình, giải quyết vấn đề (ghi chú Assessor: Câu trích chứng minh cho việc tự nhận 'giải quyết vấn đề tốt'.)\n\nGiải thích: điểm 68.33 so với hồ sơ tham chiếu 56.2 (trung bình 43 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.7 (\"Tham gia 3 dự án phần mềm cho khách hàng thật: phân tích yêu cầu, viết SRS, duy \"); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +6.7 (\"Soạn bộ 12 SOP theo mẫu chuẩn của công ty cho phòng chăm sóc khách hàng, dùng để\"); BA2 Mô hình hóa quy trình, xây dựng workflow +2.3 (\"Mô hình hóa quy trình nhập kho hiện tại (AS-IS) bằng sơ đồ swimlane cho nhóm.\")\nKéo điểm xuống: BA5 Cải tiến quy trình, giải quyết vấn đề -3.3 (còn thiếu: Câu trích chứng minh cho việc tự nhận 'giải quyết vấn đề tốt'.); BA4 Làm việc với dữ liệu -2.6 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.2\nPhản thực: nếu BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3 thì đề xuất chuyển thành đạt (75.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA5, BA4, BA2, BA6"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 13.66,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4548,
+      "output_tokens": 786
+    },
+    {
+      "node": "index",
+      "seconds": 0.54,
+      "reused": false,
+      "chunks": 11,
+      "embedding_tokens": 545
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.33,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.96,
+      "llm_calls": 8,
+      "input_tokens": 14037,
+      "output_tokens": 1266,
+      "decision": "review",
+      "total": 68.33,
+      "sequential_seconds": 31.52
+    },
+    {
+      "node": "review",
+      "seconds": 1.92,
+      "llm_calls": 4,
+      "input_tokens": 6807,
+      "output_tokens": 650,
+      "reviewed": [
+        "BA2",
+        "BA4",
+        "BA5",
+        "BA6"
+      ],
+      "agreed": 4,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.05,
+      "llm_calls": 0,
+      "reference": "trung bình 43 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 23.47
+}

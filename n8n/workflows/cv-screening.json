@@ -1,0 +1,1795 @@
+{
+  "name": "Sàng lọc CV: nhận email, chấm điểm, HR duyệt, gửi phản hồi",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## ① Nhận và phân loại email\nĐọc hộp thư tuyển dụng; Triage Agent chia: sàng lọc / báo HR / bỏ qua",
+        "width": 860,
+        "height": 230,
+        "color": 7
+      },
+      "id": "note-0",
+      "name": "Ghi chú 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -50,
+        -110
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ② Cảm ơn và chấm CV\nGửi ngay thư cảm ơn (tự động); API đọc CV, AI chấm từng tiêu chí, Reviewer soát lại, giải thích",
+        "width": 640,
+        "height": 390,
+        "color": 4
+      },
+      "id": "note-1",
+      "name": "Ghi chú 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        830,
+        -270
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ③ Lưu kết quả lên Lark Base\nHồ sơ, điểm từng tiêu chí, nhật ký, file CV; thẻ báo HR có hồ sơ mới",
+        "width": 860,
+        "height": 390,
+        "color": 6
+      },
+      "id": "note-2",
+      "name": "Ghi chú 3",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1270,
+        -750
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ④ HR quyết định (hồ sơ sát ngưỡng)\nHR chọn Mời / Từ chối, hệ thống soạn thư theo lựa chọn",
+        "width": 420,
+        "height": 230,
+        "color": 3
+      },
+      "id": "note-3",
+      "name": "Ghi chú 4",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1930,
+        210
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ⑤ Duyệt và gửi thư mời\nHR nhập giờ phỏng vấn (hoặc hủy); thư HTML kèm lịch .ics và bản đồ",
+        "width": 1960,
+        "height": 390,
+        "color": 5
+      },
+      "id": "note-4",
+      "name": "Ghi chú 5",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2370,
+        -270
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ⑥ Duyệt và gửi thư từ chối\nHR chọn Gửi email / Không gửi",
+        "width": 1080,
+        "height": 230,
+        "color": 2
+      },
+      "id": "note-5",
+      "name": "Ghi chú 6",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3250,
+        210
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ⑦ Cập nhật Lark sau khi HR duyệt\nTrạng thái hồ sơ (Đã mời PV / Đã gửi thư từ chối / Đã hủy thư) + nhật ký",
+        "width": 420,
+        "height": 230,
+        "color": 6
+      },
+      "id": "note-6",
+      "name": "Ghi chú 7",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4350,
+        -110
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ⑨ Lịch phỏng vấn trên Lark\nTạo sự kiện trong Lark Calendar, mời HR và người phỏng vấn (Lark tự nhắc lịch)",
+        "width": 1300,
+        "height": 390,
+        "color": 4
+      },
+      "id": "note-7",
+      "name": "Ghi chú 8",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4350,
+        -590
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ⑧ Báo HR trường hợp đặc biệt\nEmail không phải hồ sơ, CV không đọc được, API lỗi",
+        "width": 1080,
+        "height": 230,
+        "color": 1
+      },
+      "id": "note-8",
+      "name": "Ghi chú 9",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        830,
+        690
+      ]
+    },
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "postProcessAction": "read",
+        "format": "resolved",
+        "options": {
+          "customEmailConfig": "[\"UNSEEN\"]"
+        }
+      },
+      "id": "ae89b55e-9802-45fc-a45f-8a80a2fcd8cd",
+      "name": "Nhận email ứng tuyển",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ===== CẤU HÌNH: sửa 2 dòng này =====\nconst HR_EMAIL = 'HR_NHAN_EMAIL_DUYET@example.com';   // email HR nhận email duyệt\nconst FROM_EMAIL = 'GMAIL_DU_AN@gmail.com';           // Gmail dự án, trùng tài khoản trong credential SMTP\n// =====================================\n// Người gửi tự động (no-reply, thông báo hệ thống) bị BỎ QUA im lặng, không gọi API.\n// Mọi email còn lại chuyển sang Triage Agent (/triage) quyết định: sàng lọc, báo HR hay bỏ qua.\n// Tiêu đề theo JD của Yspace: \"[Vị trí] – [Họ tên]\"; tên trong tiêu đề chỉ dùng để chào ứng viên và để API che tên.\nconst AUTOMATED = /(no-?reply|mailer-daemon|postmaster|notifications?@|@accounts\\.google\\.com|@google\\.com$)/i;\nconst strip = h => String(h || '').replace(/<style[\\s\\S]*?<\\/style>/gi, ' ').replace(/<[^>]+>/g, ' ')\n  .replace(/&nbsp;/g, ' ').replace(/\\s+/g, ' ').trim();\nconst out = [];\nfor (const item of $input.all()) {\n  const subject = item.json.subject || '';\n  const from = (item.json.from && item.json.from.value && item.json.from.value[0]) || {};\n  if (AUTOMATED.test(from.address || '')) continue;\n  const parts = subject.split(/\\s+[–—-]\\s+/);\n  const subjectName = parts.length >= 2 ? parts[1].replace(/[\\[\\]]/g, '').trim() : '';\n  const bin = item.binary || {};\n  const files = Object.keys(bin).map(k => bin[k].fileName || '').filter(Boolean);\n  const key = Object.keys(bin).find(k => /\\.(pdf|docx)$/i.test(bin[k].fileName || ''));\n  out.push({\n    json: { subject, body: (item.json.text || strip(item.json.html)).slice(0, 4000), attachments: files,\n            names: [from.name || '', subjectName].filter(Boolean),\n            candidate_name: subjectName || from.name || '', candidate_email: from.address || '',\n            greet_name: subjectName,  // chỉ chào bằng tên khi tên nằm trong tiêu đề đúng mẫu (tên hiển thị Gmail hay là biệt danh)\n            hr_email: HR_EMAIL, from_email: FROM_EMAIL },\n    binary: key ? { cv: bin[key] } : {},\n  });\n}\nreturn out;"
+      },
+      "id": "a5d5f324-f47f-44cb-b452-b71b469c479d",
+      "name": "Đọc email và file đính kèm",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/triage",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ subject: $json.subject, body: $json.body, attachments: $json.attachments, names: $json.names }) }}"
+      },
+      "id": "c5811617-5a39-4a03-bffc-5f49bc0bbc68",
+      "name": "Phân loại email (Triage Agent)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "32ac1d7b-c0ad-4d5e-b435-27d8c1ba3764",
+                    "leftValue": "={{ $json.action }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "screen"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Sàng lọc"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "7ba0559d-b96b-452d-8862-6d3bb2711325",
+                    "leftValue": "={{ $json.action }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "notify_hr"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Báo HR"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "f8d57970-f033-468a-b265-ff719c0f8623",
+      "name": "Hướng xử lý",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Node HTTP không mang theo file: lấy lại file CV và thông tin email từ node đọc email.\n// Vị trí lấy theo quyết định của Triage Agent (đúng cả khi ứng viên viết sai mẫu tiêu đề).\nconst src = $('Đọc email và file đính kèm').item;\nreturn { json: { ...src.json, position: $json.job_id, triage: { reason: $json.reason, method: $json.method } },\n         binary: src.binary };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "dbc3b822-a7ab-486c-98af-fa5778a19dd1",
+      "name": "Gắn lại file CV",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/ack-email",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ job_id: $json.job_id, name: $('Đọc email và file đính kèm').item.json.greet_name }) }}"
+      },
+      "id": "e367cffd-fa9e-4241-978a-239859635be8",
+      "name": "Soạn thư cảm ơn",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        -160
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.candidate_email }}",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "both",
+        "text": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false
+        },
+        "html": "={{ $json.html }}"
+      },
+      "id": "645575d3-6210-4d2c-86af-b9afb0e356e0",
+      "name": "Gửi thư cảm ơn",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1100,
+        -160
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/screen",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "cv"
+            },
+            {
+              "name": "position",
+              "value": "={{ $json.position }}"
+            }
+          ]
+        }
+      },
+      "id": "49c2c3ee-f54e-4de4-8ad3-96f1b8a79d70",
+      "name": "Gọi API sàng lọc",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1100,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "77e9607c-31c9-4454-bf98-fdc478754ce0",
+                    "leftValue": "={{ $json.status }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "draft_waiting_hr"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Có email nháp"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "646cbc53-b6b2-4132-a5c5-dbe38b7ec25a",
+                    "leftValue": "={{ $json.status }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "waiting_hr_decision"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "HR quyết định"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "d801b3f5-1951-470f-bda0-70524b400701",
+                    "leftValue": "={{ $json.status }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "manual_review"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Cần xem tay"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "d746ea38-db45-4491-8ed3-9c52ba46fffc",
+      "name": "Kết quả sàng lọc",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        1320,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[Cần quyết định] ' + $('Đọc email và file đính kèm').item.json.subject }}",
+        "message": "={{ '<p style=\"font-family:Segoe UI,Arial,sans-serif;font-size:14px;background:#FAEEDA;border-radius:8px;padding:10px 14px\">Hệ thống chưa đủ chắc chắn để đề xuất. Vui lòng xem tóm tắt và chọn kết quả.</p>' + ($json.hr_html || $json.hr_summary) }}",
+        "responseType": "approval",
+        "options": {
+          "appendAttribution": false
+        },
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Mời phỏng vấn",
+            "disapproveLabel": "Từ chối"
+          }
+        }
+      },
+      "id": "c9c397f7-ce10-4e4c-9c14-f635e9b9f0ec",
+      "name": "HR chọn kết quả",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1980,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/feedback",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ cv_id: $('Gọi API sàng lọc').item.json.cv_id, job_id: $('Gọi API sàng lọc').item.json.job_id, outcome: $json.data.approved ? 'pass' : 'reject', mode: 'llm' }) }}"
+      },
+      "id": "180463dc-d2fa-4432-9980-0fc2dc40908f",
+      "name": "Soạn email theo quyết định",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        2200,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Gom dữ liệu cho cả hai nhánh (có email nháp ngay, hoặc sau khi HR quyết định) và dựng email duyệt HTML cho HR.\n// Nội dung tóm tắt (điểm, điểm mạnh, giải thích, bản nháp thư) do API dựng sẵn ở hr_html.\nconst c = $('Đọc email và file đính kèm').item.json;\nconst cvName = (($('Gọi API sàng lọc').item.json.lark || {}).record || {})['Ứng viên'] || '';  // họ tên đọc từ CV\nconst nm = cvName || c.candidate_name;\nconst r = $json;\nconst esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\\n/g, '<br>');\nconst p = 'font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#1F2A3D';\nconst head = `<p style=\"${p}\">Ứng viên: <b>${esc(nm)}</b> (${esc(c.candidate_email)})</p>`;\nconst ask = r.outcome === 'pass'\n  ? `<p style=\"${p};background:#D9EDFE;border-radius:8px;padding:10px 14px\"><b>Nhập thời gian phỏng vấn</b> `\n    + '(ví dụ: 9h00 thứ Hai 27/10/2026) để gửi thư mời. Hệ thống tự gắn lịch và bản đồ vào thư. Nhập KHÔNG để hủy.</p>'\n  : `<p style=\"${p};background:#F1EFE8;border-radius:8px;padding:10px 14px\">Bấm <b>Gửi email</b> để gửi thư từ chối, `\n    + 'hoặc <b>Không gửi</b> để hủy.</p>';\n// Bản cho tin nhắn duyệt trên Lark (markdown). Node Lark mã hóa < > & \" ' nên đổi sang ký tự tương đương.\nconst md = s => String(s || '').replace(/\"/g, '“').replace(/'/g, '’').replace(/&/g, '＆').replace(/</g, '‹').replace(/>/g, '›');\nconst askMd = r.outcome === 'pass'\n  ? '👉 Bấm **Duyệt thư mời** để mở form: chọn **Gửi thư mời** và nhập thời gian phỏng vấn (ví dụ: 9h00 thứ Hai '\n    + '27/10/2026), hoặc chọn **Không gửi** để hủy thư. Hệ thống tự gắn lịch và bản đồ vào thư.'\n  : '👉 Bấm **Gửi email** để gửi thư từ chối, hoặc **Không gửi** để hủy.';\nconst hr_md = `**Ứng viên:** ${md(nm)} (${md(c.candidate_email)})\\n**Vị trí:** ${md(r.job_id)} · `\n  + `**Mã hồ sơ:** ${md(r.cv_id)}\\n\\n**Bản nháp thư gửi ứng viên**\\n**Tiêu đề:** ${md(r.email.subject)}\\n\\n`\n  + md(r.email.body) + '\\n\\n' + askMd;\nreturn { json: { to: c.candidate_email, name: cvName || c.greet_name || '', outcome: r.outcome, subject: r.email.subject,\n                 cv_id: r.cv_id, job_id: r.job_id, hr_message: head + (r.hr_html || esc(r.hr_summary)) + ask,\n                 hr_md } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "3d76e11e-565b-4d29-9373-637f7c96b2b3",
+      "name": "Chuẩn bị email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2420,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "5e72079d-f914-4af4-9abe-b61dcfb5f045",
+                    "leftValue": "={{ $json.outcome }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "pass"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Mời phỏng vấn"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "96ef2a2c-9946-4c89-a8cd-f41642800437",
+                    "leftValue": "={{ $json.outcome }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "reject"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Từ chối"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "657a43f4-d6ef-4885-a6de-9fd7b4b18f39",
+      "name": "Loại email",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        2640,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[Duyệt thư mời] ' + $json.subject }}",
+        "message": "={{ $json.hr_message }}",
+        "responseType": "freeText",
+        "options": {
+          "appendAttribution": false,
+          "messageButtonLabel": "Trả lời",
+          "responseFormTitle": "Thời gian phỏng vấn"
+        }
+      },
+      "id": "a8a394b8-046b-4fbd-82b3-6ac417f786dd",
+      "name": "HR duyệt thư mời",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        3300,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "37455e48-d1bb-4cdc-8f99-6e7c2d66f841",
+              "leftValue": "={{ !!($json.data.text || '').trim() && !/^kh[oô]ng$/i.test(($json.data.text || '').trim()) }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "22c73cde-1d6a-454e-af21-0b2141ddeb5f",
+      "name": "HR đã nhập thời gian?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        3520,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/render-email",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ cv_id: $('Chuẩn bị email').item.json.cv_id, job_id: $('Chuẩn bị email').item.json.job_id, name: $('Chuẩn bị email').item.json.name, interview: $json.data.text.trim() }) }}"
+      },
+      "id": "7c88a1a3-eae8-4a07-8335-2849dc0cf0e3",
+      "name": "Soạn thư mời (HTML)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        3740,
+        -160
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Thư mời: gắn file lịch .ics (API trả base64) làm tệp đính kèm \"ics\" cho node gửi email.\nconst r = $json;\nconst item = { json: r };\nif (r.ics_b64) item.binary = { ics: { data: r.ics_b64, mimeType: 'text/calendar', fileName: 'lich-phong-van.ics',\n                                      fileExtension: 'ics' } };\nreturn item;",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "449119e5-a2b9-4aa7-b4ec-84733e320b39",
+      "name": "Gắn file lịch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3960,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Chuẩn bị email').item.json.to }}",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "both",
+        "text": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false,
+          "fileAttachments": "ics"
+        },
+        "html": "={{ $json.html }}"
+      },
+      "id": "5764f025-9752-4c78-976e-6469c2f51d3f",
+      "name": "Gửi thư mời",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        4180,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[Duyệt thư từ chối] ' + $json.subject }}",
+        "message": "={{ $json.hr_message }}",
+        "responseType": "approval",
+        "options": {
+          "appendAttribution": false
+        },
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Gửi email",
+            "disapproveLabel": "Không gửi"
+          }
+        }
+      },
+      "id": "0f3d53da-8b8e-420c-971a-6d907928470d",
+      "name": "HR duyệt thư từ chối",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        3300,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "516ca7c0-4dcb-4d3c-a0b1-2f6975dde1d2",
+              "leftValue": "={{ $json.data.approved }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "fc2d466f-5aaf-40a1-8750-f5f129069c14",
+      "name": "HR đồng ý gửi?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        3520,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/render-email",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ cv_id: $('Chuẩn bị email').item.json.cv_id, job_id: $('Chuẩn bị email').item.json.job_id, name: $('Chuẩn bị email').item.json.name, interview: '' }) }}"
+      },
+      "id": "597cc58c-cfcc-4274-bf94-352aa554091d",
+      "name": "Soạn thư từ chối (HTML)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        3740,
+        320
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Chuẩn bị email').item.json.to }}",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "both",
+        "text": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false
+        },
+        "html": "={{ $json.html }}"
+      },
+      "id": "4e2ba613-a778-4136-9236-35807b3a7c17",
+      "name": "Gửi thư từ chối",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        4180,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[Cần xem tay] ' + $('Đọc email và file đính kèm').item.json.subject }}",
+        "emailFormat": "both",
+        "text": "={{ $json.hr_summary + '\\n\\nỨng viên: ' + $('Đọc email và file đính kèm').item.json.candidate_name + ' <' + $('Đọc email và file đính kèm').item.json.candidate_email + '>' }}",
+        "options": {
+          "appendAttribution": false
+        },
+        "html": "={{ ($json.notice_html || '').replace('__NGUOI_GUI__', $('Đọc email và file đính kèm').item.json.candidate_name + ' – ' + $('Đọc email và file đính kèm').item.json.candidate_email) }}"
+      },
+      "id": "a23d7caa-a377-4816-a90d-c9bf7345ac9d",
+      "name": "Báo HR: cần xem tay",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1540,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[' + $json.label + '] ' + $('Đọc email và file đính kèm').item.json.subject }}",
+        "emailFormat": "both",
+        "text": "={{ 'Hệ thống phân loại email này là: ' + $json.label + '.\\nLý do: ' + $json.reason + '\\n\\nNgười gửi: ' + $('Đọc email và file đính kèm').item.json.candidate_name + ' <' + $('Đọc email và file đính kèm').item.json.candidate_email + '>' + '\\nTệp đính kèm: ' + ($('Đọc email và file đính kèm').item.json.attachments.join(', ') || 'không có') + '\\n\\n--- Nội dung email ---\\n' + $('Đọc email và file đính kèm').item.json.body }}",
+        "options": {
+          "appendAttribution": false
+        },
+        "html": "={{ ($json.notice_html || '').replace('__NGUOI_GUI__', $('Đọc email và file đính kèm').item.json.candidate_name + ' – ' + $('Đọc email và file đính kèm').item.json.candidate_email) }}"
+      },
+      "id": "9fe89845-0292-42a1-a778-8ed77223e7b1",
+      "name": "Báo HR: cần xem email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        880,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Đọc email và file đính kèm').item.json.from_email }}",
+        "toEmail": "={{ $('Đọc email và file đính kèm').item.json.hr_email }}",
+        "subject": "={{ '[Lỗi sàng lọc] ' + $('Đọc email và file đính kèm').item.json.subject }}",
+        "emailFormat": "text",
+        "text": "={{ 'API phân loại hoặc sàng lọc báo lỗi (có thể API chưa chạy, xử lý quá lâu, vị trí chưa có rubric hoặc file không đọc được).\\n\\nLỗi: ' + (($json.error && $json.error.message) || 'không rõ') + (($json.error && $json.error.status) ? ' (HTTP ' + $json.error.status + ')' : '') + '\\nChi tiết: xem cửa sổ chạy API (uvicorn) trên máy chủ.' }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "eb97821c-c3cb-45a6-884e-b937917aebed",
+      "name": "Báo HR: lỗi API",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1760,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_HO_SO"
+        },
+        "body": "={{ JSON.stringify({ fields: Object.assign({ 'Ứng viên': $('Gắn lại file CV').item.json.candidate_name, 'Nguồn ứng tuyển': 'Email' }, $('Gọi API sàng lọc').item.json.lark.record, { 'Email': $('Gắn lại file CV').item.json.candidate_email, 'Thư cảm ơn': $('Gửi thư cảm ơn').isExecuted && !$('Gửi thư cảm ơn').first().json.error }) }) }}",
+        "options": {}
+      },
+      "id": "46cfdba0-bb64-4863-9f43-d8c8b12d456f",
+      "name": "Lark: tạo hồ sơ",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        -640
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "batchCreateRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_DIEM"
+        },
+        "body": "={{ JSON.stringify({ records: $('Gọi API sàng lọc').item.json.lark.criteria.map(f => ({ fields: Object.assign({}, f, { 'Hồ sơ': [$json.record_id] }) })) }) }}",
+        "options": {}
+      },
+      "id": "244544b5-12f9-4578-a71e-0d8506a02469",
+      "name": "Lark: ghi điểm tiêu chí",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1540,
+        -640
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_NHAT_KY"
+        },
+        "body": "={{ JSON.stringify({ fields: Object.assign({}, $('Gọi API sàng lọc').item.json.lark.log, { 'Hồ sơ': [$('Lark: tạo hồ sơ').item.json.record_id] }) }) }}",
+        "options": {}
+      },
+      "id": "2a35e2ed-7110-4187-8977-56b7379559d3",
+      "name": "Lark: ghi nhật ký",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1760,
+        -640
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "interactive",
+        "content": "={{ JSON.stringify($('Gọi API sàng lọc').item.json.lark.card) }}",
+        "options": {}
+      },
+      "id": "efece693-ed79-49be-8162-000a4ba2effc",
+      "name": "Lark: báo HR hồ sơ mới",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        -640
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: { record_id: $json.record_id }, binary: $('Gắn lại file CV').item.binary }];"
+      },
+      "id": "de3caca8-a2e1-4388-a2d9-e153e81ef377",
+      "name": "Lấy lại file CV",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        -480
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "space",
+        "operation": "uploadMedia",
+        "parent_type": "bitable_file",
+        "parent_node": "LARK_APP_TOKEN",
+        "file_binary_field": "cv",
+        "options": {}
+      },
+      "id": "c9b41777-158b-450d-bd81-1bc49567d53e",
+      "name": "Lark: tải CV lên",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1760,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_HO_SO"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'File CV': [{ file_token: $json.file_token }] } }) }}",
+        "options": {},
+        "record_id": "={{ $('Lấy lại file CV').item.json.record_id }}"
+      },
+      "id": "5205106c-aea9-4af9-b3ee-44783dd48fde",
+      "name": "Lark: gắn CV vào hồ sơ",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_HO_SO"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': ['Đã mời PV', 'Đã gửi thư từ chối', 'Đã hủy thư'][($('Gửi thư mời').isExecuted ? 0 : $('Gửi thư từ chối').isExecuted ? 1 : 2)], 'Quyết định HR': ['Mời phỏng vấn', 'Từ chối', 'Không gửi'][($('Gửi thư mời').isExecuted ? 0 : $('Gửi thư từ chối').isExecuted ? 1 : 2)], 'Giờ duyệt': Date.now(), 'Thời gian phỏng vấn': ($('Gửi thư mời').isExecuted ? 0 : $('Gửi thư từ chối').isExecuted ? 1 : 2) === 0 ? String($('HR duyệt thư mời').first().json.data.text || '').trim() : '' } }) }}",
+        "options": {},
+        "record_id": "={{ $('Lark: tạo hồ sơ').first().json.record_id }}"
+      },
+      "id": "caeaed91-e45b-4ec8-99e3-407da0be3810",
+      "name": "Lark: ghi kết quả HR",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        4400,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_NHAT_KY"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Sự kiện': ['HR duyệt, đã gửi thư mời phỏng vấn', 'HR duyệt, đã gửi thư từ chối', 'HR chọn không gửi thư'][($('Gửi thư mời').isExecuted ? 0 : $('Gửi thư từ chối').isExecuted ? 1 : 2)], 'Mã hồ sơ': $('Chuẩn bị email').item.json.cv_id, 'Ai': 'HR', 'Thời điểm': Date.now(), 'Hồ sơ': [$('Lark: tạo hồ sơ').first().json.record_id] } }) }}",
+        "options": {}
+      },
+      "id": "45917889-1f04-4b4a-a8a4-23c2286936f5",
+      "name": "Lark: nhật ký HR",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        4620,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "de27a345-1188-4248-9b41-f096908fa321",
+              "leftValue": "={{ !!$('Soạn thư mời (HTML)').item.json.lark_event }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "5ee871c4-c1e1-4533-9116-9e5844d99d98",
+      "name": "Có giờ để tạo lịch?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        4400,
+        -480
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "calendar",
+        "operation": "getPrimaryInfo",
+        "options": {}
+      },
+      "id": "04d46926-7628-4762-980d-31aa58a30bd5",
+      "name": "Lark: lịch của bot",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        4620,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "calendar",
+        "operation": "createEvent",
+        "calendar_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $json.calendar.calendar_id }}"
+        },
+        "body": "={{ JSON.stringify($('Soạn thư mời (HTML)').item.json.lark_event) }}",
+        "options": {}
+      },
+      "id": "4f39929b-0c4e-4ef5-b98b-23ba0fcd5367",
+      "name": "Lark: tạo lịch phỏng vấn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        4840,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'and', conditions: [{ field_name: 'Mã vị trí', operator: 'is', value: [$('Chuẩn bị email').item.json.job_id] }] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 1
+      },
+      "id": "df65b089-b8a9-425c-9170-2cf6dac97600",
+      "name": "Lark: tìm người phỏng vấn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        5060,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "calendar",
+        "operation": "createEventAttendee",
+        "calendar_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Lark: lịch của bot').item.json.calendar.calendar_id }}"
+        },
+        "calendar_event_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Lark: tạo lịch phỏng vấn').item.json.event_id }}"
+        },
+        "attendees": "={{ JSON.stringify((() => { const kind = 'LARK_KIEU_NGUOI_NHAN', who = 'LARK_NGUOI_NHAN'; const hr = kind === 'open_id' ? { type: 'user', user_id: who } : kind === 'chat_id' ? { type: 'chat', chat_id: who } : kind === 'email' ? { type: 'third_party', third_party_email: who } : null; const row = (($json.items || [])[0] || { fields: {} }).fields['Người phỏng vấn'] || []; const ids = [...new Set(row.map(u => u && u.id).filter(id => id && id !== who))]; return (hr ? [hr] : []).concat(ids.map(id => ({ type: 'user', user_id: id }))); })()) }}",
+        "options": {
+          "need_notification": true
+        }
+      },
+      "id": "1f0fb61e-0670-4737-a487-07edbe176cff",
+      "name": "Lark: mời HR và người phỏng vấn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        5280,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_HO_SO"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Lịch phỏng vấn': { link: $('Lark: tạo lịch phỏng vấn').item.json.app_link, text: 'Mở lịch phỏng vấn' } } }) }}",
+        "options": {},
+        "record_id": "={{ $('Lark: tạo hồ sơ').first().json.record_id }}"
+      },
+      "id": "56c86a22-613f-4cd9-86e5-540746aefda2",
+      "name": "Lark: gắn lịch vào hồ sơ",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        5500,
+        -480
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "text",
+        "content": "={{ JSON.stringify({ text: 'Đã gửi thư mời cho ' + (((($('Gọi API sàng lọc').item.json.lark || {}).record || {})['Ứng viên'] || $('Đọc email và file đính kèm').item.json.candidate_name) || 'ứng viên') + ' nhưng chưa tạo được lịch phỏng vấn trên Lark: không đọc được thời gian “' + String($('HR duyệt thư mời').first().json.data.text || '').trim() + '”. Hãy tạo lịch trên Lark Calendar (ví dụ cách ghi giờ: 9h00 thứ Hai 01/12/2026).' }) }}",
+        "options": {}
+      },
+      "id": "81c8bca6-b00a-4072-b99e-a77a61faf695",
+      "name": "Lark: báo chưa tạo được lịch",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        4620,
+        -320
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "text",
+        "content": "={{ JSON.stringify({ text: '[' + $('Phân loại email (Triage Agent)').item.json.label + '] ' + $('Đọc email và file đính kèm').item.json.subject + '\\nNgười gửi: ' + $('Đọc email và file đính kèm').item.json.candidate_name + ' <' + $('Đọc email và file đính kèm').item.json.candidate_email + '>' + '\\nLý do: ' + $('Phân loại email (Triage Agent)').item.json.reason }) }}",
+        "options": {}
+      },
+      "id": "264ba1ea-0445-428d-8559-c22931fe9082",
+      "name": "Lark: báo HR email cần xem",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        800
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Nhận email ứng tuyển": {
+      "main": [
+        [
+          {
+            "node": "Đọc email và file đính kèm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đọc email và file đính kèm": {
+      "main": [
+        [
+          {
+            "node": "Phân loại email (Triage Agent)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Phân loại email (Triage Agent)": {
+      "main": [
+        [
+          {
+            "node": "Hướng xử lý",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: lỗi API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hướng xử lý": {
+      "main": [
+        [
+          {
+            "node": "Soạn thư cảm ơn",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Gắn lại file CV",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: cần xem email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn thư cảm ơn": {
+      "main": [
+        [
+          {
+            "node": "Gửi thư cảm ơn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gắn lại file CV": {
+      "main": [
+        [
+          {
+            "node": "Gọi API sàng lọc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gọi API sàng lọc": {
+      "main": [
+        [
+          {
+            "node": "Kết quả sàng lọc",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Lark: tạo hồ sơ",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: lỗi API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Kết quả sàng lọc": {
+      "main": [
+        [
+          {
+            "node": "Chuẩn bị email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "HR chọn kết quả",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: cần xem tay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR chọn kết quả": {
+      "main": [
+        [
+          {
+            "node": "Soạn email theo quyết định",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn email theo quyết định": {
+      "main": [
+        [
+          {
+            "node": "Chuẩn bị email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chuẩn bị email": {
+      "main": [
+        [
+          {
+            "node": "Loại email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loại email": {
+      "main": [
+        [
+          {
+            "node": "HR duyệt thư mời",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "HR duyệt thư từ chối",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR duyệt thư mời": {
+      "main": [
+        [
+          {
+            "node": "HR đã nhập thời gian?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR đã nhập thời gian?": {
+      "main": [
+        [
+          {
+            "node": "Soạn thư mời (HTML)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: ghi kết quả HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn thư mời (HTML)": {
+      "main": [
+        [
+          {
+            "node": "Gắn file lịch",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: lỗi API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gắn file lịch": {
+      "main": [
+        [
+          {
+            "node": "Gửi thư mời",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR duyệt thư từ chối": {
+      "main": [
+        [
+          {
+            "node": "HR đồng ý gửi?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR đồng ý gửi?": {
+      "main": [
+        [
+          {
+            "node": "Soạn thư từ chối (HTML)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: ghi kết quả HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn thư từ chối (HTML)": {
+      "main": [
+        [
+          {
+            "node": "Gửi thư từ chối",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo HR: lỗi API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tạo hồ sơ": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi điểm tiêu chí",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Lấy lại file CV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: ghi điểm tiêu chí": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi nhật ký",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: ghi nhật ký": {
+      "main": [
+        [
+          {
+            "node": "Lark: báo HR hồ sơ mới",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy lại file CV": {
+      "main": [
+        [
+          {
+            "node": "Lark: tải CV lên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tải CV lên": {
+      "main": [
+        [
+          {
+            "node": "Lark: gắn CV vào hồ sơ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gửi thư mời": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi kết quả HR",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Có giờ để tạo lịch?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gửi thư từ chối": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi kết quả HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: ghi kết quả HR": {
+      "main": [
+        [
+          {
+            "node": "Lark: nhật ký HR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Có giờ để tạo lịch?": {
+      "main": [
+        [
+          {
+            "node": "Lark: lịch của bot",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: báo chưa tạo được lịch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: lịch của bot": {
+      "main": [
+        [
+          {
+            "node": "Lark: tạo lịch phỏng vấn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tạo lịch phỏng vấn": {
+      "main": [
+        [
+          {
+            "node": "Lark: tìm người phỏng vấn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tìm người phỏng vấn": {
+      "main": [
+        [
+          {
+            "node": "Lark: mời HR và người phỏng vấn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: mời HR và người phỏng vấn": {
+      "main": [
+        [
+          {
+            "node": "Lark: gắn lịch vào hồ sơ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Báo HR: cần xem email": {
+      "main": [
+        [
+          {
+            "node": "Lark: báo HR email cần xem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

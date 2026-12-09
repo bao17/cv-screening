@@ -1,0 +1,3531 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7044afbad634.pdf",
+  "cv_id": "cv_7044afbad634",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7044afbad634.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2243,
+      "output_tokens": 422,
+      "total_tokens": 2665,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 7.08,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+      "education": [
+        {
+          "school": "Duy Tan University",
+          "major": "Data Science",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Tien Sa Logistics Co., Ltd.",
+          "title": "Data Analyst Intern",
+          "start": "05/2025",
+          "end": "present",
+          "description": "- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages."
+        },
+        {
+          "organization": null,
+          "title": "Course project: education management system",
+          "start": "2024",
+          "end": null,
+          "description": "- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team."
+        },
+        {
+          "organization": null,
+          "title": "Personal project",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.\n- Split tasks and tracked progress for a 4-member team."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL (basic)",
+        "JavaScript",
+        "Automation: n8n",
+        "REST API",
+        "Requirements analysis, database design",
+        "Power BI",
+        "Good communication, teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate (Coursera)",
+        "Business Analysis Fundamentals (Udemy)"
+      ],
+      "activities": [
+        "Member of Startup Club (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5528,
+          "bm25": 29.595,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4661,
+          "bm25": 9.991,
+          "rrf": 0.03226,
+          "synonyms": [
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4528,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed and deployed a student management database for a client, from requirements survey to operation.",
+            "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4003,
+          "bm25": 9.746,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.3962,
+          "bm25": 6.318,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.392,
+          "bm25": 6.192,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3921,
+          "bm25": 2.269,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3382,
+          "bm25": 6.979,
+          "rrf": 0.02914,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3656,
+          "bm25": 6.123,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3511,
+          "bm25": 5.435,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3738,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.369,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3676,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.3569,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.2513,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2275,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5578,
+          "bm25": 16.903,
+          "rrf": 0.03252,
+          "synonyms": [
+            "n8n",
+            "automation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4711,
+          "bm25": 20.539,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ETL",
+            "pipeline"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4653,
+          "bm25": 13.451,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+            "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.4099,
+          "bm25": 12.098,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4433,
+          "bm25": 8.043,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.4323,
+          "bm25": 9.375,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.4213,
+          "bm25": 9.78,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3516,
+          "bm25": 13.202,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3945,
+          "bm25": 11.236,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3273,
+          "bm25": 6.158,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.3198,
+          "bm25": 3.941,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.2385,
+          "bm25": 4.294,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3012,
+          "bm25": 2.694,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.3628,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3461,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3208,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4755,
+          "bm25": 23.945,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "OAuth"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4398,
+          "bm25": 15.026,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3749,
+          "bm25": 8.714,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.3754,
+          "bm25": 7.75,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.3247,
+          "bm25": 9.511,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3633,
+          "bm25": 7.731,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.3324,
+          "bm25": 8.536,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.2821,
+          "bm25": 8.52,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3485,
+          "bm25": 2.445,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3351,
+          "bm25": 2.809,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3116,
+          "bm25": 3.3,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.2876,
+          "bm25": 6.979,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3246,
+          "bm25": 2.932,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.298,
+          "bm25": 2.811,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.2669,
+          "bm25": 3.065,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2812,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.5478,
+          "bm25": 22.909,
+          "rrf": 0.03279,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.4821,
+          "bm25": 19.815,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.4778,
+          "bm25": 18.755,
+          "rrf": 0.03125,
+          "synonyms": [
+            "data processing"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.4554,
+          "bm25": 19.802,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4728,
+          "bm25": 17.029,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+            "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "matched_lines": [
+            "Học vấn: Data Science (2021 – 2025)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4621,
+          "bm25": 15.596,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.4005,
+          "bm25": 16.69,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.497,
+          "bm25": 2.538,
+          "rrf": 0.02946,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.4159,
+          "bm25": 14.67,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.3999,
+          "bm25": 5.349,
+          "rrf": 0.02878,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.2912,
+          "bm25": 5.241,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.3271,
+          "bm25": 3.941,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3089,
+          "bm25": 2.932,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.2585,
+          "bm25": 4.294,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.2711,
+          "bm25": 3.065,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2745,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4925,
+          "bm25": 17.404,
+          "rrf": 0.03226,
+          "synonyms": [
+            "reporting"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.4693,
+          "bm25": 20.993,
+          "rrf": 0.03178,
+          "synonyms": [
+            "visualization"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5172,
+          "bm25": 8.586,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.4867,
+          "bm25": 9.179,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4547,
+          "bm25": 11.79,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+            "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+          "matched_lines": [
+            "- Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.4801,
+          "bm25": 8.579,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.389,
+          "bm25": 9.675,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4512,
+          "bm25": 8.494,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.4272,
+          "bm25": 5.764,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3946,
+          "bm25": 6.605,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.348,
+          "bm25": 7.418,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3773,
+          "bm25": 6.601,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.417,
+          "bm25": 4.89,
+          "rrf": 0.02783,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3723,
+          "bm25": 5.438,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3254,
+          "bm25": 5.684,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2558,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.5044,
+          "bm25": 27.072,
+          "rrf": 0.03227,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4948,
+          "bm25": 29.073,
+          "rrf": 0.03227,
+          "synonyms": [
+            "database",
+            "requirements analysis",
+            "database design"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.5018,
+          "bm25": 28.68,
+          "rrf": 0.03226,
+          "synonyms": [
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.4682,
+          "bm25": 12.492,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+          "matched_lines": [
+            "- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+            "- Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed and deployed a student management database for a client, from requirements survey to operation."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.4401,
+          "bm25": 13.557,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.422,
+          "bm25": 12.083,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3879,
+          "bm25": 14.516,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.4047,
+          "bm25": 7.335,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3936,
+          "bm25": 9.901,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3874,
+          "bm25": 10.772,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3944,
+          "bm25": 9.409,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.3993,
+          "bm25": 7.031,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3661,
+          "bm25": 9.802,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.3116,
+          "bm25": 2.811,
+          "rrf": 0.02685,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.265,
+          "bm25": 3.065,
+          "rrf": 0.02685,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2531,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.4476,
+          "bm25": 13.188,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5339,
+          "bm25": 3.161,
+          "rrf": 0.03154,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3958,
+          "bm25": 1.653,
+          "rrf": 0.02988,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.\n- Split tasks and tracked progress for a 4-member team.",
+          "matched_lines": [
+            "- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.4214,
+          "bm25": 2.269,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3612,
+          "bm25": 4.294,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.3665,
+          "bm25": 3.941,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.3684,
+          "bm25": 3.618,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3232,
+          "bm25": 5.973,
+          "rrf": 0.02946,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3538,
+          "bm25": 2.913,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4162,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.3888,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3864,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.3798,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3737,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.335,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.3191,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.5424,
+          "bm25": 34.354,
+          "rrf": 0.03279,
+          "synonyms": [
+            "business management"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.4528,
+          "bm25": 16.759,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3713,
+          "bm25": 6.064,
+          "rrf": 0.02941,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4961,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)"
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+          "matched_lines": [
+            "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.4223,
+          "bm25": 14.652,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.4111,
+          "bm25": 12.596,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4118,
+          "bm25": 8.04,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4052,
+          "bm25": 9.777,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3361,
+          "bm25": 14.071,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3677,
+          "bm25": 3.637,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3037,
+          "bm25": 4.873,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.3517,
+          "bm25": 0.77,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3616,
+          "bm25": 0.555,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.2763,
+          "bm25": 0.805,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.2978,
+          "bm25": 0.739,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.324,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7044afbad634",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:6",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "dense_sim": 0.5012,
+          "bm25": 16.887,
+          "rrf": 0.03279,
+          "synonyms": [
+            "presented"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:7",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.4615,
+          "bm25": 15.311,
+          "rrf": 0.032,
+          "synonyms": [
+            "presented"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7044afbad634:skills:0",
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4934,
+          "bm25": 4.163,
+          "rrf": 0.03175,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+          "matched_lines": [
+            "- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+            "- Wrote the final report and presented it to the lecturer."
+          ]
+        },
+        {
+          "parent": "cv_7044afbad634:skills#0",
+          "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7044afbad634:experience:9",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.",
+          "dense_sim": 0.3906,
+          "bm25": 5.764,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:1",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "dense_sim": 0.3982,
+          "bm25": 2.269,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:4",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Managed the fanpage and replied to customer messages.",
+          "dense_sim": 0.3847,
+          "bm25": 2.913,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:2",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "dense_sim": 0.3646,
+          "bm25": 3.935,
+          "rrf": 0.0289,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:5",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+          "dense_sim": 0.3663,
+          "bm25": 2.694,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:8",
+          "parent": "cv_7044afbad634:experience#1",
+          "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4478,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:3",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Helped colleagues prepare meeting materials.",
+          "dense_sim": 0.4345,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:10",
+          "parent": "cv_7044afbad634:experience#2",
+          "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Split tasks and tracked progress for a 4-member team.",
+          "dense_sim": 0.4053,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:experience:0",
+          "parent": "cv_7044afbad634:experience#0",
+          "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "dense_sim": 0.4043,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:summary:0",
+          "parent": "cv_7044afbad634:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+          "dense_sim": 0.3885,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:certification:0",
+          "parent": "cv_7044afbad634:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3648,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:activity:0",
+          "parent": "cv_7044afbad634:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3303,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7044afbad634:education:0",
+          "parent": "cv_7044afbad634:education#0",
+          "text": "Học vấn: Data Science (2021 – 2025)",
+          "dense_sim": 0.2585,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_7044afbad634",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 71.67,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "SQL (basic)"
+            }
+          ],
+          "reasoning": "CV có liệt kê SQL trong mục kỹ năng, nhưng không có bằng chứng về việc viết truy vấn hay thiết kế bảng phức tạp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1746,
+            "output_tokens": 144,
+            "seconds": 2.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "SQL (basic)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "SQL (basic)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed and deployed a student management database for a client, from requirements survey to operation.",
+                "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng SQL ở mức cơ bản mà không có bằng chứng về việc viết truy vấn hoặc thiết kế bảng, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Automation: n8n"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức 3 là mức cao nhất đạt được.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1780,
+            "output_tokens": 168,
+            "seconds": 4.49
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Automation: n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Automation: n8n"
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.49,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+                "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Automation: n8n"
+            },
+            {
+              "source": 2,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            },
+            {
+              "source": 2,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho thấy ứng viên đã tích hợp API giữa Lark và Google Sheets, và thiết kế một pipeline ETL chạy định kỳ với xử lý lỗi, đáp ứng đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, từ việc nhắc đến 'REST API' cho đến việc tích hợp nhiều API và xử lý xác thực, phân trang.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1713,
+            "output_tokens": 177,
+            "seconds": 4.74
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+            }
+          ],
+          "reasoning": "CV có nhắc đến REST API, chứng minh mức 1. CV cũng mô tả việc tích hợp nhiều API vào hệ thống và xử lý xác thực, phân trang, lỗi, đáp ứng đủ điều kiện mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "load it into BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "clean it with Python and load it into BigQuery"
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng BigQuery và làm sạch dữ liệu, nhưng thiếu thông tin về quy mô dữ liệu để đạt mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1810,
+            "output_tokens": 146,
+            "seconds": 4.0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "load it into BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "clean it with Python and load it into BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có thông tin về quy mô dữ liệu (số dòng, GB) và sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "load it into BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "clean it with Python and load it into BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+                "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:education#0",
+              "text": "Học vấn: Data Science (2021 – 2025)",
+              "matched_lines": [
+                "Học vấn: Data Science (2021 – 2025)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            },
+            {
+              "source": 1,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "Ứng viên đã nêu tên BigQuery và mô tả việc làm sạch, xử lý dữ liệu cụ thể với Python, đạt mức 1 và 2. Tuy nhiên, không có thông tin về quy mô dữ liệu lớn hoặc việc sử dụng kho dữ liệu đám mây, nên không đạt mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Power BI"
+            }
+          ],
+          "reasoning": "CV có đề cập đến công cụ BI là Power BI, nhưng không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể nào.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1893,
+            "output_tokens": 127,
+            "seconds": 3.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Power BI"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Power BI"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+                "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#1",
+              "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+              "matched_lines": [
+                "- Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course."
+            },
+            {
+              "source": 3,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 3,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức 3 là cao nhất do có mô tả về việc thiết kế và triển khai hệ thống dữ liệu từ yêu cầu đến hoạt động cho khách hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1865,
+            "output_tokens": 193,
+            "seconds": 5.06
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Requirements analysis, database design"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course."
+                },
+                {
+                  "source": 3,
+                  "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 1,
+              "text": "Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course."
+            },
+            {
+              "source": 3,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            },
+            {
+              "source": 3,
+              "text": "Designed and deployed a student management database for a client, from requirements survey to operation."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.06,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#1",
+              "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+              "matched_lines": [
+                "- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.",
+                "- Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed and deployed a student management database for a client, from requirements survey to operation."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table."
+            },
+            {
+              "source": 3,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, từ việc liệt kê ngôn ngữ lập trình đến việc viết script và thiết kế dự án hoàn chỉnh.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1778,
+            "output_tokens": 167,
+            "seconds": 4.41
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table."
+            },
+            {
+              "source": 3,
+              "text": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.41,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#2",
+              "text": "Kinh nghiệm: Personal project (2024 – 2025)\n- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table.\n- Split tasks and tracked progress for a 4-member team.",
+              "matched_lines": [
+                "- Wrote a Python (Pandas) script that merges 30 Excel sales reports into one table."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Interested in business management and operations."
+            }
+          ],
+          "reasoning": "CV có nêu quan tâm tới quản trị doanh nghiệp nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1805,
+            "output_tokens": 142,
+            "seconds": 3.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Interested in business management and operations."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Interested in business management and operations."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.97,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills. Interested in business management and operations."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Business Analysis Fundamentals (Udemy)"
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:experience#0",
+              "text": "Kinh nghiệm: Data Analyst Intern tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Designed and deployed a student management database for a client, from requirements survey to operation.\n- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.\n- Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.\n- Helped colleagues prepare meeting materials.\n- Managed the fanpage and replied to customer messages.",
+              "matched_lines": [
+                "- Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            },
+            {
+              "source": 1,
+              "text": "Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+            },
+            {
+              "source": 1,
+              "text": "Wrote the final report and presented it to the lecturer."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1696,
+            "output_tokens": 160,
+            "seconds": 4.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+                },
+                {
+                  "source": 1,
+                  "text": "Wrote the final report and presented it to the lecturer."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Good communication"
+            },
+            {
+              "source": 1,
+              "text": "Presented analysis results to the sales team and agreed on report metrics with the marketing team."
+            },
+            {
+              "source": 1,
+              "text": "Wrote the final report and presented it to the lecturer."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.2,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7044afbad634:experience#1",
+              "text": "Kinh nghiệm: Course project: education management system (2024 – ?)\n- Drew an 8-entity ERD for a hotel management system in the Systems Analysis and Design course.\n- Presented analysis results to the sales team and agreed on report metrics with the marketing team.\n- Wrote the final report and presented it to the lecturer.\n- Split tasks and tracked progress for a 4-member team.",
+              "matched_lines": [
+                "- Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+                "- Wrote the final report and presented it to the lecturer."
+              ]
+            },
+            {
+              "parent": "cv_7044afbad634:skills#0",
+              "text": "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), JavaScript, Automation: n8n, REST API, Requirements analysis, database design, Power BI, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 4,
+      "input_tokens": 23135,
+      "output_tokens": 2180
+    },
+    "parallel": 8,
+    "sequential_seconds": 37.21,
+    "seconds": 6.87,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 4,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7049,
+        "output_tokens": 756
+      },
+      "seconds": 2.5
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.16,
+      "reference": "trung bình 53 hồ sơ đã chấm",
+      "total": 71.67,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.36,
+          "evidence": "Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, pagination and rate limiting.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 6.79,
+          "evidence": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.41,
+          "evidence": "SQL (basic)",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.72,
+          "evidence": "Designed and deployed a student management database for a client, from requirements survey to operation.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.58,
+          "evidence": "Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging and automatic retries.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.2,
+          "evidence": "Power BI",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.82,
+          "evidence": "clean it with Python and load it into BigQuery",
+          "missing_for_next": "Cần có thông tin về quy mô dữ liệu (số dòng, GB) và sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.69,
+          "evidence": "Interested in business management and operations.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.53,
+          "evidence": "Presented analysis results to the sales team and agreed on report metrics with the marketing team.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 0
+            }
+          ],
+          "levels": 1,
+          "new_total": 65.0,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        }
+      ],
+      "check": -0.0,
+      "text": "Giải thích: điểm 71.67 so với hồ sơ tham chiếu 56.16 (trung bình 53 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +7.4 (\"Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +6.8 (\"Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.7 (\"Designed and deployed a student management database for a client, from requireme\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.4 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.7 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 xuống 0 (còn 65.0 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Thư mời phỏng vấn vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vị trí Data Analyst tại Yspace. Chúng tôi xin mời bạn tham gia phỏng vấn vào thời gian [thời gian phỏng vấn]. \n\nNếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ với chúng tôi.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107,
+      "seconds": 2.41
+    },
+    "hr_summary": "Đề xuất: pass | tổng 71.67/100 (rubric 0.1.3-draft)\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python and load it into BigQuery, with logging\"\n+ Làm việc với API: \"Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0 authentication, token refresh, paginati\"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Designed and deployed a student management database for a client, from requirements survey to operation.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Báo cáo và dashboard (ghi chú Assessor: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 71.67 so với hồ sơ tham chiếu 56.16 (trung bình 53 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +7.4 (\"Integrated the API Lark and Google Sheets API into a reporting system: OAuth 2.0\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +6.8 (\"Designed a nightly ETL pipeline: extract data from Haravan, clean it with Python\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +4.7 (\"Designed and deployed a student management database for a client, from requireme\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.4 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA5 Báo cáo và dashboard -2.2 (còn thiếu: Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể); DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.7 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 xuống 0 (còn 65.0 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA3, DA2, DA1, DA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 11.59,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2243,
+      "output_tokens": 422
+    },
+    {
+      "node": "index",
+      "seconds": 0.62,
+      "reused": false,
+      "chunks": 16,
+      "embedding_tokens": 569
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.39,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.88,
+      "llm_calls": 9,
+      "input_tokens": 16086,
+      "output_tokens": 1424,
+      "decision": "pass",
+      "total": 71.67,
+      "sequential_seconds": 37.21
+    },
+    {
+      "node": "review",
+      "seconds": 2.5,
+      "llm_calls": 4,
+      "input_tokens": 7049,
+      "output_tokens": 756,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 4,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.09,
+      "llm_calls": 0,
+      "reference": "trung bình 53 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.41,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107
+    }
+  ],
+  "seconds": 24.5
+}

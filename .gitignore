@@ -1,0 +1,36 @@
+# Bí mật
+.env
+
+# Môi trường Python
+.venv/
+.venv-eval/
+__pycache__/
+*.pyc
+
+# Dữ liệu cá nhân và kết quả chạy (không đưa lên git)
+data/cv/*
+!data/cv/.gitkeep
+logs/*
+!logs/.gitkeep
+chroma_db/
+cache/
+
+# Dữ liệu n8n (bản .local.json có email thật và id credential của máy này)
+n8n/data/
+n8n/workflows/*.local.json
+
+# Hệ điều hành và editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Thư mục CV: CV thật của người khác; CV/DA, CV/BA là CV giả lập (sinh lại được bằng scripts/gen_synthetic_cvs.py)
+CV/
+
+# Bộ CV thí nghiệm (CV thật của người khác) và đáp án tham chiếu
+data/eval/*
+!data/eval/.gitkeep
+eval_chroma/
+
+# Sao lưu n8n: credential + khóa mã hóa, không đưa lên git
+backups/

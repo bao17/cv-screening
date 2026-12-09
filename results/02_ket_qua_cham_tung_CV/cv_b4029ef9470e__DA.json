@@ -1,0 +1,2998 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_b4029ef9470e.docx",
+  "cv_id": "cv_b4029ef9470e",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_b4029ef9470e.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2278,
+      "output_tokens": 410,
+      "total_tokens": 2688,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.6,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học CNTT và Truyền thông Việt – Hàn",
+          "major": "Khoa học dữ liệu",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "06/2026",
+          "end": "nay",
+          "description": "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        },
+        {
+          "organization": null,
+          "title": null,
+          "start": null,
+          "end": null,
+          "description": "Đồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Pandas",
+        "JavaScript",
+        "n8n",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Microsoft Excel Expert (MOS)",
+        "TOEIC 650"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.492,
+          "bm25": 18.24,
+          "rrf": 0.03252,
+          "synonyms": [
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5311,
+          "bm25": 8.409,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4617,
+          "bm25": 4.364,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4016,
+          "bm25": 9.718,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4457,
+          "bm25": 3.289,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4201,
+          "bm25": 2.416,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3943,
+          "bm25": 3.134,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.3963,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3855,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3375,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3325,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3306,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2344,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5259,
+          "bm25": 5.496,
+          "rrf": 0.03178,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5141,
+          "bm25": 3.746,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.465,
+          "bm25": 4.934,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4878,
+          "bm25": 3.401,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 9.299,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3753,
+          "bm25": 5.969,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3895,
+          "bm25": 5.911,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4376,
+          "bm25": 4.519,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3136,
+          "bm25": 11.653,
+          "rrf": 0.03028,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3743,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3689,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.3665,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3055,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4704,
+          "bm25": 16.62,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4721,
+          "bm25": 3.427,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3935,
+          "bm25": 5.851,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.423,
+          "bm25": 1.645,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.39,
+          "bm25": 2.728,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3585,
+          "bm25": 3.058,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.411,
+          "bm25": 1.134,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3442,
+          "bm25": 1.99,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.3856,
+          "bm25": 1.297,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3385,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3347,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2804,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5039,
+          "bm25": 12.809,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4506,
+          "bm25": 9.948,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5342,
+          "bm25": 6.228,
+          "rrf": 0.03132,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4614,
+          "bm25": 8.224,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "matched_lines": [
+            "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4453,
+          "bm25": 10.009,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4399,
+          "bm25": 7.835,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.4042,
+          "bm25": 9.921,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4366,
+          "bm25": 6.04,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4123,
+          "bm25": 2.721,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2716,
+          "bm25": 3.006,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3057,
+          "bm25": 2.504,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3784,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3202,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.578,
+          "bm25": 18.716,
+          "rrf": 0.03279,
+          "synonyms": [
+            "dashboard",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4351,
+          "bm25": 11.162,
+          "rrf": 0.032,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5273,
+          "bm25": 3.659,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.331,
+          "bm25": 5.858,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4232,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3884,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3806,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.3711,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3623,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.341,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.301,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.2903,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2321,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5848,
+          "bm25": 24.541,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5122,
+          "bm25": 35.744,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4504,
+          "bm25": 11.992,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4768,
+          "bm25": 6.579,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+            "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4468,
+          "bm25": 8.516,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4432,
+          "bm25": 8.397,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.4328,
+          "bm25": 7.959,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.4053,
+          "bm25": 2.595,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3947,
+          "bm25": 3.111,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3786,
+          "bm25": 6.117,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3851,
+          "bm25": 1.109,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3745,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2662,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5119,
+          "bm25": 3.124,
+          "rrf": 0.03227,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.3553,
+          "bm25": 5.562,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.3322,
+          "bm25": 6.651,
+          "rrf": 0.03068,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.426,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4049,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3857,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3786,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3648,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3447,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3382,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.2992,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2958,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.5136,
+          "bm25": 29.524,
+          "rrf": 0.03252,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.5552,
+          "bm25": 3.486,
+          "rrf": 0.03132,
+          "synonyms": [
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4629,
+          "bm25": 25.831,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4912,
+          "bm25": 4.907,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.4746,
+          "bm25": 6.889,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+            "Đồ án môn học: Hệ thống quản lý khách sạn (2025)"
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4343,
+          "bm25": 17.789,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4568,
+          "bm25": 9.058,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4219,
+          "bm25": 0.684,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3952,
+          "bm25": 0.884,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4856,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4072,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.3506,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.2678,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b4029ef9470e",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:1",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "dense_sim": 0.4963,
+          "bm25": 23.373,
+          "rrf": 0.03279,
+          "synonyms": [
+            "trình bày",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:6",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+          "dense_sim": 0.4752,
+          "bm25": 19.613,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:skills:0",
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4647,
+          "bm25": 1.896,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:2",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4544,
+          "bm25": 1.948,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+            "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+          ]
+        },
+        {
+          "parent": "cv_b4029ef9470e:skills#0",
+          "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:0",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4245,
+          "bm25": 2.326,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:4",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)",
+          "dense_sim": 0.3673,
+          "bm25": 8.319,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:5",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4041,
+          "bm25": 3.148,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:activity:0",
+          "parent": "cv_b4029ef9470e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2023 – 2025)",
+          "dense_sim": 0.3005,
+          "bm25": 3.006,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:7",
+          "parent": "cv_b4029ef9470e:experience#1",
+          "text": "Kinh nghiệm: \n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4481,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:experience:3",
+          "parent": "cv_b4029ef9470e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4092,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:certification:0",
+          "parent": "cv_b4029ef9470e:certification#0",
+          "text": "Chứng chỉ: Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4044,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:summary:0",
+          "parent": "cv_b4029ef9470e:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b4029ef9470e:education:0",
+          "parent": "cv_b4029ef9470e:education#0",
+          "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+          "dense_sim": 0.2774,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_b4029ef9470e",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 41.67,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "DA1",
+      "DA4"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL hoặc MySQL trong mục kỹ năng mà không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1769,
+            "output_tokens": 175,
+            "seconds": 4.43
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.43,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có bất kỳ thông tin nào liên quan đến SQL hoặc MySQL, không liệt kê trong kỹ năng, không có mô tả công việc liên quan đến viết truy vấn hay thiết kế bảng.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "n8n"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ n8n, nhưng không có bằng chứng về việc dựng luồng tự động hoặc pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1807,
+            "output_tokens": 139,
+            "seconds": 3.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "n8n"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng sử dụng n8n mà không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu giữa hai ứng dụng hoặc nhiều luồng/pipeline ETL chạy định kỳ.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1719,
+            "output_tokens": 132,
+            "seconds": 3.63
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.63,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ nhắc đến REST API trong phần kỹ năng, không có thông tin về việc gọi API để lấy dữ liệu hoặc tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không có bằng chứng nào liên quan đến việc xử lý dữ liệu lớn hoặc kho dữ liệu đám mây, cũng như không nêu tên BigQuery.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1885,
+            "output_tokens": 168,
+            "seconds": 4.36
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh trực tiếp cho việc nêu tên BigQuery hoặc công cụ xử lý dữ liệu."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh trực tiếp cho việc làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh trực tiếp cho việc xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"BigQuery\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:education#0",
+              "text": "Học vấn: Khoa học dữ liệu (2022 – 2026)",
+              "matched_lines": [
+                "Học vấn: Khoa học dữ liệu (2022 – 2026)"
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Validator đã phải yêu cầu chấm lại"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 0,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê các kỹ năng liên quan đến xử lý dữ liệu nhưng không có thông tin về việc làm sạch hay xử lý một bộ dữ liệu cụ thể, cũng như không có thông tin về xử lý dữ liệu lớn hoặc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard và báo cáo, nhưng chưa có thông tin về việc sử dụng nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1838,
+            "output_tokens": 196,
+            "seconds": 4.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.63,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1809,
+            "output_tokens": 148,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+                "- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình nhưng không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1558,
+            "output_tokens": 155,
+            "seconds": 4.38
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.38,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn học: Hệ thống quản lý khách sạn (2025)"
+            },
+            {
+              "source": 2,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 3 được chứng minh bởi việc đã cấu hình và vận hành hệ thống Odoo cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1861,
+            "output_tokens": 228,
+            "seconds": 3.59
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+                },
+                {
+                  "source": 1,
+                  "text": "Đồ án môn học: Hệ thống quản lý khách sạn (2025)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn học: Hệ thống quản lý khách sạn (2025)"
+            },
+            {
+              "source": 2,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.59,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.",
+                "Đồ án môn học: Hệ thống quản lý khách sạn (2025)"
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1893,
+            "output_tokens": 178,
+            "seconds": 4.57
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+                },
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b4029ef9470e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\n- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.\n- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+                "- Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:experience#1",
+              "text": "Kinh nghiệm: \nĐồ án môn học: Hệ thống quản lý khách sạn (2025)\n\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng khách sạn."
+              ]
+            },
+            {
+              "parent": "cv_b4029ef9470e:skills#0",
+              "text": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 10,
+      "review_calls": 4,
+      "input_tokens": 25010,
+      "output_tokens": 2346
+    },
+    "parallel": 8,
+    "sequential_seconds": 39.43,
+    "seconds": 8.19,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "validator_retry"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 2,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7083,
+        "output_tokens": 678
+      },
+      "seconds": 2.07
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.79,
+      "reference": "trung bình 37 hồ sơ đã chấm",
+      "total": 41.67,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.68,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh trực tiếp cho việc nêu tên BigQuery hoặc công cụ xử lý dữ liệu.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.05,
+          "evidence": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.93,
+          "evidence": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.79,
+          "evidence": "Kỹ năng: Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.16,
+          "evidence": "n8n",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.89,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.71,
+          "evidence": "Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.17,
+          "evidence": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.63,
+          "evidence": "Trình bày kết quả phân tích cho nhóm kinh doanh và thống nhất chỉ số báo cáo với phòng marketing.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 41.67 so với hồ sơ tham chiếu 52.79 (trung bình 37 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +2.9 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ \"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.7 (\"Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"); DA5 Báo cáo và dashboard +1.2 (\"Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án t\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -5.7 (còn thiếu: Câu trích chứng minh trực tiếp cho việc nêu tên BigQuery hoặc công cụ xử lý dữ l); DA1 SQL và cơ sở dữ liệu quan hệ -5.0 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -2.8 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA4, DA1, DA2, DA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 41.67/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): DA1 [reviewer_changes_decision], DA4 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm DA1 mức 0, Assessor mức 1: CV không có bất kỳ thông tin nào liên quan đến SQL hoặc MySQL, không liệt kê trong kỹ năng, không có mô tả công việc liê\nReviewer (gpt-4o) chấm DA4 mức 1, Assessor mức 0: CV chỉ liệt kê các kỹ năng liên quan đến xử lý dữ liệu nhưng không có thông tin về việc làm sạch hay xử lý một bộ dữ liệ\n+ Hiểu biết vận hành và quản trị doanh nghiệp: \"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ trợ nhân viên dùng hằng ngày.\"\n+ Báo cáo và dashboard: \"Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\"\n+ Phân tích yêu cầu và thiết kế hệ thống dữ liệu: \"Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể.)\n\nGiải thích: điểm 41.67 so với hồ sơ tham chiếu 52.79 (trung bình 37 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +2.9 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Phần mềm Lam Sơn, hỗ \"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.7 (\"Phỏng vấn 5 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\"); DA5 Báo cáo và dashboard +1.2 (\"Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án t\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -5.7 (còn thiếu: Câu trích chứng minh trực tiếp cho việc nêu tên BigQuery hoặc công cụ xử lý dữ l); DA1 SQL và cơ sở dữ liệu quan hệ -5.0 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -2.8 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript))\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA4, DA1, DA2, DA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.71,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2278,
+      "output_tokens": 410
+    },
+    {
+      "node": "index",
+      "seconds": 0.65,
+      "reused": false,
+      "chunks": 13,
+      "embedding_tokens": 627
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.91,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 8.19,
+      "llm_calls": 10,
+      "input_tokens": 17927,
+      "output_tokens": 1668,
+      "decision": "reject",
+      "total": 41.67,
+      "sequential_seconds": 39.43
+    },
+    {
+      "node": "review",
+      "seconds": 2.08,
+      "llm_calls": 4,
+      "input_tokens": 7083,
+      "output_tokens": 678,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3",
+        "DA4"
+      ],
+      "agreed": 2,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.26,
+      "llm_calls": 0,
+      "reference": "trung bình 37 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 17.83
+}

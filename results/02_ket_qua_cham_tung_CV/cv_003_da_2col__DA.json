@@ -1,0 +1,2022 @@
+{
+  "cv_path": "data\\samples\\cv_003_da_2col.pdf",
+  "cv_id": "cv_003_da_2col",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "data\\samples\\cv_003_da_2col.pdf",
+    "layout": "two_column",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2033,
+      "output_tokens": 228,
+      "total_tokens": 2261,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 2.77,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Ứng tuyển: Data Analyst",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Quản trị kinh doanh",
+          "degree": "Cử nhân",
+          "start": "2019",
+          "end": "2023",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty Thương mại Ngũ Hành Sơn",
+          "title": "Nhân viên kinh doanh",
+          "start": "2023",
+          "end": "nay",
+          "description": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle",
+          "role": null,
+          "description": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "technologies": [
+            "Python",
+            "pandas"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python cơ bản"
+      ],
+      "certifications": [],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.5274,
+          "bm25": 13.906,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "matched_lines": [
+            "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.3363,
+          "bm25": 2.803,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3348,
+          "bm25": 2.432,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2795,
+          "bm25": 3.853,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.4303,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.3621,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3195,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.2883,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.493,
+          "bm25": 2.728,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "matched_lines": [
+            "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.3986,
+          "bm25": 5.724,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.3573,
+          "bm25": 8.566,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3649,
+          "bm25": 7.431,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.3684,
+          "bm25": 3.81,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.4103,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.2857,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2678,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.449,
+          "bm25": 6.944,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "matched_lines": [
+            "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.3195,
+          "bm25": 1.897,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3399,
+          "bm25": 1.646,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.4368,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.4125,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.3476,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3101,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2578,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.4549,
+          "bm25": 10.781,
+          "rrf": 0.03202,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.4786,
+          "bm25": 7.25,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.4652,
+          "bm25": 10.073,
+          "rrf": 0.032,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+          "matched_lines": [
+            "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+            "Công nghệ: Python, pandas"
+          ]
+        },
+        {
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "matched_lines": [
+            "Mục tiêu: Ứng tuyển: Data Analyst"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.5227,
+          "bm25": 2.728,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.2921,
+          "bm25": 3.879,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.3715,
+          "bm25": 1.905,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3048,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2558,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.51,
+          "bm25": 20.463,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.5296,
+          "bm25": 8.185,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3534,
+          "bm25": 10.207,
+          "rrf": 0.03128,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "matched_lines": [
+            "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+            "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+          ]
+        },
+        {
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "matched_lines": [
+            "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.43,
+          "bm25": 3.625,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.2631,
+          "bm25": 4.629,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.404,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3803,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2358,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.5301,
+          "bm25": 3.625,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "matched_lines": [
+            "Mục tiêu: Ứng tuyển: Data Analyst"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.3939,
+          "bm25": 6.397,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.388,
+          "bm25": 5.55,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.3963,
+          "bm25": 2.274,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.4499,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.3438,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3214,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.3084,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.469,
+          "bm25": 1.975,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.2896,
+          "bm25": 3.171,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3021,
+          "bm25": 1.677,
+          "rrf": 0.03126,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "matched_lines": [
+            "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          ]
+        },
+        {
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+          "matched_lines": [
+            "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+            "Công nghệ: Python, pandas"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.3659,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.3517,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.315,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.2745,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.2527,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.4884,
+          "bm25": 3.484,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.4765,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "matched_lines": [
+            "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+          ]
+        },
+        {
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "matched_lines": [
+            "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.4452,
+          "bm25": 16.255,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.4044,
+          "bm25": 3.749,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.3807,
+          "bm25": 3.651,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.3745,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.3357,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.3193,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_003_da_2col",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder",
+      "hits": [
+        {
+          "chunk_id": "cv_003_da_2col:experience:1",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+          "dense_sim": 0.4948,
+          "bm25": 12.195,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:0",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.",
+          "dense_sim": 0.4325,
+          "bm25": 10.207,
+          "rrf": 0.03226,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "matched_lines": [
+            "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+            "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_003_da_2col:project:0",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+          "dense_sim": 0.2965,
+          "bm25": 4.211,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:experience:2",
+          "parent": "cv_003_da_2col:experience#0",
+          "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+          "dense_sim": 0.3534,
+          "bm25": 1.939,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:education:0",
+          "parent": "cv_003_da_2col:education#0",
+          "text": "Học vấn: Cử nhân Quản trị kinh doanh (2019 – 2023)",
+          "dense_sim": 0.3442,
+          "bm25": 2.661,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:project:1",
+          "parent": "cv_003_da_2col:project#0",
+          "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nCông nghệ: Python, pandas",
+          "dense_sim": 0.2788,
+          "bm25": 3.653,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:skills:0",
+          "parent": "cv_003_da_2col:skills#0",
+          "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+          "dense_sim": 0.3659,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_003_da_2col:summary:0",
+          "parent": "cv_003_da_2col:summary#0",
+          "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_003_da_2col",
+    "job_id": "DA",
+    "rubric_version": "0.1.2-draft",
+    "model": "gpt-4o-mini",
+    "total": 36.67,
+    "system_decision": "reject",
+    "decision": "reject",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL trong mục kỹ năng, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1526,
+            "output_tokens": 145,
+            "seconds": 1.83
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:skills#0",
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+              "matched_lines": [
+                "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên các công cụ mà không có bằng chứng về việc dựng luồng tự động hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1548,
+            "output_tokens": 147,
+            "seconds": 2.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:skills#0",
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+              "matched_lines": [
+                "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến việc đang tự học về API mà không có kinh nghiệm thực tế nào. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1583,
+            "output_tokens": 147,
+            "seconds": 1.64
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi."
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:experience#0",
+              "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+              "matched_lines": [
+                "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Công nghệ: Python, pandas"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công nghệ Python và pandas, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1607,
+            "output_tokens": 129,
+            "seconds": 1.9
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Công nghệ: Python, pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Công nghệ: Python, pandas"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:project#0",
+              "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+              "matched_lines": [
+                "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+                "Công nghệ: Python, pandas"
+              ]
+            },
+            {
+              "parent": "cv_003_da_2col:summary#0",
+              "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+              "matched_lines": [
+                "Mục tiêu: Ứng tuyển: Data Analyst"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            },
+            {
+              "source": 1,
+              "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc xây dựng báo cáo Power BI, nhưng không có thông tin về nhiều dashboard hoặc việc cập nhật định kỳ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1627,
+            "output_tokens": 156,
+            "seconds": 1.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            },
+            {
+              "source": 1,
+              "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:experience#0",
+              "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+              "matched_lines": [
+                "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+                "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+              ]
+            },
+            {
+              "parent": "cv_003_da_2col:skills#0",
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+              "matched_lines": [
+                "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bất kỳ bằng chứng nào liên quan đến việc phân tích yêu cầu và thiết kế hệ thống dữ liệu.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1544,
+            "output_tokens": 160,
+            "seconds": 2.17
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào nhắc đến 'phân tích yêu cầu' hoặc 'thiết kế database'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào về việc thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:summary#0",
+              "text": "Mục tiêu: Ứng tuyển: Data Analyst",
+              "matched_lines": [
+                "Mục tiêu: Ứng tuyển: Data Analyst"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            },
+            {
+              "source": 2,
+              "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình Python, và có dự án phân tích dữ liệu sử dụng Python, nhưng không có thông tin về dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1589,
+            "output_tokens": 168,
+            "seconds": 1.95
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+            },
+            {
+              "source": 2,
+              "text": "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:skills#0",
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+              "matched_lines": [
+                "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              ]
+            },
+            {
+              "parent": "cv_003_da_2col:project#0",
+              "text": "Dự án: Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle\nPhân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\nCông nghệ: Python, pandas",
+              "matched_lines": [
+                "Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.",
+                "Công nghệ: Python, pandas"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng nào liên quan đến hiểu biết vận hành và quản trị doanh nghiệp.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1613,
+            "output_tokens": 109,
+            "seconds": 1.58
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu quan tâm tới quản trị doanh nghiệp"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:experience#0",
+              "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+              "matched_lines": [
+                "Chưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến."
+              ]
+            },
+            {
+              "parent": "cv_003_da_2col:skills#0",
+              "text": "Kỹ năng: SQL, Excel, Power BI, Python cơ bản",
+              "matched_lines": [
+                "Kỹ năng: SQL, Excel, Power BI, Python cơ bản"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+            },
+            {
+              "source": 1,
+              "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1622,
+            "output_tokens": 169,
+            "seconds": 2.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+                },
+                {
+                  "source": 1,
+                  "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm"
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+            },
+            {
+              "source": 1,
+              "text": "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_003_da_2col:experience#0",
+              "text": "Kinh nghiệm: Nhân viên kinh doanh tại Công ty Thương mại Ngũ Hành Sơn (2023 – nay)\nTheo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\nXây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\nChưa có kinh nghiệm làm việc với API, đang tự học qua khóa học trực tuyến.",
+              "matched_lines": [
+                "Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.",
+                "Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 14259,
+      "output_tokens": 1330
+    },
+    "seconds": 18.11
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Thông báo về kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển cho vị trí Data Analyst tại Yspace. Chúng tôi đánh giá cao những điểm mạnh của bạn, bao gồm khả năng xây dựng báo cáo và dashboard, nền tảng lập trình cũng như kỹ năng trình bày báo cáo và phối hợp.\n\nTuy nhiên, CV của bạn chưa thể hiện một số yêu cầu bắt buộc như: thành thạo SQL và cơ sở dữ liệu quan hệ, khả năng tích hợp và tự động hóa luồng dữ liệu, cũng như kinh nghiệm làm việc với API. Để cải thiện CV, bạn có thể bổ sung thông tin về các dự án hoặc khóa học liên quan đến những kỹ năng này.\n\nChúc bạn thành công trong những cơ hội tiếp theo.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 622,
+      "output_tokens": 203,
+      "seconds": 2.1
+    },
+    "hr_summary": "Đề xuất: reject | tổng 36.67/100 (rubric 0.1.2-draft)\n+ Báo cáo và dashboard: \"Xây dựng một báo cáo Power BI về doanh thu theo kênh bán hàng.\"\n+ Nền tảng lập trình: \"Phân tích bộ dữ liệu bán hàng mẫu trên Kaggle bằng Python (pandas) và vẽ biểu đồ.\"\n+ Trình bày báo cáo và phối hợp: \"Theo dõi doanh số khu vực trên Excel và gửi báo cáo tuần cho trưởng phòng.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể.)",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 0.0,
+      "reused": true,
+      "llm_calls": 0
+    },
+    {
+      "node": "index",
+      "seconds": 0.01,
+      "reused": true,
+      "chunks": 8,
+      "embedding_tokens": 0
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.03,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 18.11,
+      "llm_calls": 9,
+      "input_tokens": 14259,
+      "output_tokens": 1330,
+      "decision": "reject",
+      "total": 36.67
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.11,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 622,
+      "output_tokens": 203
+    }
+  ],
+  "seconds": 20.28
+}

@@ -1,0 +1,1361 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_db09f55d0381.pdf",
+  "cv_id": "cv_db09f55d0381",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_db09f55d0381.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4148,
+      "output_tokens": 306,
+      "total_tokens": 4454,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 6.05,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Gia sư Toán'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Quản trị kinh doanh",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Trung tâm Gia sư Hòa Khánh",
+          "title": "Gia sư Toán",
+          "start": "2024",
+          "end": "2025",
+          "description": ""
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Giao tiếp tốt",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "TOEIC 750"
+      ],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5397,
+          "bm25": 27.561,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3708,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.324,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.2313,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4248,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.3411,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3116,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2955,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.2526,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3996,
+          "bm25": 6.064,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3246,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3003,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.2983,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.5251,
+          "bm25": 5.83,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3439,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.3137,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.3101,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.1955,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.3705,
+          "bm25": 5.426,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3338,
+          "bm25": 2.894,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.3384,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3163,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2982,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4158,
+          "bm25": 10.199,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.3486,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.3302,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3247,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.2633,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_db09f55d0381",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_db09f55d0381:certification:0",
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3924,
+          "bm25": 15.843,
+          "rrf": 0.03252,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_db09f55d0381:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "matched_lines": [
+            "Chứng chỉ: TOEIC 750"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_db09f55d0381:education:0",
+          "parent": "cv_db09f55d0381:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+          "dense_sim": 0.3589,
+          "bm25": 7.598,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:skills:0",
+          "parent": "cv_db09f55d0381:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+          "dense_sim": 0.4383,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:experience:0",
+          "parent": "cv_db09f55d0381:experience#0",
+          "text": "Kinh nghiệm: Gia sư Toán tại Trung tâm Gia sư Hòa Khánh (2024 – 2025)",
+          "dense_sim": 0.3594,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_db09f55d0381:activity:0",
+          "parent": "cv_db09f55d0381:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2023 - 2025)",
+          "dense_sim": 0.2404,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_db09f55d0381",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 11.67,
+    "system_decision": "reject_flag",
+    "decision": "needs_review",
+    "required_zero": [
+      "BA2",
+      "BA3",
+      "BA7"
+    ],
+    "flagged_criteria": [
+      "BA8"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến kỹ năng phân tích yêu cầu mà không có thông tin cụ thể về dự án hay sản phẩm đầu ra.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1551,
+            "output_tokens": 156,
+            "seconds": 3.77
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.77,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_db09f55d0381:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu có kỹ năng Microsoft Office, không có bằng chứng cụ thể về việc sử dụng Excel nâng cao hoặc SQL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1527,
+            "output_tokens": 131,
+            "seconds": 3.24
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.24,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_db09f55d0381:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Giao tiếp tốt, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Quy tắc tra bảng: Không có mục học vấn khớp bảng ngành.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_db09f55d0381:education#0",
+              "text": "Học vấn: Quản trị kinh doanh (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_db09f55d0381:certification#0",
+              "text": "Chứng chỉ: TOEIC 750",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [
+          "reviewer_disagrees"
+        ],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng nào cho các mức độ tự học và tiếp thu kiến thức mới.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1599,
+            "output_tokens": 133,
+            "seconds": 4.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh tự nhận 'ham học hỏi'"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.98,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_db09f55d0381:certification#0",
+              "text": "Chứng chỉ: TOEIC 750",
+              "matched_lines": [
+                "Chứng chỉ: TOEIC 750"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Validator đã phải yêu cầu chấm lại"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 0,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: TOEIC 750"
+            }
+          ],
+          "reasoning": "CV có chứng chỉ TOEIC 750, đáp ứng mức 2 với chứng chỉ ngoài chương trình chính khóa. Không có bằng chứng cho mức 1 và 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 4,
+      "review_calls": 1,
+      "input_tokens": 7679,
+      "output_tokens": 670
+    },
+    "parallel": 8,
+    "sequential_seconds": 13.99,
+    "seconds": 6.99,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA8",
+          "reasons": [
+            "low_confidence",
+            "validator_retry"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 0,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1501,
+        "output_tokens": 133
+      },
+      "seconds": 1.69
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 59.26,
+      "reference": "trung bình 34 hồ sơ đã chấm",
+      "total": 11.67,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -11.76,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -9.12,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.33,
+          "evidence": "Phân tích yêu cầu (BA)",
+          "missing_for_next": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.69,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.82,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.99,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.94,
+          "evidence": "Microsoft Office",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.94,
+          "evidence": "",
+          "missing_for_next": "Cần có câu trích chứng minh tự nhận 'ham học hỏi'",
+          "method": "llm",
+          "reviewed": true
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 11.67 so với hồ sơ tham chiếu 59.26 (trung bình 34 hồ sơ đã chấm).\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -11.8; BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -9.1; BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA2, BA3, BA7\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA8"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 11.67/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: BA2, BA3, BA7\nCần xem kỹ (bị gắn cờ): BA8 [reviewer_disagrees]\nReviewer (gpt-4o) chấm BA8 mức 2, Assessor mức 0: CV có chứng chỉ TOEIC 750, đáp ứng mức 2 với chứng chỉ ngoài chương trình chính khóa. Không có bằng chứng cho mức 1 và 3\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: )\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: )\n- Ngành học phù hợp (ghi chú Assessor: )\n\nGiải thích: điểm 11.67 so với hồ sơ tham chiếu 59.26 (trung bình 34 hồ sơ đã chấm).\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -11.8; BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -9.1; BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA2, BA3, BA7\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA8"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 8.72,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4148,
+      "output_tokens": 306
+    },
+    {
+      "node": "index",
+      "seconds": 0.42,
+      "reused": false,
+      "chunks": 5,
+      "embedding_tokens": 131
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.22,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA2",
+        "BA3",
+        "BA5",
+        "BA6"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 6.99,
+      "llm_calls": 4,
+      "input_tokens": 6178,
+      "output_tokens": 537,
+      "decision": "reject_flag",
+      "total": 11.67,
+      "sequential_seconds": 13.99
+    },
+    {
+      "node": "review",
+      "seconds": 1.7,
+      "llm_calls": 1,
+      "input_tokens": 1501,
+      "output_tokens": 133,
+      "reviewed": [
+        "BA8"
+      ],
+      "agreed": 0,
+      "decision_before": "reject_flag",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.05,
+      "llm_calls": 0,
+      "reference": "trung bình 34 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 18.12
+}

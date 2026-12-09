@@ -1,0 +1,3701 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_76a275915665.docx",
+  "cv_id": "cv_76a275915665",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_76a275915665.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2529,
+      "output_tokens": 637,
+      "total_tokens": 3166,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 8.03,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Hệ thống thông tin quản lý",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Logistics Tiên Sa",
+          "title": "Nhân viên part-time vận hành",
+          "start": "06/2026",
+          "end": "nay",
+          "description": "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý chuỗi cà phê",
+          "start": "2025",
+          "end": null,
+          "description": "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2025",
+          "end": "2026",
+          "description": "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Tableau",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": [
+        "Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6223,
+          "bm25": 28.903,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.5078,
+          "bm25": 12.012,
+          "rrf": 0.03175,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.4327,
+          "bm25": 25.207,
+          "rrf": 0.03151,
+          "synonyms": [
+            "window function"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4432,
+          "bm25": 21.421,
+          "rrf": 0.0315,
+          "synonyms": [
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4664,
+          "bm25": 8.526,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.4124,
+          "bm25": 5.101,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3902,
+          "bm25": 3.668,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3608,
+          "bm25": 5.807,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.3885,
+          "bm25": 2.611,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3473,
+          "bm25": 2.756,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3071,
+          "bm25": 1.529,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3935,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3712,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3618,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3467,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3422,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3054,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.2534,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.5208,
+          "bm25": 16.52,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ETL",
+            "pipeline"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5571,
+          "bm25": 7.961,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4611,
+          "bm25": 3.917,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4581,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+            "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4157,
+          "bm25": 8.716,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3835,
+          "bm25": 12.357,
+          "rrf": 0.02957,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.4463,
+          "bm25": 3.769,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4225,
+          "bm25": 4.134,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3406,
+          "bm25": 13.056,
+          "rrf": 0.02912,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4061,
+          "bm25": 6.522,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3653,
+          "bm25": 11.062,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4042,
+          "bm25": 1.91,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.304,
+          "bm25": 7.957,
+          "rrf": 0.02775,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4363,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4147,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.398,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3785,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3773,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4999,
+          "bm25": 22.29,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4746,
+          "bm25": 17.886,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4356,
+          "bm25": 5.294,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4121,
+          "bm25": 8.567,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3821,
+          "bm25": 4.766,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4147,
+          "bm25": 1.306,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3947,
+          "bm25": 3.33,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.374,
+          "bm25": 4.432,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3852,
+          "bm25": 2.854,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3801,
+          "bm25": 1.378,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3532,
+          "bm25": 3.661,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3129,
+          "bm25": 4.425,
+          "rrf": 0.02791,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.3726,
+          "bm25": 1.256,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4036,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3534,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.323,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.2945,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.5305,
+          "bm25": 18.57,
+          "rrf": 0.03226,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6128,
+          "bm25": 12.731,
+          "rrf": 0.03202,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4424,
+          "bm25": 26.843,
+          "rrf": 0.03202,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4396,
+          "bm25": 13.982,
+          "rrf": 0.03126,
+          "synonyms": [
+            "làm sạch dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4519,
+          "bm25": 9.169,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "matched_lines": [
+            "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4266,
+          "bm25": 6.859,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3871,
+          "bm25": 9.375,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.4162,
+          "bm25": 8.606,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3606,
+          "bm25": 12.302,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4166,
+          "bm25": 4.492,
+          "rrf": 0.02881,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3183,
+          "bm25": 10.946,
+          "rrf": 0.02814,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3828,
+          "bm25": 3.879,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3508,
+          "bm25": 6.845,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3173,
+          "bm25": 3.978,
+          "rrf": 0.02652,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.393,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3744,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3338,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3258,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4884,
+          "bm25": 18.517,
+          "rrf": 0.03252,
+          "synonyms": [
+            "dashboard",
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5481,
+          "bm25": 5.118,
+          "rrf": 0.03178,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4749,
+          "bm25": 14.465,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.375,
+          "bm25": 14.465,
+          "rrf": 0.03062,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3793,
+          "bm25": 13.812,
+          "rrf": 0.03033,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.426,
+          "bm25": 3.564,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4063,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.3993,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.3918,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3722,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3591,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.316,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.294,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.2832,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.2784,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.26,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5593,
+          "bm25": 41.67,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4606,
+          "bm25": 29.036,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4522,
+          "bm25": 14.307,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.422,
+          "bm25": 18.058,
+          "rrf": 0.03058,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4885,
+          "bm25": 9.272,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4495,
+          "bm25": 14.078,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.421,
+          "bm25": 13.723,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.4486,
+          "bm25": 9.532,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.417,
+          "bm25": 10.38,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4028,
+          "bm25": 10.457,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4147,
+          "bm25": 9.888,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4101,
+          "bm25": 6.66,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3704,
+          "bm25": 2.558,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3595,
+          "bm25": 0.916,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3606,
+          "bm25": 0.698,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.449,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3482,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3219,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5367,
+          "bm25": 5.133,
+          "rrf": 0.03252,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4775,
+          "bm25": 15.322,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4406,
+          "bm25": 4.366,
+          "rrf": 0.0315,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4239,
+          "bm25": 2.971,
+          "rrf": 0.03101,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4095,
+          "bm25": 4.594,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.3877,
+          "bm25": 2.359,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3824,
+          "bm25": 2.486,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.3549,
+          "bm25": 2.235,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3341,
+          "bm25": 2.065,
+          "rrf": 0.02783,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3671,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3579,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3549,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3533,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3452,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3387,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3277,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3244,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.2629,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.5766,
+          "bm25": 27.047,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.4652,
+          "bm25": 9.867,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.469,
+          "bm25": 4.448,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4645,
+          "bm25": 8.18,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4377,
+          "bm25": 4.667,
+          "rrf": 0.02941,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "matched_lines": [
+            "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)"
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4323,
+          "bm25": 14.024,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4252,
+          "bm25": 16.437,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4255,
+          "bm25": 8.993,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.422,
+          "bm25": 8.567,
+          "rrf": 0.02885,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.4464,
+          "bm25": 1.117,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4447,
+          "bm25": 1.196,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4183,
+          "bm25": 1.347,
+          "rrf": 0.02742,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4208,
+          "bm25": 1.347,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3967,
+          "bm25": 1.569,
+          "rrf": 0.02727,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.425,
+          "bm25": 1.075,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5124,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4113,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3413,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_76a275915665",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_76a275915665:experience:7",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4446,
+          "bm25": 43.494,
+          "rrf": 0.03227,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:11",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4548,
+          "bm25": 29.548,
+          "rrf": 0.03226,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:skills:0",
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4869,
+          "bm25": 2.072,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:9",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3965,
+          "bm25": 20.719,
+          "rrf": 0.02996,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_76a275915665:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_76a275915665:experience:0",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4161,
+          "bm25": 12.161,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:12",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4114,
+          "bm25": 10.357,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:1",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "dense_sim": 0.412,
+          "bm25": 8.465,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:5",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4327,
+          "bm25": 3.607,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:8",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3214,
+          "bm25": 13.559,
+          "rrf": 0.02845,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:2",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3898,
+          "bm25": 4.766,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:10",
+          "parent": "cv_76a275915665:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.336,
+          "bm25": 5.521,
+          "rrf": 0.02786,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:3",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "dense_sim": 0.4071,
+          "bm25": 1.617,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:education:0",
+          "parent": "cv_76a275915665:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+          "dense_sim": 0.3514,
+          "bm25": 4.49,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:4",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "dense_sim": 0.3844,
+          "bm25": 1.638,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:activity:0",
+          "parent": "cv_76a275915665:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)",
+          "dense_sim": 0.3356,
+          "bm25": 3.978,
+          "rrf": 0.02707,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:13",
+          "parent": "cv_76a275915665:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4284,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:experience:6",
+          "parent": "cv_76a275915665:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4121,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_76a275915665:summary:0",
+          "parent": "cv_76a275915665:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3639,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_76a275915665",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 90.0,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 3,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng."
+            },
+            {
+              "source": 3,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "CV chứng minh được kỹ năng SQL và MySQL, có khả năng viết truy vấn phức tạp và thiết kế cơ sở dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2062,
+            "output_tokens": 253,
+            "seconds": 3.41
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng."
+                },
+                {
+                  "source": 3,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 3,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng."
+            },
+            {
+              "source": 3,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.41,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "reasoning": "CV có bằng chứng rõ ràng về việc thiết kế và triển khai pipeline ETL, đáp ứng đầy đủ các yêu cầu cho cả ba mức độ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1960,
+            "output_tokens": 232,
+            "seconds": 3.07
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+                "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            },
+            {
+              "source": 2,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có nhắc đến 'REST API', mức 2 có mô tả việc gọi API để lấy dữ liệu, và mức 3 có đủ điều kiện về tích hợp API và xử lý xác thực, phân trang, lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1846,
+            "output_tokens": 196,
+            "seconds": 2.79
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            },
+            {
+              "source": 2,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.79,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 3,
+              "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và đã làm sạch một bộ dữ liệu cụ thể, nhưng thiếu thông tin về quy mô dữ liệu lớn và việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2128,
+            "output_tokens": 175,
+            "seconds": 2.66
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có thông tin về quy mô dữ liệu lớn (số dòng, GB) và sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 3,
+              "text": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.66,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:summary#0",
+              "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+              "matched_lines": [
+                "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2130,
+            "output_tokens": 184,
+            "seconds": 2.7
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 được chứng minh bởi kỹ năng phân tích yêu cầu và thiết kế database. Mức 2 được chứng minh bởi việc thiết kế và triển khai cơ sở dữ liệu cho khách hàng. Mức 3 cũng được chứng minh bởi cùng một câu trích từ mức 2, cho thấy khả năng tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2158,
+            "output_tokens": 233,
+            "seconds": 3.0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với dự án hoàn chỉnh và mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2039,
+            "output_tokens": 204,
+            "seconds": 3.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            }
+          ],
+          "reasoning": "CV có đề cập đến đồ án môn Hệ thống ERP, cho thấy sự quan tâm và kiến thức về quản trị doanh nghiệp. Tuy nhiên, chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2102,
+            "output_tokens": 185,
+            "seconds": 2.7
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:education#0",
+              "text": "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)",
+              "matched_lines": [
+                "Học vấn: Hệ thống thông tin quản lý (2022 – 2026)"
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Logistics Tiên Sa (06/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1884,
+            "output_tokens": 179,
+            "seconds": 2.74
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                },
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_76a275915665:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý chuỗi cà phê (2025 – ?)\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_76a275915665:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 18309,
+      "output_tokens": 1841
+    },
+    "parallel": 8,
+    "sequential_seconds": 26.17,
+    "seconds": 5.4,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 50.21,
+      "reference": "trung bình 8 hồ sơ đã chấm",
+      "total": 90.0,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 9.38,
+          "evidence": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 9.17,
+          "evidence": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 8.12,
+          "evidence": "Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 6.25,
+          "evidence": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.75,
+          "evidence": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 2.5,
+          "evidence": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.62,
+          "evidence": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.0,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Cần có thông tin về quy mô dữ liệu lớn (số dòng, GB) và sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.0,
+          "evidence": "Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 75.0,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 75.0,
+          "new_decision": "reject_flag"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 90.0 so với hồ sơ tham chiếu 50.21 (trung bình 8 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +9.4 (\"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi\"); DA1 SQL và cơ sở dữ liệu quan hệ +9.2 (\"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG)\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +8.1 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Pyt\")\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 0 (còn 70.0 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 3 mức."
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nChúng tôi rất vui mừng thông báo rằng bạn đã được chọn để tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian [thời gian phỏng vấn]. \n\nChúng tôi mong đợi được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 112,
+      "seconds": 1.84
+    },
+    "hr_summary": "Đề xuất: pass | tổng 90.0/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệ\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự \"\n+ Làm việc với API: \"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\"\n\nGiải thích: điểm 90.0 so với hồ sơ tham chiếu 50.21 (trung bình 8 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +9.4 (\"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi\"); DA1 SQL và cơ sở dữ liệu quan hệ +9.2 (\"Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG)\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +8.1 (\"Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Pyt\")\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 0 (còn 70.0 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 3 mức.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 8.12,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2529,
+      "output_tokens": 637
+    },
+    {
+      "node": "index",
+      "seconds": 0.62,
+      "reused": false,
+      "chunks": 18,
+      "embedding_tokens": 1188
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.1,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.4,
+      "llm_calls": 9,
+      "input_tokens": 18309,
+      "output_tokens": 1841,
+      "decision": "pass",
+      "total": 90.0,
+      "sequential_seconds": 26.17
+    },
+    {
+      "node": "explain",
+      "seconds": 0.01,
+      "llm_calls": 0,
+      "reference": "trung bình 8 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 1.84,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 112
+    }
+  ],
+  "seconds": 16.1
+}

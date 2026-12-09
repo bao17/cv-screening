@@ -1,0 +1,2198 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_a3831f8459e9.pdf",
+  "cv_id": "cv_a3831f8459e9",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_a3831f8459e9.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2089,
+      "output_tokens": 261,
+      "total_tokens": 2350,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 4.87,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Eager to develop process analysis and documentation skills in a professional setting.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "Accounting",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Tien Sa Logistics Co., Ltd.",
+          "title": "BA Collaborator",
+          "start": "05/2025",
+          "end": "present",
+          "description": "- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team."
+        },
+        {
+          "organization": null,
+          "title": "Course project: bookstore management system",
+          "start": "2024",
+          "end": null,
+          "description": "- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\n- Wrote a 15-page user guide for the team's library management software."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Requirements analysis (BA)",
+        "Draw.io",
+        "BPMN",
+        "Documentation",
+        "Excel",
+        "Google Sheets",
+        "Problem solving",
+        "Eager to learn",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate (Coursera)"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5745,
+          "bm25": 24.895,
+          "rrf": 0.03252,
+          "synonyms": [
+            "requirements analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.4652,
+          "bm25": 26.777,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.5058,
+          "bm25": 12.526,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\n- Wrote a 15-page user guide for the team's library management software.",
+          "matched_lines": [
+            "- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.4006,
+          "bm25": 6.869,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.4437,
+          "bm25": 3.339,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.4276,
+          "bm25": 4.496,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3881,
+          "bm25": 5.889,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.3772,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3467,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.5756,
+          "bm25": 30.985,
+          "rrf": 0.03279,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5752,
+          "bm25": 9.305,
+          "rrf": 0.032,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4577,
+          "bm25": 20.141,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Modeled the ordering and delivery process in BPMN on Draw.io for a course project."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.4032,
+          "bm25": 3.339,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.3582,
+          "bm25": 2.769,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3138,
+          "bm25": 2.657,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3212,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.2997,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.2808,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.4933,
+          "bm25": 20.862,
+          "rrf": 0.03252,
+          "synonyms": [
+            "user guide"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.5647,
+          "bm25": 8.439,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4799,
+          "bm25": 10.956,
+          "rrf": 0.03175,
+          "synonyms": [
+            "documentation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4757,
+          "bm25": 9.751,
+          "rrf": 0.03125,
+          "synonyms": [
+            "documentation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\n- Wrote a 15-page user guide for the team's library management software.",
+          "matched_lines": [
+            "- Wrote a 15-page user guide for the team's library management software."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3722,
+          "bm25": 11.805,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.4184,
+          "bm25": 2.458,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3821,
+          "bm25": 2.657,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.29,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.2778,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5378,
+          "bm25": 21.873,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.4524,
+          "bm25": 16.373,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.4109,
+          "bm25": 5.889,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4077,
+          "bm25": 3.278,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.3837,
+          "bm25": 3.339,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.3923,
+          "bm25": 2.458,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.3424,
+          "bm25": 2.769,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3672,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3293,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4229,
+          "bm25": 15.141,
+          "rrf": 0.032,
+          "synonyms": [
+            "problem solving"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4312,
+          "bm25": 21.482,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.3825,
+          "bm25": 18.718,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.4047,
+          "bm25": 7.678,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.3136,
+          "bm25": 8.205,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3299,
+          "bm25": 5.791,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3264,
+          "bm25": 5.889,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3062,
+          "bm25": 7.509,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.295,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.4467,
+          "bm25": 18.72,
+          "rrf": 0.03252,
+          "synonyms": [
+            "customer",
+            "customer service"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.4514,
+          "bm25": 4.036,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+          "matched_lines": [
+            "- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3914,
+          "bm25": 9.847,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.3377,
+          "bm25": 6.869,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.3573,
+          "bm25": 5.889,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.3781,
+          "bm25": 4.496,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.3863,
+          "bm25": 2.692,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.3071,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_a3831f8459e9",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_a3831f8459e9:certification:0",
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "dense_sim": 0.5878,
+          "bm25": 36.612,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ",
+            "Google Data Analytics",
+            "certificate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:skills:0",
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "dense_sim": 0.5223,
+          "bm25": 2.396,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a3831f8459e9:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_a3831f8459e9:skills#0",
+          "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:1",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "dense_sim": 0.4252,
+          "bm25": 9.441,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:0",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "dense_sim": 0.4275,
+          "bm25": 7.547,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:education:0",
+          "parent": "cv_a3831f8459e9:education#0",
+          "text": "Học vấn: Accounting (2021 – 2025)",
+          "dense_sim": 0.3888,
+          "bm25": 8.24,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:summary:0",
+          "parent": "cv_a3831f8459e9:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4037,
+          "bm25": 5.67,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:4",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Wrote a 15-page user guide for the team's library management software.",
+          "dense_sim": 0.3731,
+          "bm25": 6.442,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:2",
+          "parent": "cv_a3831f8459e9:experience#0",
+          "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Took part in month-end stock counts with the warehouse team.",
+          "dense_sim": 0.398,
+          "bm25": 2.657,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a3831f8459e9:experience:3",
+          "parent": "cv_a3831f8459e9:experience#1",
+          "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "dense_sim": 0.3843,
+          "bm25": 3.525,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_a3831f8459e9",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 56.67,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            },
+            {
+              "source": 2,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng không đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1691,
+            "output_tokens": 140,
+            "seconds": 3.38
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Requirements analysis (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            },
+            {
+              "source": 2,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.38,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:experience#1",
+              "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\n- Wrote a 15-page user guide for the team's library management software.",
+              "matched_lines": [
+                "- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis (BA)"
+            },
+            {
+              "source": 2,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a hotel website."
+            }
+          ],
+          "reasoning": "Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc làm với nhiều dự án hoặc khách hàng thật và có sản phẩm đầu ra như BRD, SRS, backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Modeled the ordering and delivery process in BPMN on Draw.io for a course project."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1695,
+            "output_tokens": 125,
+            "seconds": 3.68
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Modeled the ordering and delivery process in BPMN on Draw.io for a course project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io"
+            },
+            {
+              "source": 1,
+              "text": "Modeled the ordering and delivery process in BPMN on Draw.io for a course project."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.68,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:experience#0",
+              "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Modeled the ordering and delivery process in BPMN on Draw.io for a course project."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Wrote a 15-page user guide for the team's library management software."
+            },
+            {
+              "source": 2,
+              "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+            },
+            {
+              "source": 2,
+              "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về việc viết tài liệu chung chung. Mức 2 có câu trích về việc viết SOP cụ thể. Mức 3 cũng có câu trích về bộ tài liệu SOP theo chuẩn được sử dụng để đào tạo.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1800,
+            "output_tokens": 213,
+            "seconds": 4.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Wrote a 15-page user guide for the team's library management software."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Wrote a 15-page user guide for the team's library management software."
+            },
+            {
+              "source": 2,
+              "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+            },
+            {
+              "source": 2,
+              "text": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:experience#1",
+              "text": "Kinh nghiệm: Course project: bookstore management system (2024 – ?)\n- Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\n- Wrote a 15-page user guide for the team's library management software.",
+              "matched_lines": [
+                "- Wrote a 15-page user guide for the team's library management software."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:experience#0",
+              "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1583,
+            "output_tokens": 145,
+            "seconds": 3.61
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.61,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao, SQL hay phân tích dữ liệu để đưa ra kết luận hoặc khuyến nghị.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "reasoning": "CV chỉ nêu kỹ năng 'Problem solving' mà không có bằng chứng cụ thể nào về việc đề xuất cải tiến quy trình hay giải quyết vấn đề cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1563,
+            "output_tokens": 132,
+            "seconds": 3.73
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Problem solving"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Problem solving"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.73,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng nào cho các mức độ giao tiếp và làm việc với khách hàng.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1770,
+            "output_tokens": 134,
+            "seconds": 3.29
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh 'giao tiếp tốt'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh làm việc với khách hàng hoặc người dùng trong một dự án."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.54,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:experience#0",
+              "text": "Kinh nghiệm: BA Collaborator tại Tien Sa Logistics Co., Ltd. (05/2025 – present)\n- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\n- Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\n- Took part in month-end stock counts with the warehouse team.",
+              "matched_lines": [
+                "- Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires."
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Validator đã phải yêu cầu chấm lại"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin về việc giao tiếp tốt, làm việc với khách hàng hoặc xử lý phản hồi từ khách hàng.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:education#0",
+              "text": "Học vấn: Accounting (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_a3831f8459e9:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 với chứng chỉ Google Data Analytics Professional Certificate và có câu tự nhận 'Eager to learn' cho mức 1, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1579,
+            "output_tokens": 146,
+            "seconds": 4.19
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Eager to learn"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Google Data Analytics Professional Certificate (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Eager to learn"
+            },
+            {
+              "source": 1,
+              "text": "Google Data Analytics Professional Certificate (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.19,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a3831f8459e9:certification#0",
+              "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_a3831f8459e9:skills#0",
+              "text": "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Requirements analysis (BA), Draw.io, BPMN, Documentation, Excel, Google Sheets, Problem solving, Eager to learn, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 3,
+      "input_tokens": 18297,
+      "output_tokens": 1611
+    },
+    "parallel": 8,
+    "sequential_seconds": 30.09,
+    "seconds": 6.55,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA6",
+          "reasons": [
+            "low_confidence",
+            "validator_retry"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4945,
+        "output_tokens": 443
+      },
+      "seconds": 2.04
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.31,
+      "reference": "trung bình 53 hồ sơ đã chấm",
+      "total": 56.67,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 6.89,
+          "evidence": "Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.79,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh 'giao tiếp tốt'.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 2.64,
+          "evidence": "Modeled the ordering and delivery process in BPMN on Draw.io for a course project.",
+          "missing_for_next": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.39,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.1,
+          "evidence": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.63,
+          "evidence": "Google Data Analytics Professional Certificate (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.47,
+          "evidence": "Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.",
+          "missing_for_next": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": 0.0,
+          "evidence": "Problem solving",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 56.67 so với hồ sơ tham chiếu 55.31 (trung bình 53 hồ sơ đã chấm).\nKéo điểm lên: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +6.9 (\"Wrote a set of 12 SOPs following the company standard template for the customer \"); BA2 Mô hình hóa quy trình, xây dựng workflow +2.6 (\"Modeled the ordering and delivery process in BPMN on Draw.io for a course projec\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Google Data Analytics Professional Certificate (Coursera)\")\nKéo điểm xuống: BA6 Làm việc với khách hàng và xử lý phản hồi -5.8 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); BA4 Làm việc với dữ liệu -2.4 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.1\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: BA6, BA4, BA1"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 56.67/100 (rubric 0.1.3-draft)\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Wrote a set of 12 SOPs following the company standard template for the customer service team, used to train new hires.\"\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Gathered requirements from a user group, listing features and acceptance criteria for a hotel website.\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Modeled the ordering and delivery process in BPMN on Draw.io for a course project.\"\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n- Ngành học phù hợp (ghi chú Assessor: )\n- Làm việc với khách hàng và xử lý phản hồi (ghi chú Assessor: Câu trích chứng minh 'giao tiếp tốt'.)\n\nGiải thích: điểm 56.67 so với hồ sơ tham chiếu 55.31 (trung bình 53 hồ sơ đã chấm).\nKéo điểm lên: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +6.9 (\"Wrote a set of 12 SOPs following the company standard template for the customer \"); BA2 Mô hình hóa quy trình, xây dựng workflow +2.6 (\"Modeled the ordering and delivery process in BPMN on Draw.io for a course projec\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Google Data Analytics Professional Certificate (Coursera)\")\nKéo điểm xuống: BA6 Làm việc với khách hàng và xử lý phản hồi -5.8 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); BA4 Làm việc với dữ liệu -2.4 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể); BA7 Ngành học phù hợp -1.1\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 2 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: BA6, BA4, BA1"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 6.29,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2089,
+      "output_tokens": 261
+    },
+    {
+      "node": "index",
+      "seconds": 0.73,
+      "reused": false,
+      "chunks": 9,
+      "embedding_tokens": 301
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.36,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.55,
+      "llm_calls": 8,
+      "input_tokens": 13352,
+      "output_tokens": 1168,
+      "decision": "review",
+      "total": 56.67,
+      "sequential_seconds": 30.09
+    },
+    {
+      "node": "review",
+      "seconds": 2.04,
+      "llm_calls": 3,
+      "input_tokens": 4945,
+      "output_tokens": 443,
+      "reviewed": [
+        "BA1",
+        "BA4",
+        "BA6"
+      ],
+      "agreed": 3,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.08,
+      "llm_calls": 0,
+      "reference": "trung bình 53 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 16.07
+}

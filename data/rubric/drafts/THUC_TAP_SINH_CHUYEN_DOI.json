@@ -1,0 +1,168 @@
+{
+  "job_id": "THUC_TAP_SINH_CHUYEN_DOI",
+  "title": "Thực tập sinh chuyển đổi số ( Intern)",
+  "version": "0.1.0-agent-draft",
+  "status": "draft_waiting_hr",
+  "source_url": "",
+  "retrieved": "2026-11-15",
+  "thresholds": {
+    "pass": 70,
+    "review": 50
+  },
+  "criteria": [
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI1",
+      "name": "Phân tích hệ thống vận hành",
+      "type": "required",
+      "weight": 20,
+      "jd_evidence": "Phân tích hệ thống vận hành của khách hàng",
+      "query": "Ứng viên đã từng phân tích hệ thống vận hành trong dự án nào?",
+      "query_en": "Has the candidate ever analyzed operational systems in any project?",
+      "keywords": [
+        "phân tích hệ thống",
+        "analyze system"
+      ],
+      "synonyms": [
+        "phân tích quy trình",
+        "system analysis"
+      ],
+      "levels": {
+        "1": "Đã từng tham gia phân tích hệ thống vận hành trong một dự án học tập hoặc công việc.",
+        "2": "Đã phân tích hệ thống vận hành cho một dự án cụ thể, có đề xuất giải pháp.",
+        "3": "Phân tích hệ thống vận hành và đề xuất giải pháp triển khai thành công trên nền tảng Lark."
+      }
+    },
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI2",
+      "name": "Xây dựng hệ thống thông tin trên Lark",
+      "type": "required",
+      "weight": 20,
+      "jd_evidence": "Xây dựng hệ thống thông tin và dữ liệu vận hành của khách hàng trên nền tảng Lark",
+      "query": "Ứng viên đã xây dựng hệ thống thông tin trên nền tảng Lark như thế nào?",
+      "query_en": "How has the candidate built information systems on the Lark platform?",
+      "keywords": [
+        "xây dựng hệ thống thông tin",
+        "build information system"
+      ],
+      "synonyms": [
+        "tạo lập hệ thống dữ liệu",
+        "information system development"
+      ],
+      "levels": {
+        "1": "Có kinh nghiệm xây dựng hệ thống thông tin cơ bản trên nền tảng Lark.",
+        "2": "Đã xây dựng hệ thống thông tin cho một dự án cụ thể trên nền tảng Lark.",
+        "3": "Xây dựng hệ thống thông tin phức tạp trên nền tảng Lark, có kết quả rõ ràng."
+      }
+    },
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI3",
+      "name": "Phân tích và sử dụng dữ liệu",
+      "type": "required",
+      "weight": 20,
+      "jd_evidence": "Có kiến thức cơ bản về xử lý dữ liệu, phân tích số liệu",
+      "query": "Ứng viên đã sử dụng dữ liệu để phân tích trong dự án nào?",
+      "query_en": "In which project has the candidate used data for analysis?",
+      "keywords": [
+        "phân tích dữ liệu",
+        "data analysis"
+      ],
+      "synonyms": [
+        "xử lý dữ liệu",
+        "data processing"
+      ],
+      "levels": {
+        "1": "Có kiến thức cơ bản về phân tích dữ liệu, đã thực hiện trong học tập.",
+        "2": "Đã thực hiện phân tích dữ liệu trong một dự án cụ thể, có sử dụng biểu đồ.",
+        "3": "Phân tích dữ liệu thành thạo, đưa ra quyết định kinh doanh dựa trên kết quả phân tích."
+      }
+    },
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI4",
+      "name": "Tư duy logic và làm việc với dữ liệu",
+      "type": "required",
+      "weight": 15,
+      "jd_evidence": "Có tư duy logic, yêu thích làm việc với dữ liệu và con số",
+      "query": "Ứng viên đã thể hiện tư duy logic trong công việc nào?",
+      "query_en": "In which work has the candidate demonstrated logical thinking?",
+      "keywords": [
+        "tư duy logic",
+        "logical thinking"
+      ],
+      "synonyms": [
+        "suy nghĩ logic",
+        "analytical thinking"
+      ],
+      "levels": {
+        "1": "Thể hiện tư duy logic trong các bài tập hoặc dự án học tập.",
+        "2": "Áp dụng tư duy logic trong phân tích dữ liệu hoặc giải quyết vấn đề cụ thể.",
+        "3": "Sử dụng tư duy logic để tối ưu hóa quy trình hoặc cải thiện hiệu suất công việc."
+      }
+    },
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI5",
+      "name": "Khả năng học nhanh công cụ mới",
+      "type": "preferred",
+      "weight": 10,
+      "jd_evidence": "Có thể học nhanh các công cụ mới",
+      "query": "Ứng viên đã học và sử dụng công cụ mới nào trong thời gian ngắn?",
+      "query_en": "Which new tool has the candidate learned and used in a short time?",
+      "keywords": [
+        "học nhanh công cụ",
+        "learn new tools"
+      ],
+      "synonyms": [
+        "tiếp thu công cụ mới",
+        "quick learning"
+      ],
+      "levels": {
+        "1": "Đã học và sử dụng một công cụ mới trong học tập hoặc công việc.",
+        "2": "Nhanh chóng học và áp dụng công cụ mới trong dự án cụ thể.",
+        "3": "Thành thạo công cụ mới trong thời gian ngắn, có kết quả rõ ràng trong công việc."
+      }
+    },
+    {
+      "id": "THUC_TAP_SINH_CHUYEN_DOI6",
+      "name": "Định hướng nghề nghiệp DA",
+      "type": "preferred",
+      "weight": 15,
+      "jd_evidence": "định hướng theo nghề DA lâu dài",
+      "query": "Ứng viên có định hướng nghề nghiệp trong lĩnh vực DA như thế nào?",
+      "query_en": "What is the candidate's career orientation in the DA field?",
+      "keywords": [
+        "định hướng nghề nghiệp DA",
+        "career orientation DA"
+      ],
+      "synonyms": [
+        "mục tiêu nghề nghiệp DA",
+        "DA career goals"
+      ],
+      "levels": {
+        "1": "Thể hiện sự quan tâm đến nghề DA trong mục tiêu nghề nghiệp.",
+        "2": "Có kế hoạch phát triển nghề nghiệp rõ ràng trong lĩnh vực DA.",
+        "3": "Đã tham gia các khóa học hoặc dự án liên quan đến DA, thể hiện cam kết lâu dài."
+      }
+    }
+  ],
+  "aliases": [
+    "Thực tập sinh chuyển đổi số",
+    "Digital Transformation Intern",
+    "Intern chuyển đổi số",
+    "Thực tập sinh số hóa",
+    "Digital Intern",
+    "Intern số hóa"
+  ],
+  "changelog": [
+    "2026-11-15: Rubric Agent (gpt-4o) soạn nháp từ JD; chờ HR duyệt."
+  ],
+  "agent_issues": [],
+  "jd_text": "HRM-ATS-2026 _ Thực tập sinh chuyển đổi số (Intern)\n\n- ✍️ · Yspace là công ty Chuyển đổi số và Tối ưu doanh nghiệp, cung cấp các giải pháp giúp doanh nghiệp số hóa quy trình, tối ưu vận hành và nâng cao hiệu suất làm việc.\n- Yspace hoạt động theo mô hình B2B Platform, với khách hàng là các doanh nghiệp. Các sản phẩm và dịch vụ của Yspace bao gồm:\n- 💻 Giải pháp chuyển đổi số & tối ưu vận hành trên nền tảng Lark\n- 🎓 Đào tạo & tư vấn về chuyển đổi số, Lark và quản trị doanh nghiệp\n- 🧩 Template & hệ thống vận hành mẫu giúp doanh nghiệp triển khai nhanh các quy trình quản lý\n- 🤝 Đồng hành triển khai và hỗ trợ doanh nghiệp trong quá trình ứng dụng\n- Địa chỉ: 110B Nguyễn Hữu Thọ - P. Hòa Cường - Tp. Đà Nẵng\n\n1. Mô tả công việc\n\n- Phân tích hệ thống vận hành của khách hàng: Phân tích mục tiêu và quy trình của khách hàng, đề xuất giải pháp triển khai phù hợp trên nền tảng Lark\n- Xây dựng hệ thống thông tin và dữ liệu vận hành của khách hàng trên nền tảng Lark\n- Xây dựng giải pháp sử dụng dữ liệu và biểu đồ để giúp khách hàng nắm được tình hình doanh nghiệp và ra quyết định kinh doanh\n\n2. Yêu cầu năng lực\n\n- Sinh viên mới tốt nghiệp ra trường các ngành: Khoa học dữ liệu, Thống kê, CNTT, Kinh tế, hoặc tương đương\n- Có kiến thức cơ bản về xử lý dữ liệu, phân tích số liệu\n- Có tư duy logic, yêu thích làm việc với dữ liệu và con số\n- Có thể học nhanh các công cụ mới\n- Ưu tiên ứng viên có thể làm full-time và định hướng theo nghề DA lâu dài\n\n3. Quyền lợi\n\n- Được đào tạo trực tiếp theo mô hình thực chiến như một nhân sự chính thức\n- Nhận trợ cấp thực tập hàng tháng (2.000.000đ - 4.000.000đ/tháng)\n- Có cơ hội trở thành nhân viên chính thức sau thời gian thực tập.\n- Môi trường làm việc trẻ, năng động.\n- Thời gian làm việc: Từ thứ 2 đến sáng thứ 7\n\n- Sáng: 8:00-12:00\n- Chiều: 13:30-17:30\n\n4. Ứng tuyển\n\nviên có thể lựa chọn 1 trong 2 hình thức sau để ứng tuyển\n\n📩 1. Gửi CV qua email\n\n- Gửi CV về địa chỉ: HR@Yspace.vn\n- Tiêu đề email: [Vị trí] - [Họ tên]\n- Zalo: 0868 599 553 (Ms. Ly)\n\n📝 2. Điền form trực tuyến\n\n- Truy cập form ứng tuyển tại đây:\n\nhttps://yspacevn.sg.larksuite.com/share/base/form/shrlg09kSPhjnyZur5SXrmKl8kc\n\n5. Các vị trí công việc đang mở tại Yspace\n\n|   STT | VỊ TRÍ TUYỂN DỤNG               | Hình thức   | Link chi tiết                 | Hạn nộp    | Tình trạng   |\n|-------|---------------------------------|-------------|-------------------------------|------------|--------------|\n|     1 | · Nhân viên kinh doanh (intern) | Full-time   | Nhân viên kinh doanh (intern) | 30/05/2026 | Open         |",
+  "jd_source": "HRM-ATS-2026_Thực tập sinh chuyển đổi số (Intern).pdf",
+  "draft_round": 2,
+  "usage": {
+    "calls": 1,
+    "input_tokens": 2352,
+    "output_tokens": 1068,
+    "model": "gpt-4o",
+    "seconds": 8.32
+  }
+}

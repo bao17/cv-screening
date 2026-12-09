@@ -1,0 +1,2621 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7833de5e247e.docx",
+  "cv_id": "cv_7833de5e247e",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7833de5e247e.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4692,
+      "output_tokens": 780,
+      "total_tokens": 5472,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 13.23,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Nhân viên bán hàng'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Thương mại điện tử",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Nhà sách Trí Tuệ Việt",
+          "title": "Cộng tác viên BA",
+          "start": "05/2025",
+          "end": "nay",
+          "description": "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        },
+        {
+          "organization": "Cửa hàng thời trang Mây",
+          "title": "Nhân viên bán hàng",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Đồ án môn học: Hệ thống quản lý thương mại điện tử",
+          "role": null,
+          "description": "- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Draw.io",
+        "BPMN",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Giải quyết vấn đề tốt",
+        "Giao tiếp tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Power BI Data Analyst Associate (PL-300)",
+        "Business Analysis Fundamentals (Udemy)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+        "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5924,
+          "bm25": 19.546,
+          "rrf": 0.03252,
+          "synonyms": [
+            "user story"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.4981,
+          "bm25": 26.056,
+          "rrf": 0.03202,
+          "synonyms": [
+            "business analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5674,
+          "bm25": 19.363,
+          "rrf": 0.032,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.5163,
+          "bm25": 6.731,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4014,
+          "bm25": 1.621,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3811,
+          "bm25": 2.669,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.3449,
+          "bm25": 2.234,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.4104,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3974,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3895,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2828,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2646,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.5703,
+          "bm25": 24.231,
+          "rrf": 0.03252,
+          "synonyms": [
+            "quy trình",
+            "BPMN"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5737,
+          "bm25": 8.526,
+          "rrf": 0.03227,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3862,
+          "bm25": 19.162,
+          "rrf": 0.03128,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4672,
+          "bm25": 1.528,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "matched_lines": [
+            "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.442,
+          "bm25": 1.722,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3847,
+          "bm25": 7.77,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3546,
+          "bm25": 1.856,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4184,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.378,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3212,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.3139,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.268,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.509,
+          "bm25": 16.357,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.493,
+          "bm25": 14.794,
+          "rrf": 0.03226,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4833,
+          "bm25": 14.62,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+            "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3666,
+          "bm25": 6.592,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.4269,
+          "bm25": 2.983,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.4047,
+          "bm25": 5.199,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4425,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3654,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3213,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3094,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.275,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.274,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5651,
+          "bm25": 23.586,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.5263,
+          "bm25": 19.085,
+          "rrf": 0.03226,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4342,
+          "bm25": 5.648,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.4256,
+          "bm25": 2.229,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.3278,
+          "bm25": 10.147,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3596,
+          "bm25": 1.008,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.339,
+          "bm25": 2.966,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.375,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.3414,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3408,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3193,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2786,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.4858,
+          "bm25": 18.08,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4118,
+          "bm25": 25.584,
+          "rrf": 0.03227,
+          "synonyms": [
+            "giải quyết vấn đề"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "matched_lines": [
+            "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3957,
+          "bm25": 23.773,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4344,
+          "bm25": 3.082,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3856,
+          "bm25": 6.103,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.3992,
+          "bm25": 0.923,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3954,
+          "bm25": 0.94,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.2583,
+          "bm25": 5.44,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.2592,
+          "bm25": 4.818,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3433,
+          "bm25": 0.995,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.314,
+          "bm25": 2.992,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.2941,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.5396,
+          "bm25": 32.058,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phản hồi"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5257,
+          "bm25": 16.164,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4597,
+          "bm25": 7.185,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "matched_lines": [
+            "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3948,
+          "bm25": 0.995,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3616,
+          "bm25": 3.253,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3635,
+          "bm25": 0.94,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.3371,
+          "bm25": 4.469,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4046,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3657,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.3455,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3427,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_7833de5e247e",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_7833de5e247e:certification:0",
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.5079,
+          "bm25": 15.324,
+          "rrf": 0.03279,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:skills:0",
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4835,
+          "bm25": 6.893,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:1",
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "dense_sim": 0.3969,
+          "bm25": 13.779,
+          "rrf": 0.03083,
+          "synonyms": [
+            "tự học"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7833de5e247e:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7833de5e247e:activity#1",
+          "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "matched_lines": [
+            "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7833de5e247e:project:0",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "dense_sim": 0.4459,
+          "bm25": 6.472,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:1",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3742,
+          "bm25": 8.361,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:project:2",
+          "parent": "cv_7833de5e247e:project#0",
+          "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3973,
+          "bm25": 6.961,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:0",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4303,
+          "bm25": 0.452,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:education:0",
+          "parent": "cv_7833de5e247e:education#0",
+          "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "dense_sim": 0.3333,
+          "bm25": 7.762,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:2",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4483,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:1",
+          "parent": "cv_7833de5e247e:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4213,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:activity:0",
+          "parent": "cv_7833de5e247e:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3024,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7833de5e247e:experience:3",
+          "parent": "cv_7833de5e247e:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng tại Cửa hàng thời trang Mây (2023 – 2024)",
+          "dense_sim": 0.285,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_7833de5e247e",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 73.33,
+    "system_decision": "pass",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "BA1"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 4,
+              "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ phân tích nghiệp vụ và thu thập yêu cầu. Mức 3 được chứng minh bởi việc phỏng vấn người dùng và làm việc với người dùng thử nghiệm, có sản phẩm đầu ra rõ ràng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1888,
+            "output_tokens": 234,
+            "seconds": 6.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                },
+                {
+                  "source": 4,
+                  "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Phân tích yêu cầu (BA)"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 4,
+              "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:project#0",
+              "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 3,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc làm với khách hàng thật hoặc có sản phẩm đầu ra như BRD, SRS, backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io, BPMN"
+            },
+            {
+              "source": 1,
+              "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc áp dụng số hóa quy trình, nhưng chưa có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1879,
+            "output_tokens": 145,
+            "seconds": 4.82
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Draw.io, BPMN"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io, BPMN"
+            },
+            {
+              "source": 1,
+              "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.82,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:activity#1",
+              "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+              "matched_lines": [
+                "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:project#0",
+              "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Draw.io, BPMN"
+            },
+            {
+              "source": 1,
+              "text": "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình (Draw.io, BPMN) và có ví dụ về việc vẽ quy trình nghiệp vụ cụ thể (số hóa quy trình xin nghỉ phép cho câu lạc bộ). Tuy nhiên, không có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc viết tài liệu cụ thể nhưng chưa đủ để chứng minh việc bộ tài liệu được sử dụng thật để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1757,
+            "output_tokens": 142,
+            "seconds": 2.47
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.47,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+                "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 1,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc viết tài liệu và cụ thể là viết hướng dẫn sử dụng, nhưng không có thông tin về việc tài liệu này được sử dụng để bàn giao hoặc đào tạo theo chuẩn.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL. Do đó, chỉ đạt mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1627,
+            "output_tokens": 145,
+            "seconds": 4.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao, SQL hay phân tích dữ liệu ra kết luận.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giải quyết vấn đề tốt"
+            },
+            {
+              "source": 1,
+              "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1657,
+            "output_tokens": 135,
+            "seconds": 4.48
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về kết quả đo được của cải tiến (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giải quyết vấn đề tốt"
+            },
+            {
+              "source": 1,
+              "text": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.48,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:activity#1",
+              "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+              "matched_lines": [
+                "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về giao tiếp tốt và làm việc với người dùng, nhưng không có thông tin về việc thường xuyên làm việc trực tiếp với khách hàng và xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1822,
+            "output_tokens": 203,
+            "seconds": 6.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+                },
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:project#0",
+              "text": "Dự án: Đồ án môn học: Hệ thống quản lý thương mại điện tử\n- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Nhà sách Trí Tuệ Việt (05/2025 – nay)\n- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+              "matched_lines": [
+                "- Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2021 – 2025)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'thương mại điện tử' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Thương mại điện tử (2021 – 2025)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Thương mại điện tử (2021 – 2025)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:education#0",
+              "text": "Học vấn: Thương mại điện tử (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_7833de5e247e:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+            },
+            {
+              "source": 3,
+              "text": "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức, với mức 3 là tự học và áp dụng công cụ mới vào công việc.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1689,
+            "output_tokens": 159,
+            "seconds": 5.12
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+            },
+            {
+              "source": 3,
+              "text": "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.12,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7833de5e247e:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300); Business Analysis Fundamentals (Udemy)"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7833de5e247e:activity#1",
+              "text": "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+              "matched_lines": [
+                "Hoạt động: Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 4,
+      "input_tokens": 19470,
+      "output_tokens": 1914
+    },
+    "parallel": 8,
+    "sequential_seconds": 34.2,
+    "seconds": 6.62,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 7151,
+        "output_tokens": 751
+      },
+      "seconds": 2.11
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 59.73,
+      "reference": "trung bình 31 hồ sơ đã chấm",
+      "total": 73.33,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 3,
+          "points": 25.0,
+          "shap": 8.33,
+          "evidence": "Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.23,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 2.8,
+          "evidence": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ",
+          "missing_for_next": "Không có bằng chứng về kết quả đo được của cải tiến (giảm thời gian, giảm lỗi)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.15,
+          "evidence": "Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.29,
+          "evidence": "áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.",
+          "missing_for_next": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.18,
+          "evidence": "Làm việc với người dùng thử nghiệm, ghi nhận và tổng hợp phản hồi cho nhóm phát triển.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 0.65,
+          "evidence": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "missing_for_next": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.43,
+          "evidence": "Học vấn: Thương mại điện tử (2021 – 2025)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 65.0,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 73.33 so với hồ sơ tham chiếu 59.73 (trung bình 31 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.3 (\"Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn tro\"); BA5 Cải tiến quy trình, giải quyết vấn đề +2.8 (\"áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ\"); BA8 Tự học, tiếp thu kiến thức mới +2.1 (\"Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu \")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -3.2 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\nĐộ vững: kết quả đạt chỉ đổi khi BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 3 xuống 2 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: BA1, BA4, BA2, BA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 73.33/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): BA1 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm BA1 mức 2, Assessor mức 3: Ứng viên đã thực hiện thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc làm với khách\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn trong đồ án Phân tích thiết kế hệ thống.\"\n+ Tự học, tiếp thu kiến thức mới: \"Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ.\"\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n\nGiải thích: điểm 73.33 so với hồ sơ tham chiếu 59.73 (trung bình 31 hồ sơ đã chấm).\nKéo điểm lên: BA1 Phân tích nghiệp vụ và thu thập yêu cầu +8.3 (\"Phỏng vấn 5 người dùng và viết 30 user story cho ứng dụng đặt lịch khách sạn tro\"); BA5 Cải tiến quy trình, giải quyết vấn đề +2.8 (\"áp dụng số hóa quy trình xin nghỉ phép cho câu lạc bộ\"); BA8 Tự học, tiếp thu kiến thức mới +2.1 (\"Tự học BPMN và Lark Base, sau đó áp dụng số hóa quy trình xin nghỉ phép cho câu \")\nKéo điểm xuống: BA4 Làm việc với dữ liệu -3.2 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\nĐộ vững: kết quả đạt chỉ đổi khi BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 3 xuống 2 (còn 65.0 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: BA1, BA4, BA2, BA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 13.27,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4692,
+      "output_tokens": 780
+    },
+    {
+      "node": "index",
+      "seconds": 0.7,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 648
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.16,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 6.62,
+      "llm_calls": 7,
+      "input_tokens": 12319,
+      "output_tokens": 1163,
+      "decision": "pass",
+      "total": 73.33,
+      "sequential_seconds": 34.2
+    },
+    {
+      "node": "review",
+      "seconds": 2.11,
+      "llm_calls": 4,
+      "input_tokens": 7151,
+      "output_tokens": 751,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 3,
+      "decision_before": "pass",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.03,
+      "llm_calls": 0,
+      "reference": "trung bình 31 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 22.91
+}

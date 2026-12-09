@@ -1,0 +1,3189 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6703cc780749.pdf",
+  "cv_id": "cv_6703cc780749",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6703cc780749.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2336,
+      "output_tokens": 469,
+      "total_tokens": 2805,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 8.91,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Hệ thống thông tin",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Nội thất Gỗ Thông",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "05/2026",
+          "end": "nay",
+          "description": "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý mỹ phẩm",
+          "role": null,
+          "description": "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "technologies": [
+            "Power BI",
+            "Google Apps Script",
+            "JavaScript"
+          ]
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "Python",
+        "Make",
+        "REST API",
+        "Phân tích yêu cầu",
+        "thiết kế database",
+        "Power BI",
+        "Giao tiếp tốt",
+        "làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": [
+        "Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6116,
+          "bm25": 26.596,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.5117,
+          "bm25": 22.039,
+          "rrf": 0.03226,
+          "synonyms": [
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.5055,
+          "bm25": 11.584,
+          "rrf": 0.03175,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.4075,
+          "bm25": 5.583,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4034,
+          "bm25": 5.264,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3925,
+          "bm25": 3.757,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4002,
+          "bm25": 2.507,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3836,
+          "bm25": 3.194,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.331,
+          "bm25": 3.984,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3411,
+          "bm25": 3.088,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4158,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3831,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3298,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.2664,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4829,
+          "bm25": 21.231,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5277,
+          "bm25": 6.884,
+          "rrf": 0.03132,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4684,
+          "bm25": 7.54,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.5058,
+          "bm25": 2.789,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Power BI, Google Apps Script, JavaScript"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3996,
+          "bm25": 13.849,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.414,
+          "bm25": 6.783,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3799,
+          "bm25": 8.375,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4211,
+          "bm25": 4.823,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3478,
+          "bm25": 11.617,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3538,
+          "bm25": 11.478,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4444,
+          "bm25": 2.092,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4057,
+          "bm25": 4.868,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3924,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3582,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.5262,
+          "bm25": 29.056,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "OAuth"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4935,
+          "bm25": 18.531,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4903,
+          "bm25": 3.164,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4652,
+          "bm25": 2.808,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Power BI, Google Apps Script, JavaScript",
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4096,
+          "bm25": 6.416,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3985,
+          "bm25": 3.807,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4144,
+          "bm25": 2.659,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3806,
+          "bm25": 2.804,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3982,
+          "bm25": 2.781,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4042,
+          "bm25": 1.992,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4022,
+          "bm25": 2.136,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3628,
+          "bm25": 2.538,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3444,
+          "bm25": 2.454,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3209,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5996,
+          "bm25": 12.552,
+          "rrf": 0.03202,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4752,
+          "bm25": 15.411,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4548,
+          "bm25": 17.408,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4812,
+          "bm25": 11.792,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4932,
+          "bm25": 8.091,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Power BI, Google Apps Script, JavaScript"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4647,
+          "bm25": 12.062,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3947,
+          "bm25": 12.632,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4446,
+          "bm25": 9.391,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4187,
+          "bm25": 7.985,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.413,
+          "bm25": 4.576,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4049,
+          "bm25": 4.707,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3221,
+          "bm25": 3.082,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3082,
+          "bm25": 2.499,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3777,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.5635,
+          "bm25": 15.839,
+          "rrf": 0.03279,
+          "synonyms": [
+            "dashboard",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.5364,
+          "bm25": 11.683,
+          "rrf": 0.032,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5287,
+          "bm25": 7.732,
+          "rrf": 0.0308,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4861,
+          "bm25": 10.887,
+          "rrf": 0.03078,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4628,
+          "bm25": 11.236,
+          "rrf": 0.03077,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+            "Công nghệ: Power BI, Google Apps Script, JavaScript"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+            "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4479,
+          "bm25": 11.666,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3963,
+          "bm25": 14.993,
+          "rrf": 0.03041,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4115,
+          "bm25": 5.937,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3719,
+          "bm25": 2.349,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4607,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4141,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3499,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.338,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.2621,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.5622,
+          "bm25": 29.006,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.549,
+          "bm25": 36.598,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4657,
+          "bm25": 11.715,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4301,
+          "bm25": 12.575,
+          "rrf": 0.03058,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.457,
+          "bm25": 6.837,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4443,
+          "bm25": 10.588,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.4362,
+          "bm25": 7.614,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4488,
+          "bm25": 6.328,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4204,
+          "bm25": 8.126,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3975,
+          "bm25": 11.556,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4082,
+          "bm25": 8.115,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4286,
+          "bm25": 6.378,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4137,
+          "bm25": 5.951,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3251,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4622,
+          "bm25": 26.05,
+          "rrf": 0.03227,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4898,
+          "bm25": 21.249,
+          "rrf": 0.03226,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5105,
+          "bm25": 1.808,
+          "rrf": 0.03178,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+            "Công nghệ: Power BI, Google Apps Script, JavaScript"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3828,
+          "bm25": 8.973,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.3235,
+          "bm25": 2.051,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.3892,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3581,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3457,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.3236,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3212,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3102,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3002,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2523,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5448,
+          "bm25": 36.593,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4747,
+          "bm25": 6.279,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4367,
+          "bm25": 3.974,
+          "rrf": 0.02986,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4983,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Power BI, Google Apps Script, JavaScript"
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4446,
+          "bm25": 20.299,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4072,
+          "bm25": 11.548,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4471,
+          "bm25": 3.084,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3987,
+          "bm25": 10.005,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.402,
+          "bm25": 5.574,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3564,
+          "bm25": 14.892,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4222,
+          "bm25": 2.799,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3987,
+          "bm25": 3.807,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.391,
+          "bm25": 1.001,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3588,
+          "bm25": 1.15,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6703cc780749",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_6703cc780749:project:2",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4656,
+          "bm25": 27.985,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:3",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4424,
+          "bm25": 21.773,
+          "rrf": 0.032,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:2",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "dense_sim": 0.4362,
+          "bm25": 17.591,
+          "rrf": 0.0315,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6703cc780749:skills:0",
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.478,
+          "bm25": 1.954,
+          "rrf": 0.03048,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+            "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+          ]
+        },
+        {
+          "parent": "cv_6703cc780749:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6703cc780749:experience:1",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "dense_sim": 0.4307,
+          "bm25": 8.868,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:0",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4254,
+          "bm25": 9.941,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:1",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3924,
+          "bm25": 11.693,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:4",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3836,
+          "bm25": 9.123,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:0",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3952,
+          "bm25": 5.923,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:project:3",
+          "parent": "cv_6703cc780749:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+          "dense_sim": 0.4206,
+          "bm25": 2.886,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:activity:0",
+          "parent": "cv_6703cc780749:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Khởi nghiệp (2023 - 2025)",
+          "dense_sim": 0.3351,
+          "bm25": 3.082,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:summary:0",
+          "parent": "cv_6703cc780749:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3599,
+          "bm25": 1.264,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:experience:5",
+          "parent": "cv_6703cc780749:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.429,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6703cc780749:education:0",
+          "parent": "cv_6703cc780749:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2022 – 2026)",
+          "dense_sim": 0.3108,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_6703cc780749",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 81.67,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với việc thiết kế cơ sở dữ liệu và sử dụng JOIN trong MySQL.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1838,
+            "output_tokens": 235,
+            "seconds": 5.8
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                },
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Make"
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với việc nêu rõ công cụ Make và mô tả chi tiết về việc xây dựng luồng tự động hóa dữ liệu với Power Automate.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1995,
+            "output_tokens": 203,
+            "seconds": 5.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Make"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Make"
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Power BI, Google Apps Script, JavaScript"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "reasoning": "CV có đầy đủ bằng chứng cho cả 3 mức độ, với mức 3 là cao nhất do có thông tin về việc tích hợp nhiều API và xử lý xác thực, phân trang.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1940,
+            "output_tokens": 202,
+            "seconds": 3.08
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            },
+            {
+              "source": 1,
+              "text": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.08,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Power BI, Google Apps Script, JavaScript",
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery, nhưng không có bằng chứng về việc làm sạch hay xử lý một bộ dữ liệu cụ thể, cũng như không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2004,
+            "output_tokens": 156,
+            "seconds": 3.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.98,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Power BI, Google Apps Script, JavaScript"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Power BI, Google Apps Script, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard và báo cáo, nhưng chưa có thông tin về việc nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1966,
+            "output_tokens": 162,
+            "seconds": 4.69
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Power BI, Google Apps Script, JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Power BI, Google Apps Script, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.69,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+                "Công nghệ: Power BI, Google Apps Script, JavaScript"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+                "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức độ, từ việc nhắc đến phân tích yêu cầu và thiết kế database đến việc thiết kế và triển khai hệ thống dữ liệu cho khách hàng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1993,
+            "output_tokens": 184,
+            "seconds": 4.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và có viết script xử lý dữ liệu, nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1689,
+            "output_tokens": 183,
+            "seconds": 5.08
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.08,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+                "Công nghệ: Power BI, Google Apps Script, JavaScript"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV thể hiện sự quan tâm tới quản trị và vận hành doanh nghiệp, nhưng không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM, cũng như không có kinh nghiệm làm việc với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1986,
+            "output_tokens": 156,
+            "seconds": 4.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Power BI, Google Apps Script, JavaScript"
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1974,
+            "output_tokens": 179,
+            "seconds": 3.99
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                },
+                {
+                  "source": 2,
+                  "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.99,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6703cc780749:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Power BI, Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (05/2026 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+                "- Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi."
+              ]
+            },
+            {
+              "parent": "cv_6703cc780749:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, Python, Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 17385,
+      "output_tokens": 1660
+    },
+    "parallel": 8,
+    "sequential_seconds": 40.9,
+    "seconds": 7.08,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 50.98,
+      "reference": "trung bình 17 hồ sơ đã chấm",
+      "total": 81.67,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 9.12,
+          "evidence": "Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và giới hạn tần suất gọi.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.63,
+          "evidence": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 8.53,
+          "evidence": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 5.49,
+          "evidence": "Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -3.14,
+          "evidence": "BigQuery",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.98,
+          "evidence": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.69,
+          "evidence": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "missing_for_next": "Cần có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.39,
+          "evidence": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": 0.0,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 3,
+              "to": 1
+            }
+          ],
+          "levels": 2,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": -0.0,
+      "text": "Giải thích: điểm 81.67 so với hồ sơ tham chiếu 50.98 (trung bình 17 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +9.1 (\"Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.\"); DA1 SQL và cơ sở dữ liệu quan hệ +8.6 (\"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sá\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +8.5 (\"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -3.1 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 1 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 2 mức."
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm đến vị trí Data Analyst tại Yspace. Chúng tôi rất vui mừng thông báo rằng bạn đã được chọn để tham gia phỏng vấn. Xin vui lòng xác nhận thời gian phỏng vấn vào [thời gian phỏng vấn]. \n\nChúng tôi mong chờ được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 119,
+      "seconds": 3.04
+    },
+    "hr_summary": "Đề xuất: pass | tổng 81.67/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cả\"\n+ Làm việc với API: \"Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.0, làm mới token, xử lý phân trang và gi\"\n- Xử lý dữ liệu lớn và kho dữ liệu đám mây (ghi chú Assessor: Làm sạch, xử lý một bộ dữ liệu cụ thể.)\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 81.67 so với hồ sơ tham chiếu 50.98 (trung bình 17 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +9.1 (\"Tích hợp API Shopee và Google Sheets API vào hệ thống báo cáo: xác thực OAuth 2.\"); DA1 SQL và cơ sở dữ liệu quan hệ +8.6 (\"Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sá\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +8.5 (\"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về\")\nKéo điểm xuống: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -3.1 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 1 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 2 mức.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 18.65,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2336,
+      "output_tokens": 469
+    },
+    {
+      "node": "index",
+      "seconds": 0.62,
+      "reused": false,
+      "chunks": 14,
+      "embedding_tokens": 880
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.54,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.08,
+      "llm_calls": 9,
+      "input_tokens": 17385,
+      "output_tokens": 1660,
+      "decision": "pass",
+      "total": 81.67,
+      "sequential_seconds": 40.9
+    },
+    {
+      "node": "explain",
+      "seconds": 0.07,
+      "llm_calls": 0,
+      "reference": "trung bình 17 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 3.05,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 119
+    }
+  ],
+  "seconds": 30.05
+}

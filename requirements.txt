@@ -1,0 +1,38 @@
+# Lõi agent và LLM
+langgraph
+langchain-core
+langchain-openai
+tiktoken
+
+# Kho vector và truy xuất
+chromadb
+rank-bm25
+# Model embedding chạy trên máy (BGE-M3, model tiếng Việt) cho thí nghiệm so sánh embedding
+sentence-transformers
+
+# Đọc CV: Docling tự nhận diện bố cục + OCR (PDF ảnh/scan)
+docling
+# OCR tiếng Việt đủ dấu cho CV dạng ảnh (RapidOCR mặc định làm rơi dấu); dùng torch đã có sẵn của Docling
+easyocr
+
+# pymupdf: dùng trong test để tạo PDF mẫu; python-docx: dùng trong scripts/make_sample_cvs.py
+pymupdf
+python-docx
+
+# API cho n8n gọi
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Phân cụm FCM, chỉ số hợp lệ cụm, thống kê
+scikit-learn
+scipy
+
+# Kiểm thử (chạy: .venv\Scripts\python -m pytest)
+pytest
+
+# Tiện ích
+python-dotenv
+pydantic
+pandas
+openpyxl

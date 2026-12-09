@@ -1,0 +1,3234 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_00bc72a38213.pdf",
+  "cv_id": "cv_00bc72a38213",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_00bc72a38213.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2223,
+      "output_tokens": 399,
+      "total_tokens": 2622,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.2,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "E-commerce",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Blue Sea Travel JSC",
+          "title": "Part-time Operations Assistant",
+          "start": "04/2025",
+          "end": "present",
+          "description": "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+        }
+      ],
+      "projects": [
+        {
+          "name": "logistics management system",
+          "role": null,
+          "description": "- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.",
+          "technologies": [
+            "Tableau",
+            "Postman"
+          ]
+        },
+        {
+          "name": "Personal project",
+          "role": null,
+          "description": "- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Tested features and fixed bugs before the final defense.",
+          "technologies": [
+            "Google Apps Script",
+            "JavaScript"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL",
+        "Pandas",
+        "Python",
+        "n8n",
+        "REST API",
+        "Requirements analysis",
+        "database design",
+        "Tableau",
+        "Good communication",
+        "teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate (Coursera)",
+        "Agile with Atlassian Jira (Coursera)",
+        "TOEIC 650"
+      ],
+      "activities": [
+        "Member of Startup Club (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5364,
+          "bm25": 31.605,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.4643,
+          "bm25": 14.21,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "matched_lines": [
+            "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.4246,
+          "bm25": 12.412,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3497,
+          "bm25": 6.034,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.2941,
+          "bm25": 10.65,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3043,
+          "bm25": 8.012,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3255,
+          "bm25": 2.975,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3091,
+          "bm25": 4.885,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3168,
+          "bm25": 3.807,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2742,
+          "bm25": 6.12,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.3991,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3805,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3333,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3086,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2276,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.4572,
+          "bm25": 17.36,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5189,
+          "bm25": 5.093,
+          "rrf": 0.03178,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4772,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.4576,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "matched_lines": [
+            "- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Google Apps Script, JavaScript"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+          "matched_lines": [
+            "Công nghệ: Tableau, Postman"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3806,
+          "bm25": 10.899,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3566,
+          "bm25": 9.422,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3818,
+          "bm25": 4.497,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3273,
+          "bm25": 5.908,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.2757,
+          "bm25": 4.904,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3141,
+          "bm25": 3.807,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3806,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3582,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.3409,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3282,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2863,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.456,
+          "bm25": 27.65,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4298,
+          "bm25": 16.915,
+          "rrf": 0.03175,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.463,
+          "bm25": 5.505,
+          "rrf": 0.0311,
+          "synonyms": [
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+          "matched_lines": [
+            "- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+            "Công nghệ: Tableau, Postman"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3542,
+          "bm25": 9.533,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3394,
+          "bm25": 6.508,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3129,
+          "bm25": 6.967,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.298,
+          "bm25": 8.012,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.2737,
+          "bm25": 11.581,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3067,
+          "bm25": 2.251,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.2925,
+          "bm25": 3.32,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2839,
+          "bm25": 3.807,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.2801,
+          "bm25": 4.77,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4497,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2812,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2757,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.5191,
+          "bm25": 14.386,
+          "rrf": 0.03175,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5313,
+          "bm25": 2.607,
+          "rrf": 0.03048,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.4524,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "matched_lines": [
+            "- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost."
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+          "matched_lines": [
+            "Công nghệ: Tableau, Postman"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.4356,
+          "bm25": 19.22,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3829,
+          "bm25": 19.23,
+          "rrf": 0.0311,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3991,
+          "bm25": 17.324,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3635,
+          "bm25": 7.029,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4271,
+          "bm25": 3.234,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3552,
+          "bm25": 6.283,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.4217,
+          "bm25": 2.59,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3555,
+          "bm25": 3.32,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3255,
+          "bm25": 3.807,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.2873,
+          "bm25": 4.904,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2746,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.475,
+          "bm25": 19.87,
+          "rrf": 0.03227,
+          "synonyms": [
+            "dashboard",
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5289,
+          "bm25": 3.408,
+          "rrf": 0.03068,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.5023,
+          "bm25": 4.201,
+          "rrf": 0.03062,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+          "matched_lines": [
+            "- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+            "Công nghệ: Tableau, Postman"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.4265,
+          "bm25": 12.564,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3786,
+          "bm25": 10.595,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.363,
+          "bm25": 9.383,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3987,
+          "bm25": 7.019,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4452,
+          "bm25": 3.234,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3549,
+          "bm25": 7.574,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.4033,
+          "bm25": 1.873,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3613,
+          "bm25": 6.602,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3162,
+          "bm25": 5.304,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.4032,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2741,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2558,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5115,
+          "bm25": 34.71,
+          "rrf": 0.03279,
+          "synonyms": [
+            "database",
+            "requirements analysis",
+            "database design"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.4147,
+          "bm25": 10.889,
+          "rrf": 0.03126,
+          "synonyms": [
+            "schema"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "matched_lines": [
+            "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.4318,
+          "bm25": 9.61,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3528,
+          "bm25": 13.223,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3847,
+          "bm25": 10.258,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3265,
+          "bm25": 11.229,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3102,
+          "bm25": 11.831,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3806,
+          "bm25": 3.807,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3407,
+          "bm25": 10.801,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3173,
+          "bm25": 8.174,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3066,
+          "bm25": 3.534,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3696,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3611,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2769,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.2532,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.5512,
+          "bm25": 24.148,
+          "rrf": 0.03279,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.4546,
+          "bm25": 20.526,
+          "rrf": 0.032,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4964,
+          "bm25": 2.334,
+          "rrf": 0.03083,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Google Apps Script, JavaScript",
+            "- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.4171,
+          "bm25": 3.807,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3516,
+          "bm25": 8.876,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3522,
+          "bm25": 7.911,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3828,
+          "bm25": 2.634,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3131,
+          "bm25": 4.904,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.4254,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.397,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3351,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3332,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.2862,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2327,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.4585,
+          "bm25": 36.547,
+          "rrf": 0.03252,
+          "synonyms": [
+            "business management"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4962,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "matched_lines": [
+            "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations."
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.4361,
+          "bm25": 13.648,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3829,
+          "bm25": 14.629,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.391,
+          "bm25": 11.618,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.3555,
+          "bm25": 16.719,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3598,
+          "bm25": 14.754,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3403,
+          "bm25": 14.913,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3544,
+          "bm25": 10.625,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3038,
+          "bm25": 4.517,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2826,
+          "bm25": 3.807,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.3751,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3727,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3676,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.2851,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_00bc72a38213",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_00bc72a38213:skills:0",
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5005,
+          "bm25": 4.594,
+          "rrf": 0.03252,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:2",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Wrote the final report and presented it to the lecturer.",
+          "dense_sim": 0.4294,
+          "bm25": 17.694,
+          "rrf": 0.03252,
+          "synonyms": [
+            "presented"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_00bc72a38213:skills#0",
+          "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+          "matched_lines": [
+            "- Wrote the final report and presented it to the lecturer."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_00bc72a38213:experience:2",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "dense_sim": 0.3828,
+          "bm25": 2.634,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:5",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3823,
+          "bm25": 3.807,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:certification:0",
+          "parent": "cv_00bc72a38213:certification#0",
+          "text": "Chứng chỉ: Google Data Analytics Professional Certificate (Coursera); Agile with Atlassian Jira (Coursera); TOEIC 650",
+          "dense_sim": 0.3759,
+          "bm25": 4.242,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:1",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "dense_sim": 0.3111,
+          "bm25": 4.497,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:3",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\nCông nghệ: Tableau, Postman",
+          "dense_sim": 0.4095,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:6",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3813,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:0",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.",
+          "dense_sim": 0.3611,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:0",
+          "parent": "cv_00bc72a38213:project#0",
+          "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "dense_sim": 0.3593,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:experience:1",
+          "parent": "cv_00bc72a38213:experience#0",
+          "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.",
+          "dense_sim": 0.3459,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:summary:0",
+          "parent": "cv_00bc72a38213:summary#0",
+          "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+          "dense_sim": 0.3377,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:activity:0",
+          "parent": "cv_00bc72a38213:activity#0",
+          "text": "Hoạt động: Member of Startup Club (2022 - 2024)",
+          "dense_sim": 0.3304,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:project:4",
+          "parent": "cv_00bc72a38213:project#1",
+          "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "dense_sim": 0.3218,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_00bc72a38213:education:0",
+          "parent": "cv_00bc72a38213:education#0",
+          "text": "Học vấn: E-commerce (2021 – 2025)",
+          "dense_sim": 0.2984,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_00bc72a38213",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 75.0,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "SQL"
+            },
+            {
+              "source": 2,
+              "text": "wrote window-function queries (ROW_NUMBER, LAG)"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema"
+            },
+            {
+              "source": 2,
+              "text": "wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+            }
+          ],
+          "reasoning": "CV chứng minh được cả ba mức độ yêu cầu cho tiêu chí DA1. Mức 1 có bằng chứng về kỹ năng SQL, mức 2 có bằng chứng về việc viết truy vấn, và mức 3 có bằng chứng về thiết kế bảng và truy vấn phức tạp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1705,
+            "output_tokens": 190,
+            "seconds": 4.6
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "SQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "wrote window-function queries (ROW_NUMBER, LAG)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a 12-table schema"
+                },
+                {
+                  "source": 2,
+                  "text": "wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "SQL"
+            },
+            {
+              "source": 2,
+              "text": "wrote window-function queries (ROW_NUMBER, LAG)"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema"
+            },
+            {
+              "source": 2,
+              "text": "wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.6,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+              "matched_lines": [
+                "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+            }
+          ],
+          "reasoning": "Ứng viên liệt kê kỹ năng SQL, đáp ứng mức 1. Ứng viên đã thiết kế bảng và viết truy vấn phức tạp với window function, đáp ứng mức 3. Không có bằng chứng về việc viết truy vấn JOIN hoặc GROUP BY, nên không đạt mức 2.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1862,
+            "output_tokens": 166,
+            "seconds": 4.22
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.22,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+              "matched_lines": [
+                "- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email."
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:project#1",
+              "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Google Apps Script, JavaScript"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:project#0",
+              "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+              "matched_lines": [
+                "Công nghệ: Tableau, Postman"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tested and called the API Haravan in Postman to pull the product list into Google Sheets."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng không đủ cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1652,
+            "output_tokens": 132,
+            "seconds": 1.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tested and called the API Haravan in Postman to pull the product list into Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Tested and called the API Haravan in Postman to pull the product list into Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 1.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:project#0",
+              "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+              "matched_lines": [
+                "- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+                "Công nghệ: Tableau, Postman"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức, với thông tin cụ thể về quy mô dữ liệu và công cụ sử dụng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1786,
+            "output_tokens": 158,
+            "seconds": 4.07
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Processed 12 GB of access logs (1.2M rows) on BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+              "matched_lines": [
+                "- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost."
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:project#0",
+              "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+              "matched_lines": [
+                "Công nghệ: Tableau, Postman"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Công nghệ: Tableau, Postman"
+            },
+            {
+              "source": 1,
+              "text": "Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard cụ thể nhưng chưa có thông tin về việc có nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1642,
+            "output_tokens": 148,
+            "seconds": 4.07
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Công nghệ: Tableau, Postman"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Công nghệ: Tableau, Postman"
+            },
+            {
+              "source": 1,
+              "text": "Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:project#0",
+              "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+              "matched_lines": [
+                "- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+                "Công nghệ: Tableau, Postman"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1729,
+            "output_tokens": 133,
+            "seconds": 3.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Requirements analysis, database design"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Designed a 12-table schema"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Requirements analysis, database design"
+            },
+            {
+              "source": 2,
+              "text": "Designed a 12-table schema"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:experience#0",
+              "text": "Kinh nghiệm: Part-time Operations Assistant tại Blue Sea Travel JSC (04/2025 – present)\n- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows.\n- Processed 12 GB of access logs (1.2M rows) on BigQuery, partitioning tables by date to reduce query cost.\n- Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+              "matched_lines": [
+                "- Designed a 12-table schema and wrote window-function queries (ROW_NUMBER, LAG) to compute customer return rate on 350K order rows."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và có viết script xử lý dữ liệu, nhưng chưa có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1626,
+            "output_tokens": 174,
+            "seconds": 4.72
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:project#1",
+              "text": "Dự án: Personal project\n- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Google Apps Script, JavaScript",
+                "- Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers."
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Interested in business management and operations."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1607,
+            "output_tokens": 143,
+            "seconds": 2.13
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Interested in business management and operations."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Interested in business management and operations."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.13,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:summary#0",
+              "text": "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations.",
+              "matched_lines": [
+                "Mục tiêu: Aiming to become a data analyst within 2 years by learning from real projects. Interested in business management and operations."
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            },
+            {
+              "source": 2,
+              "text": "Wrote the final report and presented it to the lecturer."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1657,
+            "output_tokens": 136,
+            "seconds": 3.57
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Wrote the final report and presented it to the lecturer."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            },
+            {
+              "source": 2,
+              "text": "Wrote the final report and presented it to the lecturer."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.57,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_00bc72a38213:skills#0",
+              "text": "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL, Pandas, Python, n8n, REST API, Requirements analysis, database design, Tableau, Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_00bc72a38213:project#0",
+              "text": "Dự án: logistics management system\n- Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.\n- Tested and called the API Haravan in Postman to pull the product list into Google Sheets.\n- Wrote the final report and presented it to the lecturer.\nCông nghệ: Tableau, Postman",
+              "matched_lines": [
+                "- Wrote the final report and presented it to the lecturer."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 1,
+      "input_tokens": 16971,
+      "output_tokens": 1594
+    },
+    "parallel": 8,
+    "sequential_seconds": 33.03,
+    "seconds": 5.51,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1705,
+        "output_tokens": 214
+      },
+      "seconds": 1.83
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.98,
+      "reference": "trung bình 33 hồ sơ đã chấm",
+      "total": 75.0,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.69,
+          "evidence": "Designed a 12-table schema",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.34,
+          "evidence": "Processed 12 GB of access logs (1.2M rows) on BigQuery",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.88,
+          "evidence": "Tested and called the API Haravan in Postman to pull the product list into Google Sheets.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.73,
+          "evidence": "Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.",
+          "missing_for_next": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.62,
+          "evidence": "Designed a 12-table schema",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.01,
+          "evidence": "Built a Tableau dashboard tracking revenue and orders by sales channel for my capstone project.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.66,
+          "evidence": "Wrote the final report and presented it to the lecturer.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.61,
+          "evidence": "Wrote a Google Apps Script (JavaScript) to standardize customer names and phone numbers.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.51,
+          "evidence": "Interested in business management and operations.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 75.0 so với hồ sơ tham chiếu 52.98 (trung bình 33 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.7 (\"Designed a 12-table schema\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.3 (\"Processed 12 GB of access logs (1.2M rows) on BigQuery\"); DA3 Làm việc với API +2.9 (\"Tested and called the API Haravan in Postman to pull the product list into Googl\")\nKéo điểm xuống: DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.5 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 2 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA1"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vào vị trí Data Analyst tại Yspace. Chúng tôi xin mời bạn tham gia phỏng vấn vào thời gian: [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107,
+      "seconds": 2.17
+    },
+    "hr_summary": "Đề xuất: pass | tổng 75.0/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Designed a 12-table schema\"\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Processed 12 GB of access logs (1.2M rows) on BigQuery\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Created a Zapier workflow that sends sign-up form data to Google Sheets and notifies the team by email.\"\n- Hiểu biết vận hành và quản trị doanh nghiệp (ghi chú Assessor: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\n\nGiải thích: điểm 75.0 so với hồ sơ tham chiếu 52.98 (trung bình 33 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.7 (\"Designed a 12-table schema\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.3 (\"Processed 12 GB of access logs (1.2M rows) on BigQuery\"); DA3 Làm việc với API +2.9 (\"Tested and called the API Haravan in Postman to pull the product list into Googl\")\nKéo điểm xuống: DA8 Hiểu biết vận hành và quản trị doanh nghiệp -0.5 (còn thiếu: Học môn hoặc làm đồ án về quy trình, ERP, CRM)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 2 (còn 68.33 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA1",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 10.7,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2223,
+      "output_tokens": 399
+    },
+    {
+      "node": "index",
+      "seconds": 0.58,
+      "reused": false,
+      "chunks": 15,
+      "embedding_tokens": 457
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.21,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 5.51,
+      "llm_calls": 9,
+      "input_tokens": 15266,
+      "output_tokens": 1380,
+      "decision": "pass",
+      "total": 75.0,
+      "sequential_seconds": 33.03
+    },
+    {
+      "node": "review",
+      "seconds": 1.84,
+      "llm_calls": 1,
+      "input_tokens": 1705,
+      "output_tokens": 214,
+      "reviewed": [
+        "DA1"
+      ],
+      "agreed": 1,
+      "decision_before": "pass",
+      "decision": "pass"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.16,
+      "llm_calls": 0,
+      "reference": "trung bình 33 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.19,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 107
+    }
+  ],
+  "seconds": 21.2
+}

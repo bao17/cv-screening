@@ -1,0 +1,853 @@
+{
+  "name": "Vị trí mới: HR nhập JD trên Lark, Rubric Agent soạn rubric, HR duyệt",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 2
+            }
+          ]
+        }
+      },
+      "id": "019008a8-c5ca-4a8b-ab98-d842363c1615",
+      "name": "Mỗi 2 phút",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'or', conditions: [{ field_name: 'Trạng thái', operator: 'is', value: ['Mới'] }, { field_name: 'Trạng thái', operator: 'is', value: ['Làm lại'] }, { field_name: 'Trạng thái', operator: 'isEmpty', value: [] } ] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 10
+      },
+      "id": "345f2fc0-990c-435d-98f7-711ca2f66000",
+      "name": "Lark: tìm vị trí cần soạn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        220,
+        80
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Chọn một vị trí đã có tên và file JD đính kèm (ô văn bản Lark trả về danh sách đoạn chữ; ô tệp đính kèm\n// trả về danh sách { file_token, name, size, type }). Độ dài JD do API kiểm tra sau khi đọc file.\nconst text = v => Array.isArray(v) ? v.map(x => (x && x.text) || '').join('') : (v == null ? '' : String(v));\nfor (const it of ($json.items || [])) {\n  const f = it.fields || {};\n  const title = text(f['Vị trí']).trim();\n  const file = (Array.isArray(f['File JD']) ? f['File JD'] : []).find(x => x && x.file_token);\n  if (title && file) {\n    return [{ json: { record_id: it.record_id, title, file_token: file.file_token, file_name: file.name || '',\n                      status: text(f['Trạng thái']),\n                      feedback: text(f['Trạng thái']) === 'Làm lại' ? text(f['Góp ý của HR']) : '' } }];\n  }\n}\nreturn [];"
+      },
+      "id": "1a1b4f5b-fd19-4400-92a7-57833bf2c953",
+      "name": "Chọn một vị trí",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': 'Đang soạn rubric' } }) }}",
+        "options": {},
+        "record_id": "={{ $json.record_id }}"
+      },
+      "id": "d746ee42-0c1b-4162-b7b2-abcf61fb05d1",
+      "name": "Lark: đánh dấu đang soạn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        660,
+        80
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "space",
+        "operation": "getMediaTempDownloadLink",
+        "media_file_tokens": "={{ JSON.stringify([$('Chọn một vị trí').item.json.file_token]) }}",
+        "options": {}
+      },
+      "id": "4a9a25b3-24cb-41e0-8de9-f4643b86d6df",
+      "name": "Lark: lấy link tải JD",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        880,
+        80
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/positions/draft",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ title: $('Chọn một vị trí').item.json.title, jd_url: $json.tmp_download_url || '', jd_name: $('Chọn một vị trí').item.json.file_name, jd_error: $json.error ? String($json.error) : '', feedback: $('Chọn một vị trí').item.json.feedback, record_id: $('Chọn một vị trí').item.json.record_id }) }}"
+      },
+      "id": "f1781197-956c-47a2-aee1-98fc3d238487",
+      "name": "Soạn rubric (Rubric Agent)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1100,
+        80
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "batchCreateRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_TIEU_CHI_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ records: $json.rows.map(f => ({ fields: f })) }) }}",
+        "options": {}
+      },
+      "id": "be183fac-187d-48f1-b577-2d7c0316cf41",
+      "name": "Lark: ghi tiêu chí nháp",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': 'Chờ HR duyệt', 'Mã vị trí': $('Soạn rubric (Rubric Agent)').item.json.job_id, 'Kết quả kiểm tra': $('Soạn rubric (Rubric Agent)').item.json.check, 'Số tiêu chí': $('Soạn rubric (Rubric Agent)').item.json.rows.length, 'Lần soạn': $('Soạn rubric (Rubric Agent)').item.json.round, 'Tên gọi khác': $('Soạn rubric (Rubric Agent)').item.json.aliases.join(', ') } }) }}",
+        "options": {},
+        "record_id": "={{ $('Chọn một vị trí').item.json.record_id }}"
+      },
+      "id": "b977dd5d-eaf5-4cbe-96e5-f993037a16d3",
+      "name": "Lark: chờ HR duyệt",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1540,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "interactive",
+        "content": "={{ JSON.stringify({ schema: '2.0', config: { update_multi: true }, header: { template: 'blue', title: { tag: 'plain_text', content: 'Rubric nháp: ' + $('Chọn một vị trí').item.json.title } }, body: { elements: [ { tag: 'markdown', content: '**Mã vị trí:** ' + $('Soạn rubric (Rubric Agent)').item.json.job_id + ' · **Lần soạn:** ' + $('Soạn rubric (Rubric Agent)').item.json.round + '\\n**Kiểm tra tự động:** ' + $('Soạn rubric (Rubric Agent)').item.json.check + '\\n\\n**' + $('Soạn rubric (Rubric Agent)').item.json.rows.length + ' tiêu chí**\\n' + $('Soạn rubric (Rubric Agent)').item.json.rows.map(r => '• **' + r['Tiêu chí'] + '** · ' + r['Loại'] + ' · ' + r['Trọng số'] + '%').join('\\n') }, { tag: 'hr' }, { tag: 'column_set', columns: [ ...('LARK_TEN_MIEN' ? [{ tag: 'column', width: 'auto', elements: [{ tag: 'button', text: { tag: 'plain_text', content: 'Xem/sửa trên Base' }, type: 'default', behaviors: [{ type: 'open_url', default_url: 'https://LARK_TEN_MIEN/base/LARK_APP_TOKEN?table=LARK_TABLE_TIEU_CHI_VI_TRI' }] }] }] : []), { tag: 'column', width: 'auto', elements: [{ tag: 'button', text: { tag: 'plain_text', content: 'Duyệt hoặc soạn lại' }, type: 'primary_filled', behaviors: [{ type: 'open_url', default_url: $execution.resumeFormUrl }] }] } ] } ] } }) }}",
+        "options": {}
+      },
+      "id": "040138ed-05f7-4096-af76-d5bfd2dc6729",
+      "name": "Lark: báo HR rubric nháp",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1760,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "resume": "form",
+        "formTitle": "Duyệt rubric vị trí mới",
+        "formDescription": "Duyệt để mở vị trí (hệ thống kiểm tra lại toàn bộ trước khi mở), hoặc yêu cầu Rubric Agent soạn lại theo góp ý.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Quyết định",
+              "fieldType": "radio",
+              "requiredField": true,
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Duyệt, mở vị trí"
+                  },
+                  {
+                    "option": "Soạn lại"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Góp ý (khi soạn lại)",
+              "fieldType": "textarea",
+              "requiredField": false
+            }
+          ]
+        },
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "ef42667a-547e-4144-8bbb-219de796ebcb",
+      "name": "Chờ HR: duyệt rubric",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1980,
+        0
+      ],
+      "webhookId": "6d52cfc8-8236-47f1-b122-6f55e6df6af8"
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: { approve: String($json['Quyết định'] || '').startsWith('Duyệt'), feedback: String($json['Góp ý (khi soạn lại)'] || '').trim() } }];"
+      },
+      "id": "e32c8f10-6a2d-4522-b6f8-87c60d2b30ba",
+      "name": "HR duyệt rubric",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2200,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'and', conditions: [{ field_name: 'Mã vị trí', operator: 'is', value: [$('Soạn rubric (Rubric Agent)').item.json.job_id] }] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 1
+      },
+      "id": "d5eb1a4e-fe39-44f4-b626-855713651788",
+      "name": "Lark: trạng thái vị trí hiện tại",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        2420,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "77567437-496a-4af6-a393-2ca1664d6f90",
+              "leftValue": "={{ (v => Array.isArray(v) ? v.map(x => (x && x.text) || x).join('') : String(v || ''))((($json.items || [])[0] || { fields: {} }).fields['Trạng thái']) === 'Chờ HR duyệt' }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "840c1cb6-bb27-416a-9692-0ea67bf74177",
+      "name": "Vị trí còn chờ duyệt?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        2640,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: $('HR duyệt rubric').item.json.approve ? { 'Trạng thái': 'HR duyệt' } : { 'Trạng thái': 'Làm lại', 'Góp ý của HR': $('HR duyệt rubric').item.json.feedback } }) }}",
+        "options": {},
+        "record_id": "={{ $('Chọn một vị trí').item.json.record_id }}"
+      },
+      "id": "89120854-08d2-43fc-8ab1-eca5a1b956e6",
+      "name": "Lark: ghi quyết định rubric",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        2860,
+        -80
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "updateMessageCard",
+        "message_id": "={{ $('Lark: báo HR rubric nháp').item.json.message_id }}",
+        "content": "={{ JSON.stringify({ schema: '2.0', config: { update_multi: true }, header: { template: ((v => Array.isArray(v) ? v.map(x => (x && x.text) || x).join('') : String(v || ''))((($('Lark: trạng thái vị trí hiện tại').item.json.items || [])[0] || { fields: {} }).fields['Trạng thái']) !== 'Chờ HR duyệt') ? 'grey' : $('HR duyệt rubric').item.json.approve ? 'green' : 'orange', title: { tag: 'plain_text', content: 'Rubric nháp: ' + $('Chọn một vị trí').item.json.title } }, body: { elements: [{ tag: 'markdown', content: (((v => Array.isArray(v) ? v.map(x => (x && x.text) || x).join('') : String(v || ''))((($('Lark: trạng thái vị trí hiện tại').item.json.items || [])[0] || { fields: {} }).fields['Trạng thái']) !== 'Chờ HR duyệt') ? 'ℹ️ Vị trí đã được xử lý trên Base (trạng thái: ' + (v => Array.isArray(v) ? v.map(x => (x && x.text) || x).join('') : String(v || ''))((($('Lark: trạng thái vị trí hiện tại').item.json.items || [])[0] || { fields: {} }).fields['Trạng thái']) + '), lựa chọn trên thẻ không được áp dụng.' : $('HR duyệt rubric').item.json.approve ? '✅ Đã duyệt. Hệ thống kiểm tra lại và mở vị trí trong vòng 2 phút.' : '🔁 Đã yêu cầu soạn lại' + ($('HR duyệt rubric').item.json.feedback ? '. Góp ý: ' + $('HR duyệt rubric').item.json.feedback : '') + '. Rubric mới sẽ gửi trong vòng 2 phút.') + '\\n\\nLúc ' + $now.toFormat('HH:mm dd/MM/yyyy') + '.' }] } }) }}"
+      },
+      "id": "f1015ebd-cad9-4872-a67e-87ce7f7422a8",
+      "name": "Lark: khóa thẻ rubric",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        3080,
+        0
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': 'Lỗi', 'Kết quả kiểm tra': 'Soạn rubric lỗi: ' + (($json.error && $json.error.message) || 'không rõ') } }) }}",
+        "options": {},
+        "record_id": "={{ $('Chọn một vị trí').item.json.record_id }}"
+      },
+      "id": "a939e67d-91a1-40b0-94dd-b3dc038566f8",
+      "name": "Lark: báo lỗi soạn",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        200
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'and', conditions: [{ field_name: 'Trạng thái', operator: 'is', value: ['HR duyệt'] } ] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 1
+      },
+      "id": "e1ceed66-e7dc-4066-b32e-cffc8886616d",
+      "name": "Lark: tìm vị trí HR duyệt",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        220,
+        420
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Vị trí HR vừa chọn \"HR duyệt\": lấy mã vị trí để đọc các dòng tiêu chí (có thể HR đã sửa).\nconst text = v => Array.isArray(v) ? v.map(x => (x && x.text) || '').join('') : (v == null ? '' : String(v));\nconst it = ($json.items || [])[0];\nif (!it) return [];\nconst f = it.fields || {};\nreturn [{ json: { record_id: it.record_id, title: text(f['Vị trí']).trim(), job_id: text(f['Mã vị trí']).trim(),\n                  aliases: text(f['Tên gọi khác']).trim() } }];"
+      },
+      "id": "703226a4-4ad9-45f6-bee3-aad5498ed4b3",
+      "name": "Lấy vị trí được duyệt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        420
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "searchRecords",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_TIEU_CHI_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ filter: { conjunction: 'and', conditions: [{ field_name: 'Mã vị trí', operator: 'is', value: [$json.job_id] } ] } }) }}",
+        "options": {},
+        "whether_paging": true,
+        "page_size": 100
+      },
+      "id": "2389d3c9-eb2c-4dbc-8cb9-27a8b3d67eb7",
+      "name": "Lark: đọc tiêu chí",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        660,
+        420
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/positions/approve",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "options": {
+          "timeout": 300000
+        },
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ job_id: $('Lấy vị trí được duyệt').item.json.job_id, rows: $json.items || [], aliases: $('Lấy vị trí được duyệt').item.json.aliases || '' }) }}"
+      },
+      "id": "44d408da-37bd-4ba2-942f-015f82b0b93e",
+      "name": "Mở vị trí (duyệt rubric)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        420
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': 'Đang tuyển', 'Ngày mở': Date.now(), 'Kết quả kiểm tra': 'Đã mở vị trí: ' + $json.criteria + ' tiêu chí' } }) }}",
+        "options": {},
+        "record_id": "={{ $('Lấy vị trí được duyệt').item.json.record_id }}"
+      },
+      "id": "36196d8b-0d31-4251-8b31-94f234c57eed",
+      "name": "Lark: đang tuyển",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        360
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "message",
+        "operation": "send",
+        "receive_id_type": "email",
+        "receive_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_NGUOI_NHAN"
+        },
+        "msg_type": "text",
+        "content": "={{ JSON.stringify({ text: '[Đã mở vị trí] ' + $('Lấy vị trí được duyệt').item.json.title + ' (' + $('Lấy vị trí được duyệt').item.json.job_id + '). Hệ thống bắt đầu nhận CV gửi tới hộp thư tuyển dụng với tiêu đề: ' + $('Lấy vị trí được duyệt').item.json.title + ' – Họ tên' }) }}",
+        "options": {}
+      },
+      "id": "ed983cc5-2f0a-4daf-9e52-1a71ff29172d",
+      "name": "Lark: báo đã mở vị trí",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        360
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "updateRecord",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "table_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_TABLE_VI_TRI"
+        },
+        "body": "={{ JSON.stringify({ fields: { 'Trạng thái': 'Chờ HR duyệt', 'Kết quả kiểm tra': 'Chưa mở được vị trí: ' + (($json.error && $json.error.message) || 'không rõ') } }) }}",
+        "options": {},
+        "record_id": "={{ $('Lấy vị trí được duyệt').item.json.record_id }}"
+      },
+      "id": "48bd0460-dff7-4342-a36c-3806cdc15bf6",
+      "name": "Lark: duyệt chưa đạt",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        540
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Mỗi 2 phút": {
+      "main": [
+        [
+          {
+            "node": "Lark: tìm vị trí cần soạn",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Lark: tìm vị trí HR duyệt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tìm vị trí cần soạn": {
+      "main": [
+        [
+          {
+            "node": "Chọn một vị trí",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chọn một vị trí": {
+      "main": [
+        [
+          {
+            "node": "Lark: đánh dấu đang soạn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: đánh dấu đang soạn": {
+      "main": [
+        [
+          {
+            "node": "Lark: lấy link tải JD",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: lấy link tải JD": {
+      "main": [
+        [
+          {
+            "node": "Soạn rubric (Rubric Agent)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn rubric (Rubric Agent)": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi tiêu chí nháp",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: báo lỗi soạn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: ghi tiêu chí nháp": {
+      "main": [
+        [
+          {
+            "node": "Lark: chờ HR duyệt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: chờ HR duyệt": {
+      "main": [
+        [
+          {
+            "node": "Lark: báo HR rubric nháp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: báo HR rubric nháp": {
+      "main": [
+        [
+          {
+            "node": "Chờ HR: duyệt rubric",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chờ HR: duyệt rubric": {
+      "main": [
+        [
+          {
+            "node": "HR duyệt rubric",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HR duyệt rubric": {
+      "main": [
+        [
+          {
+            "node": "Lark: trạng thái vị trí hiện tại",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: trạng thái vị trí hiện tại": {
+      "main": [
+        [
+          {
+            "node": "Vị trí còn chờ duyệt?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Vị trí còn chờ duyệt?": {
+      "main": [
+        [
+          {
+            "node": "Lark: ghi quyết định rubric",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: khóa thẻ rubric",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: ghi quyết định rubric": {
+      "main": [
+        [
+          {
+            "node": "Lark: khóa thẻ rubric",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: tìm vị trí HR duyệt": {
+      "main": [
+        [
+          {
+            "node": "Lấy vị trí được duyệt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lấy vị trí được duyệt": {
+      "main": [
+        [
+          {
+            "node": "Lark: đọc tiêu chí",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: đọc tiêu chí": {
+      "main": [
+        [
+          {
+            "node": "Mở vị trí (duyệt rubric)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mở vị trí (duyệt rubric)": {
+      "main": [
+        [
+          {
+            "node": "Lark: đang tuyển",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lark: duyệt chưa đạt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lark: đang tuyển": {
+      "main": [
+        [
+          {
+            "node": "Lark: báo đã mở vị trí",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

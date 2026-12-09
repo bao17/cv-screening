@@ -1,0 +1,3648 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6ae90681e537.docx",
+  "cv_id": "cv_6ae90681e537",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_6ae90681e537.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2354,
+      "output_tokens": 506,
+      "total_tokens": 2860,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 7.97,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Công nghệ thông tin",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Giáo dục Ánh Dương",
+          "title": "Nhân viên part-time vận hành",
+          "start": "06/2025",
+          "end": "nay",
+          "description": "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nhà sách",
+          "role": null,
+          "description": "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "technologies": [
+            "Tableau",
+            "Zapier",
+            "HubSpot",
+            "Google Sheets"
+          ]
+        },
+        {
+          "name": "Dự án cá nhân",
+          "role": null,
+          "description": "- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": [
+            "Postman",
+            "Facebook Graph API",
+            "Google Sheets"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "JavaScript",
+        "n8n",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "TOEIC 750"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)"
+      ]
+    },
+    "contact": {
+      "name": "Ngô Thanh Thảo",
+      "phone": "0900157600",
+      "linkedin": "",
+      "github": "",
+      "web": "",
+      "language": "Tiếng Việt"
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5766,
+          "bm25": 40.218,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4797,
+          "bm25": 15.255,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4419,
+          "bm25": 6.496,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3943,
+          "bm25": 5.469,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3475,
+          "bm25": 6.053,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3571,
+          "bm25": 3.558,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3653,
+          "bm25": 2.039,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3399,
+          "bm25": 5.368,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3448,
+          "bm25": 2.653,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3507,
+          "bm25": 1.861,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.4396,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4173,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4017,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.387,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.354,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2777,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.2611,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2445,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.5011,
+          "bm25": 22.088,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5399,
+          "bm25": 5.265,
+          "rrf": 0.03132,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.5176,
+          "bm25": 4.469,
+          "rrf": 0.03083,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.474,
+          "bm25": 12.333,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4749,
+          "bm25": 5.49,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+            "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 12.881,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4147,
+          "bm25": 10.204,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3166,
+          "bm25": 12.639,
+          "rrf": 0.02886,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3899,
+          "bm25": 3.126,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.499,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4648,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4534,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4122,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.3945,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3528,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3478,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.34,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3061,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.5101,
+          "bm25": 27.515,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.5085,
+          "bm25": 22.216,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4804,
+          "bm25": 17.609,
+          "rrf": 0.0315,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.4851,
+          "bm25": 2.998,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+            "Công nghệ: Postman, Facebook Graph API, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4193,
+          "bm25": 4.98,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.4345,
+          "bm25": 2.619,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4283,
+          "bm25": 2.751,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3827,
+          "bm25": 6.414,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4341,
+          "bm25": 2.619,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.39,
+          "bm25": 4.204,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4121,
+          "bm25": 2.464,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.3997,
+          "bm25": 1.83,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3624,
+          "bm25": 0.93,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3675,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3252,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.2969,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2937,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2889,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.5367,
+          "bm25": 20.007,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5531,
+          "bm25": 6.961,
+          "rrf": 0.03154,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.484,
+          "bm25": 5.202,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4399,
+          "bm25": 13.673,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4301,
+          "bm25": 10.613,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3845,
+          "bm25": 11.092,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3862,
+          "bm25": 7.847,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.4439,
+          "bm25": 2.68,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.417,
+          "bm25": 4.987,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3503,
+          "bm25": 5.641,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.4147,
+          "bm25": 4.545,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4237,
+          "bm25": 2.126,
+          "rrf": 0.02826,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3591,
+          "bm25": 4.652,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2698,
+          "bm25": 3.245,
+          "rrf": 0.02671,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3216,
+          "bm25": 2.359,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3426,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3233,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3016,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.5763,
+          "bm25": 13.362,
+          "rrf": 0.03227,
+          "synonyms": [
+            "dashboard",
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.5273,
+          "bm25": 6.768,
+          "rrf": 0.03126,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4052,
+          "bm25": 16.296,
+          "rrf": 0.0311,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5316,
+          "bm25": 3.948,
+          "rrf": 0.03083,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4035,
+          "bm25": 16.296,
+          "rrf": 0.03062,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+            "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.4335,
+          "bm25": 2.68,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4178,
+          "bm25": 2.334,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3275,
+          "bm25": 12.256,
+          "rrf": 0.02932,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.3643,
+          "bm25": 5.608,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.3302,
+          "bm25": 6.011,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4232,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4069,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3622,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3182,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3013,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.2962,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2709,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2314,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5454,
+          "bm25": 36.448,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5351,
+          "bm25": 21.995,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4651,
+          "bm25": 7.32,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4432,
+          "bm25": 13.685,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4377,
+          "bm25": 7.91,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.449,
+          "bm25": 5.996,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4103,
+          "bm25": 7.819,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4387,
+          "bm25": 5.502,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.422,
+          "bm25": 6.427,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.398,
+          "bm25": 5.469,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3773,
+          "bm25": 4.294,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.3707,
+          "bm25": 5.239,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3546,
+          "bm25": 3.691,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.3895,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3714,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3086,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2673,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5176,
+          "bm25": 3.297,
+          "rrf": 0.03227,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.4606,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.4561,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Postman, Facebook Graph API, Google Sheets"
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4234,
+          "bm25": 9.535,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.3811,
+          "bm25": 5.871,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4041,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.3886,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3881,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.3777,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3748,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3593,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3582,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3462,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3462,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3284,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3031,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.2998,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4812,
+          "bm25": 28.464,
+          "rrf": 0.03252,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4629,
+          "bm25": 27.286,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.513,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4416,
+          "bm25": 20.456,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4164,
+          "bm25": 11.231,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.418,
+          "bm25": 5.943,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.346,
+          "bm25": 10.28,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4141,
+          "bm25": 0.705,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4075,
+          "bm25": 0.774,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3974,
+          "bm25": 5.192,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.3421,
+          "bm25": 5.192,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.3452,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3359,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3324,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.321,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3104,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3042,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.2744,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_6ae90681e537",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:7",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.5211,
+          "bm25": 41.078,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:1",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4862,
+          "bm25": 19.719,
+          "rrf": 0.032,
+          "synonyms": [
+            "báo cáo",
+            "làm việc với khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:3",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4682,
+          "bm25": 30.184,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:skills:0",
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4688,
+          "bm25": 2.116,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_6ae90681e537:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_6ae90681e537:project:1",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "dense_sim": 0.4239,
+          "bm25": 17.475,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:0",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4178,
+          "bm25": 4.938,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:5",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4343,
+          "bm25": 2.416,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:4",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+          "dense_sim": 0.3933,
+          "bm25": 2.766,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:2",
+          "parent": "cv_6ae90681e537:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "dense_sim": 0.3186,
+          "bm25": 5.25,
+          "rrf": 0.02854,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:0",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.3923,
+          "bm25": 0.807,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:activity:0",
+          "parent": "cv_6ae90681e537:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 – 2024)",
+          "dense_sim": 0.3051,
+          "bm25": 3.245,
+          "rrf": 0.02791,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:experience:2",
+          "parent": "cv_6ae90681e537:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.411,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:9",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+          "dense_sim": 0.3808,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:6",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3748,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:certification:0",
+          "parent": "cv_6ae90681e537:certification#0",
+          "text": "Chứng chỉ: TOEIC 750",
+          "dense_sim": 0.3511,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:summary:0",
+          "parent": "cv_6ae90681e537:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:project:8",
+          "parent": "cv_6ae90681e537:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3273,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_6ae90681e537:education:0",
+          "parent": "cv_6ae90681e537:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.2957,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_6ae90681e537",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 56.67,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê SQL cơ bản trong mục kỹ năng, nhưng không có bằng chứng về việc viết truy vấn hay thiết kế bảng phức tạp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1726,
+            "output_tokens": 187,
+            "seconds": 3.08
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.08,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng SQL cơ bản mà không có thông tin về việc viết truy vấn JOIN, GROUP BY hay các truy vấn phức tạp khác.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng Zapier để tự động hóa luồng dữ liệu, nhưng không có bằng chứng cho các luồng tự động đồng bộ dữ liệu phức tạp hơn hoặc nhiều luồng ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2037,
+            "output_tokens": 177,
+            "seconds": 2.81
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.81,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+                "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets."
+            }
+          ],
+          "reasoning": "Ứng viên đã nêu tên công cụ n8n và Zapier, đồng thời có bằng chứng về việc dựng một luồng tự động đồng bộ dữ liệu giữa HubSpot và Google Sheets. Tuy nhiên, không có thông tin về nhiều luồng hoặc pipeline ETL chạy định kỳ, xử lý lỗi, và nêu rõ nguồn và đích dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc gọi API để lấy dữ liệu, nhưng chưa có thông tin về việc tích hợp nhiều API hay xử lý xác thực.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1855,
+            "output_tokens": 145,
+            "seconds": 3.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.03,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+                "Công nghệ: Postman, Facebook Graph API, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            }
+          ],
+          "reasoning": "CV có bằng chứng rõ ràng về việc xử lý dữ liệu lớn trên BigQuery với quy mô cụ thể là 12 GB và 4 triệu dòng.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1868,
+            "output_tokens": 170,
+            "seconds": 3.35
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.35,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard và báo cáo, nhưng chưa có thông tin về việc nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1879,
+            "output_tokens": 162,
+            "seconds": 3.24
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.24,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+                "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 và mức 1, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1879,
+            "output_tokens": 152,
+            "seconds": 2.86
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 2.86,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình JavaScript, nhưng không có bằng chứng cho việc viết script xử lý dữ liệu hay dự án hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1825,
+            "output_tokens": 173,
+            "seconds": 3.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Postman, Facebook Graph API, Google Sheets"
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "Công nghệ: Tableau, Zapier, HubSpot, Google Sheets"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1776,
+            "output_tokens": 162,
+            "seconds": 3.06
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.06,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 4,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 2,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 3,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về phối hợp và làm việc với khách hàng, mức 3 có câu trích về việc thường xuyên làm việc với khách hàng và thuyết trình.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1999,
+            "output_tokens": 250,
+            "seconds": 4.44
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 4,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                },
+                {
+                  "source": 2,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                },
+                {
+                  "source": 3,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 4,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 2,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 3,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.45,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_6ae90681e537:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Postman, Facebook Graph API, Google Sheets",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (06/2025 – nay)\n- Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.\n- Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Tableau, Zapier, HubSpot, Google Sheets",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_6ae90681e537:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 2,
+      "input_tokens": 20607,
+      "output_tokens": 2006
+    },
+    "parallel": 8,
+    "sequential_seconds": 29.34,
+    "seconds": 7.27,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 1,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3763,
+        "output_tokens": 428
+      },
+      "seconds": 2.27
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.51,
+      "reference": "trung bình 59 hồ sơ đã chấm",
+      "total": 56.67,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.2,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.18,
+          "evidence": "Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.99,
+          "evidence": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.97,
+          "evidence": "Dựng luồng Zapier tự động chép đơn hàng mới từ HubSpot sang Google Sheets.",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.46,
+          "evidence": "Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.26,
+          "evidence": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.24,
+          "evidence": "Phỏng vấn 6 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.13,
+          "evidence": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.05,
+          "evidence": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng thương mại điện tử.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 56.67 so với hồ sơ tham chiếu 55.51 (trung bình 59 hồ sơ đã chấm).\nKéo điểm lên: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.2 (\"Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery\"); DA3 Làm việc với API +2.5 (\"Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Shee\"); DA9 Trình bày báo cáo và phối hợp +2.3 (\"Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo ng\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -3.0 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript)); DA2 Tích hợp và tự động hóa luồng dữ liệu -3.0 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng.)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vị trí Data Analyst tại Yspace. Chúng tôi vui mừng thông báo rằng bạn đã được mời tham gia phỏng vấn. Xin vui lòng xác nhận thời gian phỏng vấn vào [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 120,
+      "seconds": 2.42
+    },
+    "hr_summary": "Đề xuất: review | tổng 56.67/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm DA2 mức 2, Assessor mức 1: Ứng viên đã nêu tên công cụ n8n và Zapier, đồng thời có bằng chứng về việc dựng một luồng tự động đồng bộ dữ liệu giữa H\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery\"\n+ Trình bày báo cáo và phối hợp: \"Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\"\n+ Làm việc với API: \"Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Sheets.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng.)\n- Nền tảng lập trình (ghi chú Assessor: Viết script xử lý dữ liệu (Python, JavaScript))\n\nGiải thích: điểm 56.67 so với hồ sơ tham chiếu 55.51 (trung bình 59 hồ sơ đã chấm).\nKéo điểm lên: DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.2 (\"Xử lý 12 GB dữ liệu log truy cập (4 triệu dòng) trên BigQuery\"); DA3 Làm việc với API +2.5 (\"Dùng Postman thử và gọi API Facebook Graph lấy danh sách sản phẩm về Google Shee\"); DA9 Trình bày báo cáo và phối hợp +2.3 (\"Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo ng\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -5.2 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -3.0 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript)); DA2 Tích hợp và tự động hóa luồng dữ liệu -3.0 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng.)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 0.68,
+      "reused": true,
+      "llm_calls": 0
+    },
+    {
+      "node": "index",
+      "seconds": 2.22,
+      "reused": true,
+      "chunks": 18,
+      "embedding_tokens": 0
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.67,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.27,
+      "llm_calls": 9,
+      "input_tokens": 16844,
+      "output_tokens": 1578,
+      "decision": "review",
+      "total": 56.67,
+      "sequential_seconds": 29.34
+    },
+    {
+      "node": "review",
+      "seconds": 2.27,
+      "llm_calls": 2,
+      "input_tokens": 3763,
+      "output_tokens": 428,
+      "reviewed": [
+        "DA1",
+        "DA2"
+      ],
+      "agreed": 1,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 1.08,
+      "llm_calls": 0,
+      "reference": "trung bình 59 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 14.21,
+  "hr_decision": "pass"
+}

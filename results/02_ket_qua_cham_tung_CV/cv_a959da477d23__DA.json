@@ -1,0 +1,3394 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_a959da477d23.pdf",
+  "cv_id": "cv_a959da477d23",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_a959da477d23.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4748,
+      "output_tokens": 1020,
+      "total_tokens": 5768,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 14.53,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Nhân viên bán hàng'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Hệ thống thông tin",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty CP Du lịch Biển Xanh",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "02/2025",
+          "end": "nay",
+          "description": "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        },
+        {
+          "organization": null,
+          "title": "Nhân viên bán hàng",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học",
+          "start": null,
+          "end": "2024",
+          "description": "- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "SQL cơ bản",
+        "BigQuery",
+        "Tự động hóa: n8n",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "TOEIC 650"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6292,
+          "bm25": 36.075,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4446,
+          "bm25": 4.06,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4285,
+          "bm25": 4.318,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3961,
+          "bm25": 5.762,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4405,
+          "bm25": 4.06,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4278,
+          "bm25": 2.507,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3943,
+          "bm25": 2.82,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3019,
+          "bm25": 4.125,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3071,
+          "bm25": 4.04,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3746,
+          "bm25": 2.461,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.362,
+          "bm25": 2.682,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3745,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.3699,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.3016,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.2998,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2699,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5741,
+          "bm25": 15.783,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tự động hóa",
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4741,
+          "bm25": 10.3,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4821,
+          "bm25": 3.029,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4529,
+          "bm25": 3.222,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4084,
+          "bm25": 11.168,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4342,
+          "bm25": 3.691,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 8.668,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.3734,
+          "bm25": 2.512,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4094,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4057,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3839,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3651,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3393,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.2958,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2923,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.292,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4925,
+          "bm25": 15.278,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4595,
+          "bm25": 24.873,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "Postman"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3988,
+          "bm25": 3.377,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4119,
+          "bm25": 1.074,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4062,
+          "bm25": 1.23,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.39,
+          "bm25": 2.466,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4083,
+          "bm25": 1.01,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.325,
+          "bm25": 3.416,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3016,
+          "bm25": 3.487,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3502,
+          "bm25": 2.375,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3556,
+          "bm25": 2.191,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.3907,
+          "bm25": 1.01,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.3486,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3151,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2926,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.2836,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4938,
+          "bm25": 15.167,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6289,
+          "bm25": 9.02,
+          "rrf": 0.03202,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4528,
+          "bm25": 10.549,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4992,
+          "bm25": 7.089,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4439,
+          "bm25": 9.344,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4232,
+          "bm25": 7.994,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4399,
+          "bm25": 7.051,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4321,
+          "bm25": 6.396,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.4112,
+          "bm25": 6.159,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3799,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3791,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.3314,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2833,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2551,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.5048,
+          "bm25": 34.195,
+          "rrf": 0.03227,
+          "synonyms": [
+            "báo cáo",
+            "Power BI",
+            "báo cáo trực quan"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.5904,
+          "bm25": 10.303,
+          "rrf": 0.03178,
+          "synonyms": [
+            "dashboard",
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5472,
+          "bm25": 3.397,
+          "rrf": 0.03105,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4159,
+          "bm25": 10.772,
+          "rrf": 0.03078,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3655,
+          "bm25": 13.856,
+          "rrf": 0.02996,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4147,
+          "bm25": 3.714,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3362,
+          "bm25": 14.145,
+          "rrf": 0.02983,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4232,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4169,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.3989,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3937,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3755,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3386,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3137,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.2937,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.2905,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5707,
+          "bm25": 36.069,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5099,
+          "bm25": 13.32,
+          "rrf": 0.032,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4881,
+          "bm25": 13.465,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4536,
+          "bm25": 12.081,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4522,
+          "bm25": 11.633,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4432,
+          "bm25": 7.563,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.4243,
+          "bm25": 6.755,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4409,
+          "bm25": 4.039,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4203,
+          "bm25": 4.922,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3529,
+          "bm25": 0.866,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.4041,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.364,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.36,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3331,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.3311,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5039,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4059,
+          "bm25": 9.726,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4151,
+          "bm25": 6.198,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3701,
+          "bm25": 9.929,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4328,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.39,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.3567,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3545,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3524,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3508,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3453,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.3337,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3091,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.2993,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.293,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.5822,
+          "bm25": 23.954,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4629,
+          "bm25": 25.706,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.5471,
+          "bm25": 3.429,
+          "rrf": 0.03128,
+          "synonyms": [
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4592,
+          "bm25": 3.984,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5276,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+            "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3532,
+          "bm25": 5.405,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.4235,
+          "bm25": 0.98,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3667,
+          "bm25": 5.294,
+          "rrf": 0.02914,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.4329,
+          "bm25": 0.697,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4163,
+          "bm25": 2.9,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3857,
+          "bm25": 3.377,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4301,
+          "bm25": 0.575,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.4175,
+          "bm25": 0.71,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4235,
+          "bm25": 0.671,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.395,
+          "bm25": 0.755,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3165,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_a959da477d23",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_a959da477d23:experience:1",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.5046,
+          "bm25": 18.385,
+          "rrf": 0.03202,
+          "synonyms": [
+            "báo cáo",
+            "làm việc với khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:10",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4522,
+          "bm25": 24.823,
+          "rrf": 0.03151,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:7",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4232,
+          "bm25": 25.342,
+          "rrf": 0.0311,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:5",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.",
+          "dense_sim": 0.4473,
+          "bm25": 22.281,
+          "rrf": 0.03102,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:3",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4527,
+          "bm25": 9.04,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+            "- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_a959da477d23:skills:0",
+          "parent": "cv_a959da477d23:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.483,
+          "bm25": 1.663,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:8",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4056,
+          "bm25": 10.308,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:9",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4112,
+          "bm25": 10.099,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:0",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "dense_sim": 0.4396,
+          "bm25": 2.205,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:4",
+          "parent": "cv_a959da477d23:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2023 – 2024)",
+          "dense_sim": 0.3691,
+          "bm25": 3.998,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:2",
+          "parent": "cv_a959da477d23:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.458,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:11",
+          "parent": "cv_a959da477d23:experience#3",
+          "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4181,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:summary:0",
+          "parent": "cv_a959da477d23:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3498,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:experience:6",
+          "parent": "cv_a959da477d23:experience#2",
+          "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "dense_sim": 0.3488,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:certification:0",
+          "parent": "cv_a959da477d23:certification#0",
+          "text": "Chứng chỉ: TOEIC 650",
+          "dense_sim": 0.3455,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_a959da477d23:education:0",
+          "parent": "cv_a959da477d23:education#0",
+          "text": "Học vấn: Hệ thống thông tin (2021 – 2025)",
+          "dense_sim": 0.3075,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_a959da477d23",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 55.0,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL cơ bản trong mục kỹ năng, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1592,
+            "output_tokens": 180,
+            "seconds": 4.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng SQL cơ bản mà không có thông tin về việc viết truy vấn hay thiết kế bảng, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: n8n"
+            }
+          ],
+          "reasoning": "CV có đề cập đến công cụ n8n, nhưng không có bằng chứng về việc dựng luồng tự động đồng bộ dữ liệu hay pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1863,
+            "output_tokens": 148,
+            "seconds": 4.21
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự động hóa: n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: n8n"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.21,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: n8n"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê công cụ n8n mà không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu giữa hai ứng dụng, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "reasoning": "CV có nhắc đến API và có kinh nghiệm gọi API để lấy dữ liệu, nhưng không có bằng chứng về việc tích hợp nhiều API hay xử lý xác thực.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1678,
+            "output_tokens": 155,
+            "seconds": 4.31
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            },
+            {
+              "source": 2,
+              "text": "Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.31,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#2",
+              "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và xử lý dữ liệu cụ thể, nhưng thiếu thông tin về quy mô dữ liệu và kho dữ liệu đám mây.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1930,
+            "output_tokens": 160,
+            "seconds": 4.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "BigQuery"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:experience#3",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+            },
+            {
+              "source": 2,
+              "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            },
+            {
+              "source": 2,
+              "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có báo cáo trên Power BI, mức 2 có dashboard Metabase, và mức 3 cũng có dashboard Metabase phục vụ người dùng thật và cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2004,
+            "output_tokens": 219,
+            "seconds": 5.6
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+            },
+            {
+              "source": 2,
+              "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            },
+            {
+              "source": 2,
+              "text": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.6,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:experience#2",
+              "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#3",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database', nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hoặc tự thiết kế hệ thống dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1981,
+            "output_tokens": 151,
+            "seconds": 4.25
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.25,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#3",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê ngôn ngữ lập trình mà không có bằng chứng về việc viết script xử lý dữ liệu hay dự án hoàn chỉnh.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1570,
+            "output_tokens": 130,
+            "seconds": 3.79
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.79,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            },
+            {
+              "source": 3,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với mức cao nhất là mức 3 do đã làm việc với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1976,
+            "output_tokens": 195,
+            "seconds": 5.12
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            },
+            {
+              "source": 3,
+              "text": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.12,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:experience#3",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+                "- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu tự nhận 'giao tiếp tốt'. Mức 2 có câu về việc làm việc với khách hàng và dẫn họp. Mức 3 không có thêm điều kiện nào khác cần chứng minh.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1933,
+            "output_tokens": 192,
+            "seconds": 4.72
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 4.72,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_a959da477d23:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Du lịch Biển Xanh (02/2025 – nay)\n- Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#3",
+              "text": "Kinh nghiệm: Dự án cá nhân (2024 – 2025)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_a959da477d23:experience#2",
+              "text": "Kinh nghiệm: Đồ án môn học (? – 2024)\n- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ.\n- Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+                "- Làm báo cáo trực quan trên Power BI về hành vi mua hàng của khách bán lẻ."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 2,
+      "input_tokens": 19982,
+      "output_tokens": 1875
+    },
+    "parallel": 8,
+    "sequential_seconds": 41.24,
+    "seconds": 8.52,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 2,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3455,
+        "output_tokens": 345
+      },
+      "seconds": 1.75
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.92,
+      "reference": "trung bình 32 hồ sơ đã chấm",
+      "total": 55.0,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.79,
+          "evidence": "Kỹ năng: SQL cơ bản, BigQuery, Tự động hóa: n8n, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.48,
+          "evidence": "Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.97,
+          "evidence": "Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheets.",
+          "missing_for_next": "Không có bằng chứng về việc tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.92,
+          "evidence": "Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.81,
+          "evidence": "Kỹ năng: SQL cơ bản, BigQuery",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.4,
+          "evidence": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.34,
+          "evidence": "Tự động hóa: n8n",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.77,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.04,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 3,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 55.0 so với hồ sơ tham chiếu 52.92 (trung bình 32 hồ sơ đã chấm).\nKéo điểm lên: DA5 Báo cáo và dashboard +4.5 (\"Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động \"); DA3 Làm việc với API +3.0 (\"Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheet\"); DA8 Hiểu biết vận hành và quản trị doanh nghiệp +2.9 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ t\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.8 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -2.8 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript)); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.3 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 55.0/100 (rubric 0.1.3-draft)\n+ Báo cáo và dashboard: \"Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\"\n+ Hiểu biết vận hành và quản trị doanh nghiệp: \"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ trợ nhân viên dùng hằng ngày.\"\n+ Trình bày báo cáo và phối hợp: \"Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Phân tích yêu cầu và thiết kế hệ thống dữ liệu (ghi chú Assessor: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống)\n\nGiải thích: điểm 55.0 so với hồ sơ tham chiếu 52.92 (trung bình 32 hồ sơ đã chấm).\nKéo điểm lên: DA5 Báo cáo và dashboard +4.5 (\"Xây 5 dashboard Metabase cho phòng kinh doanh và ban giám đốc, cập nhật tự động \"); DA3 Làm việc với API +3.0 (\"Dùng Postman thử và gọi Google Sheets API lấy danh sách sản phẩm về Google Sheet\"); DA8 Hiểu biết vận hành và quản trị doanh nghiệp +2.9 (\"Cấu hình và vận hành Odoo (bán hàng, kho) cho Công ty TNHH Bán lẻ Sông Hàn, hỗ t\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.8 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA7 Nền tảng lập trình -2.8 (còn thiếu: Viết script xử lý dữ liệu (Python, JavaScript)); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.3 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (73.33 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA2"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 20.62,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4748,
+      "output_tokens": 1020
+    },
+    {
+      "node": "index",
+      "seconds": 0.55,
+      "reused": false,
+      "chunks": 16,
+      "embedding_tokens": 865
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.23,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 8.52,
+      "llm_calls": 9,
+      "input_tokens": 16527,
+      "output_tokens": 1530,
+      "decision": "review",
+      "total": 55.0,
+      "sequential_seconds": 41.24
+    },
+    {
+      "node": "review",
+      "seconds": 1.75,
+      "llm_calls": 2,
+      "input_tokens": 3455,
+      "output_tokens": 345,
+      "reviewed": [
+        "DA1",
+        "DA2"
+      ],
+      "agreed": 2,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.11,
+      "llm_calls": 0,
+      "reference": "trung bình 32 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 31.81
+}

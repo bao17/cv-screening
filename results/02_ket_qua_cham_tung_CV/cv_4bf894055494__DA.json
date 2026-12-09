@@ -1,0 +1,3635 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_4bf894055494.pdf",
+  "cv_id": "cv_4bf894055494",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_4bf894055494.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4960,
+      "output_tokens": 1237,
+      "total_tokens": 6197,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 25.94,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Nhân viên phục vụ'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Quản trị kinh doanh",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty CP Thương mại Phú Lộc",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "05/2025",
+          "end": "nay",
+          "description": "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày."
+        },
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý mỹ phẩm",
+          "role": null,
+          "description": "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "JavaScript",
+        "Tự động hóa: Make",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Power BI",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": [
+        "Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5745,
+          "bm25": 34.6,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.508,
+          "bm25": 21.768,
+          "rrf": 0.032,
+          "synonyms": [
+            "cơ sở dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.5069,
+          "bm25": 25.977,
+          "rrf": 0.032,
+          "synonyms": [
+            "window function"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.455,
+          "bm25": 3.293,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4364,
+          "bm25": 4.124,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4185,
+          "bm25": 2.97,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4037,
+          "bm25": 3.008,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3808,
+          "bm25": 7.677,
+          "rrf": 0.02914,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4217,
+          "bm25": 2.23,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4279,
+          "bm25": 1.949,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2793,
+          "bm25": 5.673,
+          "rrf": 0.02854,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3946,
+          "bm25": 2.875,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3859,
+          "bm25": 2.512,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3858,
+          "bm25": 2.128,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3976,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2899,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2756,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2515,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5521,
+          "bm25": 16.252,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tự động hóa",
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.5445,
+          "bm25": 19.595,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4715,
+          "bm25": 10.142,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4706,
+          "bm25": 10.418,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4546,
+          "bm25": 8.915,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4432,
+          "bm25": 11.533,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.4793,
+          "bm25": 4.417,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4863,
+          "bm25": 3.191,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.33,
+          "bm25": 11.598,
+          "rrf": 0.02903,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4502,
+          "bm25": 4.455,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4327,
+          "bm25": 4.512,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4505,
+          "bm25": 3.345,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.407,
+          "bm25": 8.72,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4163,
+          "bm25": 3.767,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3829,
+          "bm25": 0.903,
+          "rrf": 0.02685,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3365,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2838,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2637,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.5265,
+          "bm25": 14.367,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4802,
+          "bm25": 15.183,
+          "rrf": 0.03252,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4501,
+          "bm25": 0.974,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4181,
+          "bm25": 3.338,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4446,
+          "bm25": 2.357,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3952,
+          "bm25": 4.688,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4005,
+          "bm25": 3.17,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4323,
+          "bm25": 1.485,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4153,
+          "bm25": 2.477,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.4167,
+          "bm25": 1.472,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.411,
+          "bm25": 1.504,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3899,
+          "bm25": 2.508,
+          "rrf": 0.02862,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3572,
+          "bm25": 2.649,
+          "rrf": 0.02848,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.3922,
+          "bm25": 1.017,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3886,
+          "bm25": 1.256,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2988,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2956,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2451,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5384,
+          "bm25": 16.169,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.483,
+          "bm25": 15.888,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5697,
+          "bm25": 7.494,
+          "rrf": 0.03132,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.516,
+          "bm25": 9.336,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4644,
+          "bm25": 14.765,
+          "rrf": 0.03058,
+          "synonyms": [
+            "làm sạch dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4792,
+          "bm25": 8.511,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.5032,
+          "bm25": 7.175,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4698,
+          "bm25": 7.425,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4339,
+          "bm25": 10.975,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4401,
+          "bm25": 7.187,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4482,
+          "bm25": 5.575,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.445,
+          "bm25": 4.175,
+          "rrf": 0.02798,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4383,
+          "bm25": 6.279,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3427,
+          "bm25": 2.195,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3389,
+          "bm25": 2.672,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2765,
+          "bm25": 3.103,
+          "rrf": 0.02633,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3165,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2864,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.6319,
+          "bm25": 18.264,
+          "rrf": 0.03279,
+          "synonyms": [
+            "dashboard",
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.529,
+          "bm25": 7.018,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4377,
+          "bm25": 13.075,
+          "rrf": 0.03126,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.4885,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4474,
+          "bm25": 13.661,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4014,
+          "bm25": 1.904,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4234,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4166,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4042,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3945,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3926,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3753,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3666,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3626,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2925,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2841,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2794,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2396,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.5848,
+          "bm25": 37.594,
+          "rrf": 0.03279,
+          "synonyms": [
+            "thiết kế hệ thống dữ liệu",
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5506,
+          "bm25": 35.437,
+          "rrf": 0.03226,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5308,
+          "bm25": 23.82,
+          "rrf": 0.03175,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5127,
+          "bm25": 13.92,
+          "rrf": 0.03078,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.5047,
+          "bm25": 15.019,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4492,
+          "bm25": 15.065,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4545,
+          "bm25": 5.94,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4489,
+          "bm25": 7.64,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4436,
+          "bm25": 7.709,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4032,
+          "bm25": 10.82,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3926,
+          "bm25": 9.281,
+          "rrf": 0.02804,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4329,
+          "bm25": 4.069,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4276,
+          "bm25": 4.715,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4149,
+          "bm25": 4.913,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4328,
+          "bm25": 3.898,
+          "rrf": 0.02742,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3046,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2762,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2696,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4861,
+          "bm25": 16.133,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5204,
+          "bm25": 3.038,
+          "rrf": 0.03202,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4363,
+          "bm25": 4.679,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4225,
+          "bm25": 5.357,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3907,
+          "bm25": 2.217,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.3792,
+          "bm25": 2.002,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4126,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.3834,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.3758,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.367,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.3653,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3536,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3412,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3222,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2855,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2804,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.264,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2306,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.6033,
+          "bm25": 21.779,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.537,
+          "bm25": 12.591,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4631,
+          "bm25": 25.304,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.4814,
+          "bm25": 17.78,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4987,
+          "bm25": 5.625,
+          "rrf": 0.03055,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+            "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "matched_lines": [
+            "Học vấn: Quản trị kinh doanh (2021 – 2025)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.4668,
+          "bm25": 4.091,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.443,
+          "bm25": 6.939,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3821,
+          "bm25": 14.303,
+          "rrf": 0.02861,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4467,
+          "bm25": 0.917,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.4537,
+          "bm25": 0.777,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4182,
+          "bm25": 4.661,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4533,
+          "bm25": 0.814,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.4591,
+          "bm25": 0.702,
+          "rrf": 0.02786,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3913,
+          "bm25": 5.239,
+          "rrf": 0.02786,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4351,
+          "bm25": 0.917,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.4168,
+          "bm25": 0.722,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5152,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.2785,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_4bf894055494",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:0",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4651,
+          "bm25": 9.434,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:6",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4507,
+          "bm25": 9.779,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:5",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+          "dense_sim": 0.4604,
+          "bm25": 5.963,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:1",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4153,
+          "bm25": 18.229,
+          "rrf": 0.03068,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:skills:0",
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.472,
+          "bm25": 1.661,
+          "rrf": 0.03002,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "matched_lines": [
+            "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_4bf894055494:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_4bf894055494:experience:7",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4415,
+          "bm25": 9.252,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:3",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "dense_sim": 0.4488,
+          "bm25": 2.1,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:2",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "dense_sim": 0.3991,
+          "bm25": 3.329,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:10",
+          "parent": "cv_4bf894055494:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3235,
+          "bm25": 3.976,
+          "rrf": 0.02831,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:0",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3524,
+          "bm25": 2.912,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:activity:0",
+          "parent": "cv_4bf894055494:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tiếng Anh (2022 - 2024)",
+          "dense_sim": 0.3126,
+          "bm25": 3.103,
+          "rrf": 0.02769,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:4",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "dense_sim": 0.372,
+          "bm25": 1.402,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:project:2",
+          "parent": "cv_4bf894055494:project#0",
+          "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3095,
+          "bm25": 2.392,
+          "rrf": 0.02711,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:education:0",
+          "parent": "cv_4bf894055494:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.341,
+          "bm25": 1.632,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:1",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "dense_sim": 0.48,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:8",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4521,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_4bf894055494:experience:9",
+          "parent": "cv_4bf894055494:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4388,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_4bf894055494:summary:0",
+          "parent": "cv_4bf894055494:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3496,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_4bf894055494",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 91.67,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            },
+            {
+              "source": 2,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            }
+          ],
+          "reasoning": "CV chứng minh được kỹ năng SQL cơ bản, viết truy vấn dùng window function và thiết kế hệ thống dữ liệu, đáp ứng đầy đủ yêu cầu của mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2029,
+            "output_tokens": 287,
+            "seconds": 6.9
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+                },
+                {
+                  "source": 2,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            },
+            {
+              "source": 2,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 2,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.9,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Make"
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng công cụ Make cho tự động hóa và xây dựng luồng Power Automate để đồng bộ dữ liệu, đáp ứng đầy đủ các yêu cầu cho mức 1, 2 và 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2179,
+            "output_tokens": 212,
+            "seconds": 5.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự động hóa: Make"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tự động hóa: Make"
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.2,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            },
+            {
+              "source": 1,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có nhắc đến 'REST API', mức 2 có mô tả việc gọi API để lấy dữ liệu, và mức 3 có đủ điều kiện về tích hợp API và xử lý xác thực, phân trang, lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1978,
+            "output_tokens": 196,
+            "seconds": 4.93
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            },
+            {
+              "source": 1,
+              "text": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.93,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2063,
+            "output_tokens": 191,
+            "seconds": 4.81
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "SQL cơ bản, Pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                },
+                {
+                  "source": 1,
+                  "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            },
+            {
+              "source": 1,
+              "text": "Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.82,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.",
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Power BI"
+            },
+            {
+              "source": 1,
+              "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            },
+            {
+              "source": 1,
+              "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có công cụ BI được nêu, mức 2 có báo cáo cụ thể, và mức 3 có dashboard cập nhật định kỳ phục vụ cho quyết định.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2087,
+            "output_tokens": 202,
+            "seconds": 4.99
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Power BI"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Power BI"
+            },
+            {
+              "source": 1,
+              "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            },
+            {
+              "source": 1,
+              "text": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.99,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            }
+          ],
+          "reasoning": "CV có đầy đủ bằng chứng cho cả 3 mức. Mức 1 có câu trích về phân tích yêu cầu và thiết kế database. Mức 2 có câu trích về thiết kế mô hình dữ liệu và thu thập yêu cầu. Mức 3 cũng có câu trích về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2166,
+            "output_tokens": 255,
+            "seconds": 6.23
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            },
+            {
+              "source": 1,
+              "text": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.23,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức độ, từ việc liệt kê ngôn ngữ lập trình, viết script xử lý dữ liệu đến phát triển công cụ có mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2048,
+            "output_tokens": 230,
+            "seconds": 5.61
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.61,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn liên quan đến hệ thống quản trị doanh nghiệp và có quan tâm tới quản trị doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2003,
+            "output_tokens": 161,
+            "seconds": 4.13
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.14,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+                "- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:education#0",
+              "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+              "matched_lines": [
+                "Học vấn: Quản trị kinh doanh (2021 – 2025)"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng giao tiếp tốt, nhưng không có bằng chứng cụ thể về việc trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2143,
+            "output_tokens": 150,
+            "seconds": 4.0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_4bf894055494:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty CP Thương mại Phú Lộc (05/2025 – nay)\n- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+              "matched_lines": [
+                "- Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 4 triệu dòng đơn hàng."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:project#0",
+              "text": "Dự án: Hệ thống quản lý mỹ phẩm\n- Vẽ ERD 8 thực thể cho hệ thống quản lý bán lẻ trong đồ án Phân tích thiết kế hệ thống.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_4bf894055494:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Make, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 18696,
+      "output_tokens": 1884
+    },
+    "parallel": 8,
+    "sequential_seconds": 46.82,
+    "seconds": 8.16,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.28,
+      "reference": "trung bình 27 hồ sơ đã chấm",
+      "total": 91.67,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.64,
+          "evidence": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 8.33,
+          "evidence": "Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.59,
+          "evidence": "Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 5.06,
+          "evidence": "Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết kế ERD, dựng cơ sở dữ liệu và bàn giao.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.44,
+          "evidence": "Xây 5 dashboard Looker Studio cho phòng kinh doanh và ban giám đốc, cập nhật tự động hằng ngày, dùng trong họp giao ban tuần.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.07,
+          "evidence": "Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/thuylinh-da/price-tracker.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.48,
+          "evidence": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.99,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.74,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 71.67,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 76.67,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 3,
+              "to": 0
+            }
+          ],
+          "levels": 3,
+          "new_total": 76.67,
+          "new_decision": "reject_flag"
+        }
+      ],
+      "check": -0.0,
+      "text": "Giải thích: điểm 91.67 so với hồ sơ tham chiếu 52.28 (trung bình 27 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.6 (\"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu th\"); DA3 Làm việc với API +8.3 (\"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.6 (\"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base v\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -1.0 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 0 (còn 71.67 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 3 mức."
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vị trí Data Analyst tại Yspace. Chúng tôi rất vui mừng thông báo rằng bạn đã được mời tham gia phỏng vấn. Xin vui lòng xác nhận thời gian phỏng vấn vào [thời gian phỏng vấn]. \n\nChúng tôi mong chờ được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 126,
+      "seconds": 2.64
+    },
+    "hr_summary": "Đề xuất: pass | tổng 91.67/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu thập yêu cầu với chủ doanh nghiệp, thiết k\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base về Lark Base, có nhánh xử lý lỗi và gửi c\"\n+ Làm việc với API: \"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\"\n- Trình bày báo cáo và phối hợp (ghi chú Assessor: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\n\nGiải thích: điểm 91.67 so với hồ sơ tham chiếu 52.28 (trung bình 27 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.6 (\"Tự thiết kế hệ thống dữ liệu bán hàng cho Công ty TNHH Logistics Tiên Sa: thu th\"); DA3 Làm việc với API +8.3 (\"Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.6 (\"Xây 6 luồng Power Automate chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Lark Base v\")\nKéo điểm xuống: DA9 Trình bày báo cáo và phối hợp -1.0 (còn thiếu: Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 3 xuống 0 (còn 71.67 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 3 mức.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 29.34,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4960,
+      "output_tokens": 1237
+    },
+    {
+      "node": "index",
+      "seconds": 0.52,
+      "reused": false,
+      "chunks": 18,
+      "embedding_tokens": 1200
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.28,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 8.17,
+      "llm_calls": 9,
+      "input_tokens": 18696,
+      "output_tokens": 1884,
+      "decision": "pass",
+      "total": 91.67,
+      "sequential_seconds": 46.82
+    },
+    {
+      "node": "explain",
+      "seconds": 0.16,
+      "llm_calls": 0,
+      "reference": "trung bình 27 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.65,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 126
+    }
+  ],
+  "seconds": 41.12
+}

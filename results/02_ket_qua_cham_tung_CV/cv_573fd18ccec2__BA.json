@@ -1,0 +1,1857 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_573fd18ccec2.docx",
+  "cv_id": "cv_573fd18ccec2",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_573fd18ccec2.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2136,
+      "output_tokens": 203,
+      "total_tokens": 2339,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 3.63,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Công nghệ thông tin",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Bán lẻ Sông Hàn",
+          "title": "Nhân viên part-time vận hành",
+          "start": "01/2025",
+          "end": "nay",
+          "description": "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "IELTS 6.5"
+      ],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4794,
+          "bm25": 15.397,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.4413,
+          "bm25": 16.683,
+          "rrf": 0.03252,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "matched_lines": [
+            "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3761,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.373,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3066,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.2375,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.5878,
+          "bm25": 11.673,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.414,
+          "bm25": 24.178,
+          "rrf": 0.03252,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3736,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.3189,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3163,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2577,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4183,
+          "bm25": 18.887,
+          "rrf": 0.03279,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.384,
+          "bm25": 2.285,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3265,
+          "bm25": 8.774,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.4074,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3426,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.2984,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.5191,
+          "bm25": 23.741,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4265,
+          "bm25": 9.613,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3801,
+          "bm25": 2.546,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.368,
+          "bm25": 1.55,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3438,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.2123,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4027,
+          "bm25": 10.866,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3042,
+          "bm25": 5.319,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.3285,
+          "bm25": 2.935,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3656,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.2979,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.5508,
+          "bm25": 34.095,
+          "rrf": 0.03279,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "matched_lines": [
+            "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3459,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.3367,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.3354,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3241,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3146,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_573fd18ccec2",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_573fd18ccec2:certification:0",
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "dense_sim": 0.3823,
+          "bm25": 15.019,
+          "rrf": 0.03227,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_573fd18ccec2:certification#0",
+          "text": "Chứng chỉ: IELTS 6.5",
+          "matched_lines": [
+            "Chứng chỉ: IELTS 6.5"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_573fd18ccec2:skills:0",
+          "parent": "cv_573fd18ccec2:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.4101,
+          "bm25": 3.003,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:summary:0",
+          "parent": "cv_573fd18ccec2:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3881,
+          "bm25": 2.492,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:education:0",
+          "parent": "cv_573fd18ccec2:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3676,
+          "bm25": 7.505,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:experience:0",
+          "parent": "cv_573fd18ccec2:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "dense_sim": 0.3715,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_573fd18ccec2:activity:0",
+          "parent": "cv_573fd18ccec2:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 – 2024)",
+          "dense_sim": 0.2377,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_573fd18ccec2",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 46.67,
+    "system_decision": "reject",
+    "decision": "reject",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            },
+            {
+              "source": 2,
+              "text": "tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1663,
+            "output_tokens": 162,
+            "seconds": 4.26
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Có sản phẩm đầu ra (BRD, SRS, backlog) hoặc nhiều dự án hoặc làm với khách hàng thật."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            },
+            {
+              "source": 2,
+              "text": "tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.26,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_573fd18ccec2:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+              "matched_lines": [
+                "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "reasoning": "CV có nhắc đến việc tiếp nhận yêu cầu thay đổi từ khách hàng, nhưng không có thông tin về việc thu thập, phân tích yêu cầu cho một dự án cụ thể hoặc sản phẩm đầu ra như BRD, SRS.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ vẽ quy trình mà không có bằng chứng về việc vẽ quy trình cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1569,
+            "output_tokens": 141,
+            "seconds": 3.56
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.56,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_573fd18ccec2:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê các công cụ vẽ quy trình như Draw.io và BPMN, nhưng không có thông tin về việc đã vẽ quy trình nghiệp vụ cụ thể nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "viết tài liệu"
+            }
+          ],
+          "reasoning": "CV chỉ nêu chung chung về việc viết tài liệu mà không có bằng chứng cụ thể nào về tài liệu đã viết.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1555,
+            "output_tokens": 129,
+            "seconds": 3.59
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "viết tài liệu"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.59,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến việc phát triển kỹ năng viết tài liệu mà không nêu rõ loại tài liệu cụ thể nào đã được viết, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, đáp ứng yêu cầu mức 1.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1523,
+            "output_tokens": 142,
+            "seconds": 3.74
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.74,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao, SQL hay phân tích dữ liệu để đưa ra kết luận hoặc khuyến nghị.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 3 được chứng minh bằng câu trích rõ ràng về việc làm việc trực tiếp với khách hàng và xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1593,
+            "output_tokens": 194,
+            "seconds": 4.99
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            },
+            {
+              "source": 1,
+              "text": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 4.99,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Bán lẻ Sông Hàn (01/2025 – nay)\n- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+              "matched_lines": [
+                "- Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Công nghệ thông tin (2021 – 2025)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'công nghệ thông tin' trong bảng mức 3.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Công nghệ thông tin (2021 – 2025)"
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Công nghệ thông tin (2021 – 2025)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:education#0",
+              "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_573fd18ccec2:certification#0",
+              "text": "Chứng chỉ: IELTS 6.5",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng nào cho các mức độ tự học và tiếp thu kiến thức mới.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1601,
+            "output_tokens": 120,
+            "seconds": 3.27
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có câu trích nào chứng minh tự nhận 'ham học hỏi'"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có khóa học hoặc chứng chỉ ngoài chương trình chính khóa"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 7.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_573fd18ccec2:certification#0",
+              "text": "Chứng chỉ: IELTS 6.5",
+              "matched_lines": [
+                "Chứng chỉ: IELTS 6.5"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 4,
+      "input_tokens": 17317,
+      "output_tokens": 1681
+    },
+    "parallel": 8,
+    "sequential_seconds": 27.21,
+    "seconds": 7.08,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 3,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6310,
+        "output_tokens": 655
+      },
+      "seconds": 3.02
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.88,
+      "reference": "trung bình 51 hồ sơ đã chấm",
+      "total": 46.67,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.31,
+          "evidence": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.31,
+          "evidence": "Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.4,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.24,
+          "evidence": "viết tài liệu",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -2.75,
+          "evidence": "",
+          "missing_for_next": "Không có câu trích nào chứng minh tự nhận 'ham học hỏi'",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.42,
+          "evidence": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.25,
+          "evidence": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.33,
+          "evidence": "tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.",
+          "missing_for_next": "Có sản phẩm đầu ra (BRD, SRS, backlog) hoặc nhiều dự án hoặc làm với khách hàng thật.",
+          "method": "llm",
+          "reviewed": true
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 4,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 46.67 so với hồ sơ tham chiếu 55.88 (trung bình 51 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +4.3 (\"Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh gi\"); BA7 Ngành học phù hợp +2.2 (\"Học vấn: Công nghệ thông tin (2021 – 2025)\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.3 (\"tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo ngư\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.3 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA5 Cải tiến quy trình, giải quyết vấn đề -3.4; BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.2 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: nếu BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "template_fallback",
+    "email": {
+      "subject": "[Yspace] Kết quả ứng tuyển vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian quan tâm và ứng tuyển vị trí Business Analyst (Intern) tại Yspace. Sau khi cân nhắc, chúng tôi rất tiếc chưa thể tiếp tục với hồ sơ của bạn ở đợt tuyển dụng này.\n\nChúng tôi trân trọng sự quan tâm của bạn dành cho Yspace và mong có dịp đồng hành cùng bạn ở những cơ hội phù hợp hơn trong tương lai. Chúc bạn nhiều sức khỏe và thành công.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "rejected_llm_email": {
+      "subject": "Kết quả tuyển dụng vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Sau khi xem xét, chúng tôi rất tiếc phải thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi đánh giá cao thời gian và nỗ lực của bạn trong quá trình ứng tuyển và chúc bạn thành công trong những cơ hội tiếp theo.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [
+      "Thư gửi ứng viên không được nêu nhận xét hồ sơ hay lý do đậu/rớt"
+    ],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 123,
+      "seconds": 2.42
+    },
+    "hr_summary": "Đề xuất: reject | tổng 46.67/100 (rubric 0.1.3-draft)\nReviewer (gpt-4o) chấm BA1 mức 1, Assessor mức 2: CV có nhắc đến việc tiếp nhận yêu cầu thay đổi từ khách hàng, nhưng không có thông tin về việc thu thập, phân tích yêu c\n+ Làm việc với khách hàng và xử lý phản hồi: \"Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạ\"\n+ Ngành học phù hợp: \"Học vấn: Công nghệ thông tin (2021 – 2025)\"\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo người dùng.\"\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n\nGiải thích: điểm 46.67 so với hồ sơ tham chiếu 55.88 (trung bình 51 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +4.3 (\"Làm việc trực tiếp với khách hàng hằng tuần: tiếp nhận yêu cầu thay đổi, đánh gi\"); BA7 Ngành học phù hợp +2.2 (\"Học vấn: Công nghệ thông tin (2021 – 2025)\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.3 (\"tiếp nhận yêu cầu thay đổi, đánh giá ảnh hưởng, hỗ trợ triển khai và đào tạo ngư\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.3 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA5 Cải tiến quy trình, giải quyết vấn đề -3.4; BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.2 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nPhản thực: nếu BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 3.71,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2136,
+      "output_tokens": 203
+    },
+    {
+      "node": "index",
+      "seconds": 0.67,
+      "reused": false,
+      "chunks": 6,
+      "embedding_tokens": 240
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.32,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 7.08,
+      "llm_calls": 7,
+      "input_tokens": 11007,
+      "output_tokens": 1026,
+      "decision": "reject",
+      "total": 46.67,
+      "sequential_seconds": 27.21
+    },
+    {
+      "node": "review",
+      "seconds": 3.02,
+      "llm_calls": 4,
+      "input_tokens": 6310,
+      "output_tokens": 655,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 3,
+      "decision_before": "reject",
+      "decision": "reject"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.07,
+      "llm_calls": 0,
+      "reference": "trung bình 51 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.43,
+      "mode": "template_fallback",
+      "llm_calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 123
+    }
+  ],
+  "seconds": 17.32
+}

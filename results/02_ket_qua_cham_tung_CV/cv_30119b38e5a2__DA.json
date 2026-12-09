@@ -1,0 +1,1981 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_30119b38e5a2.pdf",
+  "cv_id": "cv_30119b38e5a2",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_30119b38e5a2.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4051,
+      "output_tokens": 385,
+      "total_tokens": 4436,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 5.82,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Content collaborator'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Looking for an internship to sharpen my data processing and visualization skills.",
+      "education": [
+        {
+          "school": "Duy Tan University",
+          "major": "Statistics",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Hat Moc Coffee",
+          "title": "Data Collaborator",
+          "start": "05/2025",
+          "end": "present",
+          "description": "- Attended weekly team meetings and updated task progress."
+        },
+        {
+          "organization": "Da Nang Student News",
+          "title": "Content collaborator",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "cosmetics management system",
+          "role": null,
+          "description": "- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Tested features and fixed bugs before the final defense.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "SQL (basic)",
+        "Good communication, teamwork",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.5248,
+          "bm25": 19.879,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4007,
+          "bm25": 3.337,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.2897,
+          "bm25": 6.711,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3388,
+          "bm25": 6.117,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2787,
+          "bm25": 3.833,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.284,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4506,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.45,
+          "bm25": 11.077,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.4147,
+          "bm25": 10.151,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2874,
+          "bm25": 3.833,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3259,
+          "bm25": 3.588,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.3388,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2705,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3413,
+          "bm25": 9.006,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.351,
+          "bm25": 6.107,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3057,
+          "bm25": 6.711,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2701,
+          "bm25": 3.833,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.3568,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.2911,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2796,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5217,
+          "bm25": 21.845,
+          "rrf": 0.03279,
+          "synonyms": [
+            "data processing"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3823,
+          "bm25": 15.226,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.301,
+          "bm25": 3.588,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2926,
+          "bm25": 3.833,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4353,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3256,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.2951,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.5035,
+          "bm25": 24.214,
+          "rrf": 0.03279,
+          "synonyms": [
+            "visualization"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "matched_lines": [
+            "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3841,
+          "bm25": 7.672,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3312,
+          "bm25": 3.588,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.312,
+          "bm25": 6.667,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4485,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3327,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.3282,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.4306,
+          "bm25": 8.308,
+          "rrf": 0.03227,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3712,
+          "bm25": 12.852,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3598,
+          "bm25": 12.029,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3749,
+          "bm25": 7.613,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4253,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3315,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.3065,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4683,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3264,
+          "bm25": 3.833,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3386,
+          "bm25": 3.588,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3925,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.3699,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3573,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2827,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.4733,
+          "bm25": 35.415,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4685,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Tested features and fixed bugs before the final defense.",
+          "matched_lines": [
+            "- ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+          ]
+        },
+        {
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3415,
+          "bm25": 16.749,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.3289,
+          "bm25": 1.217,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.3225,
+          "bm25": 1.013,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.3733,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2857,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_30119b38e5a2",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_30119b38e5a2:skills:0",
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "dense_sim": 0.4833,
+          "bm25": 5.7,
+          "rrf": 0.03252,
+          "synonyms": [
+            "communication"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:0",
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "dense_sim": 0.4917,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_30119b38e5a2:skills#0",
+          "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_30119b38e5a2:experience#0",
+          "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+          "matched_lines": [
+            "- Attended weekly team meetings and updated task progress."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_30119b38e5a2:project:1",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3511,
+          "bm25": 3.833,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:project:0",
+          "parent": "cv_30119b38e5a2:project#0",
+          "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "dense_sim": 0.3145,
+          "bm25": 3.588,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:experience:1",
+          "parent": "cv_30119b38e5a2:experience#1",
+          "text": "Kinh nghiệm: Content collaborator tại Da Nang Student News (2023 – 2024)",
+          "dense_sim": 0.4266,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:summary:0",
+          "parent": "cv_30119b38e5a2:summary#0",
+          "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+          "dense_sim": 0.359,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_30119b38e5a2:education:0",
+          "parent": "cv_30119b38e5a2:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2726,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_30119b38e5a2",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 15.0,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "DA2",
+      "DA3"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL (basic)"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL ở mức cơ bản mà không có bằng chứng cho các yêu cầu cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1528,
+            "output_tokens": 140,
+            "seconds": 3.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL (basic)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL (basic)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:skills#0",
+              "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp thông tin về công cụ tích hợp và tự động hóa luồng dữ liệu.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1550,
+            "output_tokens": 146,
+            "seconds": 3.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự)"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:skills#0",
+              "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến việc tích hợp và tự động hóa luồng dữ liệu, không nêu tên công cụ hay mô tả công việc liên quan.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bất kỳ thông tin nào liên quan đến việc xử lý dữ liệu lớn hoặc kho dữ liệu đám mây.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1532,
+            "output_tokens": 131,
+            "seconds": 3.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên BigQuery hoặc công cụ xử lý dữ liệu"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào liên quan đến việc xử lý dữ liệu lớn hoặc sử dụng kho dữ liệu đám mây, cũng không nêu tên công cụ xử lý dữ liệu nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp thông tin về công cụ BI, báo cáo hay dashboard nào được dựng.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1509,
+            "output_tokens": 116,
+            "seconds": 3.14
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên công cụ BI."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.14,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:summary#0",
+              "text": "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills.",
+              "matched_lines": [
+                "Mục tiêu: Looking for an internship to sharpen my data processing and visualization skills."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc sử dụng công cụ BI, tạo dashboard hay báo cáo.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL (basic)"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê ngôn ngữ lập trình mà không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1506,
+            "output_tokens": 120,
+            "seconds": 3.14
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL (basic)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết script xử lý dữ liệu (Python, JavaScript)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL (basic)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.14,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:skills#0",
+              "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dự án: cosmetics management system"
+            },
+            {
+              "source": 1,
+              "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc tham gia dự án liên quan đến quản trị doanh nghiệp và học môn về hệ thống ERP, nhưng chưa có bằng chứng về việc làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1566,
+            "output_tokens": 156,
+            "seconds": 4.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dự án: cosmetics management system"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Dự án: cosmetics management system"
+            },
+            {
+              "source": 1,
+              "text": "ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:project#0",
+              "text": "Dự án: cosmetics management system\n- ERP Systems course project: simulated the purchase-to-sale process on Odoo.\n- Tested features and fixed bugs before the final defense.",
+              "matched_lines": [
+                "- ERP Systems course project: simulated the purchase-to-sale process on Odoo."
+              ]
+            },
+            {
+              "parent": "cv_30119b38e5a2:skills#0",
+              "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với kỹ năng giao tiếp tốt, không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1581,
+            "output_tokens": 135,
+            "seconds": 3.6
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Good communication"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Good communication"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.6,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_30119b38e5a2:skills#0",
+              "text": "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL (basic), Good communication, teamwork, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_30119b38e5a2:experience#0",
+              "text": "Kinh nghiệm: Data Collaborator tại Hat Moc Coffee (05/2025 – present)\n- Attended weekly team meetings and updated task progress.",
+              "matched_lines": [
+                "- Attended weekly team meetings and updated task progress."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 3,
+      "input_tokens": 15363,
+      "output_tokens": 1351
+    },
+    "parallel": 8,
+    "sequential_seconds": 24.59,
+    "seconds": 4.05,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "low_confidence"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "low_confidence"
+          ]
+        },
+        {
+          "criterion_id": "DA5",
+          "reasons": [
+            "low_confidence"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4591,
+        "output_tokens": 407
+      },
+      "seconds": 1.58
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.78,
+      "reference": "trung bình 30 hồ sơ đã chấm",
+      "total": 15.0,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -7.33,
+          "evidence": "",
+          "missing_for_next": "Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -7.0,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.67,
+          "evidence": "",
+          "missing_for_next": "Nêu tên BigQuery hoặc công cụ xử lý dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.67,
+          "evidence": "",
+          "missing_for_next": "Nêu tên công cụ BI.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.11,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.67,
+          "evidence": "Kỹ năng: SQL (basic)",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.78,
+          "evidence": "Kỹ năng: SQL (basic)",
+          "missing_for_next": "Viết script xử lý dữ liệu (Python, JavaScript)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.39,
+          "evidence": "ERP Systems course project: simulated the purchase-to-sale process on Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.94,
+          "evidence": "Good communication",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 15.0 so với hồ sơ tham chiếu 52.78 (trung bình 30 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +1.4 (\"ERP Systems course project: simulated the purchase-to-sale process on Odoo.\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -7.3 (còn thiếu: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương ); DA3 Làm việc với API -7.0; DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -5.7 (còn thiếu: Nêu tên BigQuery hoặc công cụ xử lý dữ liệu)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2, DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA4, DA5"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Data Analyst tại Yspace. Sau khi xem xét, chúng tôi rất tiếc phải thông báo rằng bạn chưa được chọn cho vị trí này.\n\nChúng tôi sẽ lưu giữ hồ sơ của bạn để xem xét cho các cơ hội trong tương lai. Chúc bạn thành công trong những dự định tiếp theo.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 118,
+      "seconds": 2.29
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 15.0/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: DA2, DA3\n+ Hiểu biết vận hành và quản trị doanh nghiệp: \"ERP Systems course project: simulated the purchase-to-sale process on Odoo.\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự))\n- Làm việc với API (ghi chú Assessor: )\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n\nGiải thích: điểm 15.0 so với hồ sơ tham chiếu 52.78 (trung bình 30 hồ sơ đã chấm).\nKéo điểm lên: DA8 Hiểu biết vận hành và quản trị doanh nghiệp +1.4 (\"ERP Systems course project: simulated the purchase-to-sale process on Odoo.\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -7.3 (còn thiếu: Nêu tên công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương ); DA3 Làm việc với API -7.0; DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -5.7 (còn thiếu: Nêu tên BigQuery hoặc công cụ xử lý dữ liệu)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2, DA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA4, DA5",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 12.27,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4051,
+      "output_tokens": 385
+    },
+    {
+      "node": "index",
+      "seconds": 0.47,
+      "reused": false,
+      "chunks": 7,
+      "embedding_tokens": 156
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.25,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "DA3",
+        "DA6"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 4.05,
+      "llm_calls": 7,
+      "input_tokens": 10772,
+      "output_tokens": 944,
+      "decision": "reject_flag",
+      "total": 15.0,
+      "sequential_seconds": 24.59
+    },
+    {
+      "node": "review",
+      "seconds": 1.58,
+      "llm_calls": 3,
+      "input_tokens": 4591,
+      "output_tokens": 407,
+      "reviewed": [
+        "DA2",
+        "DA4",
+        "DA5"
+      ],
+      "agreed": 3,
+      "decision_before": "reject_flag",
+      "decision": "reject_flag"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.13,
+      "llm_calls": 0,
+      "reference": "trung bình 30 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.29,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 118
+    }
+  ],
+  "seconds": 21.08
+}

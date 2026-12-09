@@ -1,0 +1,3801 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_2ac7c7931616.docx",
+  "cv_id": "cv_2ac7c7931616",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_2ac7c7931616.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2462,
+      "output_tokens": 587,
+      "total_tokens": 3049,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 8.22,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Hệ thống thông tin quản lý",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Giáo dục Ánh Dương",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "03/2025",
+          "end": "nay",
+          "description": "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": null,
+          "description": "- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": [
+            "Python",
+            "Google Sheets API"
+          ]
+        },
+        {
+          "name": "Đồ án môn Hệ thống ERP",
+          "role": null,
+          "description": "- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "technologies": []
+        },
+        {
+          "name": "Dự án cá nhân",
+          "role": null,
+          "description": "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "MySQL",
+        "Pandas",
+        "Python",
+        "Power Automate",
+        "REST API",
+        "Tableau",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)",
+        "Microsoft Excel Expert (MOS)",
+        "TOEIC 650"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.5371,
+          "bm25": 11.348,
+          "rrf": 0.03252,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.5224,
+          "bm25": 13.663,
+          "rrf": 0.03252,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4554,
+          "bm25": 3.772,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.4029,
+          "bm25": 5.459,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.4186,
+          "bm25": 3.99,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4484,
+          "bm25": 3.282,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4015,
+          "bm25": 3.035,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3563,
+          "bm25": 5.095,
+          "rrf": 0.02861,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4007,
+          "bm25": 1.969,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.37,
+          "bm25": 2.54,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3602,
+          "bm25": 2.451,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3733,
+          "bm25": 2.15,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3557,
+          "bm25": 2.409,
+          "rrf": 0.02691,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3594,
+          "bm25": 1.246,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3915,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3872,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.382,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3601,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2887,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.5187,
+          "bm25": 18.311,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.5317,
+          "bm25": 7.951,
+          "rrf": 0.03132,
+          "synonyms": [
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4607,
+          "bm25": 10.204,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4452,
+          "bm25": 10.287,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4129,
+          "bm25": 11.444,
+          "rrf": 0.03021,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4303,
+          "bm25": 6.888,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4129,
+          "bm25": 8.398,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3768,
+          "bm25": 10.349,
+          "rrf": 0.02903,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.42,
+          "bm25": 3.803,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.4188,
+          "bm25": 3.803,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3801,
+          "bm25": 7.632,
+          "rrf": 0.02804,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.392,
+          "bm25": 4.768,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3712,
+          "bm25": 4.601,
+          "rrf": 0.02691,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.4324,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4246,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4181,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3838,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3714,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3163,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4872,
+          "bm25": 26.793,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.478,
+          "bm25": 17.58,
+          "rrf": 0.032,
+          "synonyms": [
+            "API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.4495,
+          "bm25": 19.128,
+          "rrf": 0.032,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+          "matched_lines": [
+            "- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+            "Công nghệ: Python, Google Sheets API"
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4376,
+          "bm25": 7.004,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4144,
+          "bm25": 3.332,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3873,
+          "bm25": 3.197,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.393,
+          "bm25": 2.654,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3838,
+          "bm25": 3.278,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3881,
+          "bm25": 2.447,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4481,
+          "bm25": 1.727,
+          "rrf": 0.02845,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3753,
+          "bm25": 2.88,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3278,
+          "bm25": 4.408,
+          "rrf": 0.02821,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.3841,
+          "bm25": 1.777,
+          "rrf": 0.02727,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.374,
+          "bm25": 2.113,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3239,
+          "bm25": 2.654,
+          "rrf": 0.02694,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3661,
+          "bm25": 1.886,
+          "rrf": 0.02685,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3508,
+          "bm25": 2.15,
+          "rrf": 0.02669,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.3576,
+          "bm25": 1.777,
+          "rrf": 0.02632,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3628,
+          "bm25": 1.517,
+          "rrf": 0.02599,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5227,
+          "bm25": 15.583,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4933,
+          "bm25": 16.557,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.5045,
+          "bm25": 15.34,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4654,
+          "bm25": 13.588,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.5689,
+          "bm25": 6.219,
+          "rrf": 0.03048,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4571,
+          "bm25": 10.517,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.4911,
+          "bm25": 7.028,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.5085,
+          "bm25": 5.064,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4648,
+          "bm25": 7.377,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4138,
+          "bm25": 10.473,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4005,
+          "bm25": 9.451,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.4321,
+          "bm25": 5.327,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.43,
+          "bm25": 6.127,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3683,
+          "bm25": 10.124,
+          "rrf": 0.02775,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3908,
+          "bm25": 2.604,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3344,
+          "bm25": 2.162,
+          "rrf": 0.02582,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4097,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3695,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3683,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.5597,
+          "bm25": 13.765,
+          "rrf": 0.03227,
+          "synonyms": [
+            "dashboard",
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.5405,
+          "bm25": 14.289,
+          "rrf": 0.03226,
+          "synonyms": [
+            "dashboard",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.5012,
+          "bm25": 12.445,
+          "rrf": 0.03101,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.5271,
+          "bm25": 7.157,
+          "rrf": 0.03058,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.4562,
+          "bm25": 9.67,
+          "rrf": 0.03031,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4413,
+          "bm25": 9.882,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4307,
+          "bm25": 13.333,
+          "rrf": 0.02991,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3649,
+          "bm25": 14.416,
+          "rrf": 0.02973,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4354,
+          "bm25": 2.319,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4199,
+          "bm25": 4.408,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.4301,
+          "bm25": 2.964,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4482,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4363,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3685,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3677,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3528,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3516,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2959,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.5243,
+          "bm25": 14.384,
+          "rrf": 0.03279,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4985,
+          "bm25": 10.741,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.4733,
+          "bm25": 12.343,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4501,
+          "bm25": 13.489,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4607,
+          "bm25": 10.113,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "matched_lines": [
+            "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "matched_lines": [
+            "- mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4317,
+          "bm25": 12.434,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4763,
+          "bm25": 7.802,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4593,
+          "bm25": 9.053,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.4853,
+          "bm25": 5.454,
+          "rrf": 0.02903,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4096,
+          "bm25": 11.377,
+          "rrf": 0.02872,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4243,
+          "bm25": 10.193,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.4374,
+          "bm25": 6.394,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4271,
+          "bm25": 8.092,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3742,
+          "bm25": 9.322,
+          "rrf": 0.02731,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4332,
+          "bm25": 5.301,
+          "rrf": 0.02707,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3921,
+          "bm25": 7.335,
+          "rrf": 0.02669,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.3956,
+          "bm25": 5.801,
+          "rrf": 0.02649,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.4342,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.3422,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4711,
+          "bm25": 7.921,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.514,
+          "bm25": 2.711,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.4484,
+          "bm25": 2.585,
+          "rrf": 0.03055,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3664,
+          "bm25": 4.651,
+          "rrf": 0.03009,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4728,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+          "matched_lines": [
+            "Công nghệ: Python, Google Sheets API",
+            "- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "matched_lines": [
+            "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3742,
+          "bm25": 7.159,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.3705,
+          "bm25": 6.599,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.3445,
+          "bm25": 4.881,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.3311,
+          "bm25": 2.096,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3758,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3537,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3329,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3292,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.3249,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3169,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.2937,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2867,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2836,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.2789,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.5594,
+          "bm25": 26.112,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Odoo"
+          ],
+          "title_synonyms": [
+            "ERP"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.5241,
+          "bm25": 24.07,
+          "rrf": 0.03226,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.4534,
+          "bm25": 6.353,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4356,
+          "bm25": 3.627,
+          "rrf": 0.02947,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.4882,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "matched_lines": [
+            "- mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "matched_lines": [
+            "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)"
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4227,
+          "bm25": 13.257,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.4175,
+          "bm25": 5.764,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3868,
+          "bm25": 13.827,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4012,
+          "bm25": 5.275,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4281,
+          "bm25": 0.497,
+          "rrf": 0.02831,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.3934,
+          "bm25": 3.78,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4023,
+          "bm25": 0.566,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3742,
+          "bm25": 5.275,
+          "rrf": 0.02753,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3719,
+          "bm25": 4.959,
+          "rrf": 0.02715,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3765,
+          "bm25": 0.636,
+          "rrf": 0.02705,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3744,
+          "bm25": 0.625,
+          "rrf": 0.02669,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.3858,
+          "bm25": 0.525,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.4254,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.4184,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_2ac7c7931616",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:1",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4971,
+          "bm25": 38.345,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:3",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "dense_sim": 0.473,
+          "bm25": 20.361,
+          "rrf": 0.03226,
+          "synonyms": [
+            "trình bày",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:1",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4465,
+          "bm25": 13.438,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:2",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "dense_sim": 0.3955,
+          "bm25": 9.67,
+          "rrf": 0.02904,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_2ac7c7931616:project:5",
+          "parent": "cv_2ac7c7931616:project#1",
+          "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4081,
+          "bm25": 11.483,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:6",
+          "parent": "cv_2ac7c7931616:project#2",
+          "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "dense_sim": 0.4038,
+          "bm25": 10.684,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:certification:0",
+          "parent": "cv_2ac7c7931616:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+          "dense_sim": 0.43,
+          "bm25": 4.408,
+          "rrf": 0.02951,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:0",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4006,
+          "bm25": 8.811,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:4",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "dense_sim": 0.4036,
+          "bm25": 8.599,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:5",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4286,
+          "bm25": 2.268,
+          "rrf": 0.02854,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:7",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3903,
+          "bm25": 7.782,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:2",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3855,
+          "bm25": 4.478,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:0",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3228,
+          "bm25": 4.724,
+          "rrf": 0.02727,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:education:0",
+          "parent": "cv_2ac7c7931616:education#0",
+          "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+          "dense_sim": 0.3468,
+          "bm25": 2.88,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:4",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Python, Google Sheets API",
+          "dense_sim": 0.3356,
+          "bm25": 2.613,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:project:3",
+          "parent": "cv_2ac7c7931616:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3072,
+          "bm25": 2.392,
+          "rrf": 0.02599,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:summary:0",
+          "parent": "cv_2ac7c7931616:summary#0",
+          "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+          "dense_sim": 0.3111,
+          "bm25": 1.105,
+          "rrf": 0.02581,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:experience:6",
+          "parent": "cv_2ac7c7931616:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4248,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_2ac7c7931616:skills:0",
+          "parent": "cv_2ac7c7931616:skills#0",
+          "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+          "dense_sim": 0.4056,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_2ac7c7931616",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 73.33,
+    "system_decision": "pass",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "DA1"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+            }
+          ],
+          "reasoning": "CV có liệt kê MySQL trong kỹ năng, viết truy vấn tối ưu nhưng chưa có bằng chứng về thiết kế bảng hoặc truy vấn phức tạp.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1872,
+            "output_tokens": 190,
+            "seconds": 4.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 2,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê MySQL trong mục kỹ năng mà không có thông tin về việc viết truy vấn hay tối ưu truy vấn trên MySQL, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng rõ ràng về việc xây dựng luồng tự động hóa dữ liệu với Zapier, bao gồm cả xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1902,
+            "output_tokens": 227,
+            "seconds": 5.65
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.65,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 3,
+          "assessor_score": 3,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 1,
+              "text": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "Ứng viên đã xây dựng 6 luồng Zapier chạy định kỳ mỗi giờ, có xử lý lỗi và gửi cảnh báo, đáp ứng đầy đủ yêu cầu của mức 3.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1668,
+            "output_tokens": 143,
+            "seconds": 3.84
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.84,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+              "matched_lines": [
+                "- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+                "Công nghệ: Python, Google Sheets API"
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có nhắc đến REST API và việc gọi Google Sheets API để lấy dữ liệu, nhưng không có thông tin về tích hợp nhiều API, xử lý xác thực, phân trang hay lỗi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc xử lý và chuẩn hóa bộ dữ liệu, nhưng không có thông tin về quy mô dữ liệu hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1957,
+            "output_tokens": 181,
+            "seconds": 4.48
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.48,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            },
+            {
+              "source": 2,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            },
+            {
+              "source": 1,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard và trình bày báo cáo, nhưng chưa đủ để chứng minh có nhiều dashboard phục vụ người dùng thật và cập nhật định kỳ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1915,
+            "output_tokens": 221,
+            "seconds": 5.17
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                },
+                {
+                  "source": 1,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            },
+            {
+              "source": 2,
+              "text": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            },
+            {
+              "source": 1,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.17,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "reasoning": "CV có nhắc đến việc xử lý và chuẩn hóa dữ liệu, nhưng không có bằng chứng cho việc thiết kế mô hình dữ liệu hay tự thiết kế hệ thống dữ liệu.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1970,
+            "output_tokens": 163,
+            "seconds": 4.11
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.11,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:summary#0",
+              "text": "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu.",
+              "matched_lines": [
+                "Mục tiêu: Tìm môi trường thực tập để rèn kỹ năng xử lý và trực quan hóa dữ liệu."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:project#1",
+              "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+              "matched_lines": [
+                "- mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có liệt kê ngôn ngữ lập trình Python. Mức 2 có viết script xử lý dữ liệu bằng Python và công khai trên GitHub. Mức 3 cũng có dự án hoàn chỉnh với mã nguồn công khai trên GitHub.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2008,
+            "output_tokens": 242,
+            "seconds": 3.33
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.33,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:skills#0",
+              "text": "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, Pandas, Python, Power Automate, REST API, Tableau, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+              "matched_lines": [
+                "Công nghệ: Python, Google Sheets API",
+                "- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650",
+              "matched_lines": [
+                "Chứng chỉ: Agile with Atlassian Jira (Coursera); Microsoft Excel Expert (MOS); TOEIC 650"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dự án: Đồ án môn Hệ thống ERP"
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn Hệ thống ERP và thực hiện đồ án liên quan đến quy trình quản trị doanh nghiệp, nhưng chưa có bằng chứng về việc làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1924,
+            "output_tokens": 171,
+            "seconds": 4.43
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dự án: Đồ án môn Hệ thống ERP"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Dự án: Đồ án môn Hệ thống ERP"
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.43,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:project#1",
+              "text": "Dự án: Đồ án môn Hệ thống ERP\n- mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+              "matched_lines": [
+                "- mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:project#2",
+              "text": "Dự án: Dự án cá nhân\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:education#0",
+              "text": "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)",
+              "matched_lines": [
+                "Học vấn: Hệ thống thông tin quản lý (2021 – 2025)"
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về phối hợp và trình bày báo cáo, mức 3 có câu trích về việc thường xuyên trình bày và tổ chức hướng dẫn.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1987,
+            "output_tokens": 273,
+            "seconds": 6.15
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                },
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.15,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_2ac7c7931616:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\nCông nghệ: Python, Google Sheets API",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_2ac7c7931616:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (03/2025 – nay)\n- Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\n- Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.\n- Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 3,
+      "input_tokens": 22645,
+      "output_tokens": 2377
+    },
+    "parallel": 8,
+    "sequential_seconds": 42.12,
+    "seconds": 9.5,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 2,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 5442,
+        "output_tokens": 566
+      },
+      "seconds": 1.94
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 52.5,
+      "reference": "trung bình 38 hồ sơ đã chấm",
+      "total": 73.33,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.89,
+          "evidence": "Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.95,
+          "evidence": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 3.16,
+          "evidence": "Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.28,
+          "evidence": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.75,
+          "evidence": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 8 phút xuống 30 giây.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.67,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.18,
+          "evidence": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.14,
+          "evidence": "Xử lý và chuẩn hóa bộ dữ liệu khảo sát khách hàng trước khi phân tích cho đồ án.",
+          "missing_for_next": "Không có thông tin về quy mô dữ liệu (số dòng, GB) và không nêu rõ việc sử dụng kho dữ liệu đám mây.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.14,
+          "evidence": "Dựng dashboard Power BI theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Cần có nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 66.67,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 1
+            }
+          ],
+          "levels": 1,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 73.33 so với hồ sơ tham chiếu 52.5 (trung bình 38 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.9 (\"Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Ba\"); DA7 Nền tảng lập trình +4.0 (\"Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHu\"); DA3 Làm việc với API +3.2 (\"Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng ph\")\nKéo điểm xuống: DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.7 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 66.67 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA2, DA3, DA1"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 73.33/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): DA1 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm DA1 mức 1, Assessor mức 2: CV chỉ liệt kê MySQL trong mục kỹ năng mà không có thông tin về việc viết truy vấn hay tối ưu truy vấn trên MySQL, do đó\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\"\n+ Nền tảng lập trình: \"Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người \"\n+ Trình bày báo cáo và phối hợp: \"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 45 nhân viên.\"\n- Phân tích yêu cầu và thiết kế hệ thống dữ liệu (ghi chú Assessor: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống.)\n\nGiải thích: điểm 73.33 so với hồ sơ tham chiếu 52.5 (trung bình 38 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.9 (\"Xây 6 luồng Zapier chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ KiotViet về Lark Ba\"); DA7 Nền tảng lập trình +4.0 (\"Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHu\"); DA3 Làm việc với API +3.2 (\"Gọi Google Sheets API bằng Python (thư viện requests) để lấy dữ liệu đơn hàng ph\")\nKéo điểm xuống: DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu -1.7 (còn thiếu: Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống.)\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 1 (còn 66.67 điểm, sát ngưỡng); tức phải sai ít nhất 1 mức.\nĐã được Reviewer chấm lại độc lập: DA2, DA3, DA1"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 8.57,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2462,
+      "output_tokens": 587
+    },
+    {
+      "node": "index",
+      "seconds": 0.67,
+      "reused": false,
+      "chunks": 19,
+      "embedding_tokens": 1118
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.85,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 9.5,
+      "llm_calls": 9,
+      "input_tokens": 17203,
+      "output_tokens": 1811,
+      "decision": "pass",
+      "total": 73.33,
+      "sequential_seconds": 42.12
+    },
+    {
+      "node": "review",
+      "seconds": 1.95,
+      "llm_calls": 3,
+      "input_tokens": 5442,
+      "output_tokens": 566,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3"
+      ],
+      "agreed": 2,
+      "decision_before": "pass",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.23,
+      "llm_calls": 0,
+      "reference": "trung bình 38 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 21.83
+}

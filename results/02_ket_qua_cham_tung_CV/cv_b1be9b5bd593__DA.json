@@ -1,0 +1,2794 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_b1be9b5bd593.pdf",
+  "cv_id": "cv_b1be9b5bd593",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_b1be9b5bd593.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2259,
+      "output_tokens": 412,
+      "total_tokens": 2671,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 13.33,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Thống kê",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Giáo dục Ánh Dương",
+          "title": "Nhân viên part-time vận hành",
+          "start": "02/2026",
+          "end": "nay",
+          "description": "- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+        },
+        {
+          "organization": null,
+          "title": "Đồ án môn học: Hệ thống quản lý khách sạn",
+          "start": "2025",
+          "end": null,
+          "description": "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+        },
+        {
+          "organization": null,
+          "title": "Dự án cá nhân",
+          "start": "2025",
+          "end": "2026",
+          "description": "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+        },
+        {
+          "organization": null,
+          "title": "Nhân viên phục vụ",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+        }
+      ],
+      "projects": [],
+      "skills": [
+        "MySQL",
+        "BigQuery",
+        "JavaScript",
+        "Zapier",
+        "REST API",
+        "Metabase",
+        "Microsoft Office"
+      ],
+      "certifications": [],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.5613,
+          "bm25": 11.205,
+          "rrf": 0.03279,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.5077,
+          "bm25": 10.816,
+          "rrf": 0.03226,
+          "synonyms": [
+            "MySQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4258,
+          "bm25": 7.683,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3945,
+          "bm25": 3.846,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4135,
+          "bm25": 1.784,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.3868,
+          "bm25": 3.003,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3042,
+          "bm25": 5.863,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3094,
+          "bm25": 4.179,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3515,
+          "bm25": 1.712,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4221,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3646,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.5047,
+          "bm25": 11.602,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.5479,
+          "bm25": 5.811,
+          "rrf": 0.03178,
+          "synonyms": [
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "matched_lines": [
+            "- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4069,
+          "bm25": 10.058,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4043,
+          "bm25": 8.423,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3866,
+          "bm25": 8.551,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4113,
+          "bm25": 0.979,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3877,
+          "bm25": 2.676,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4363,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3582,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3482,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2941,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.4761,
+          "bm25": 23.582,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4194,
+          "bm25": 2.79,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3874,
+          "bm25": 5.118,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3898,
+          "bm25": 3.078,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.4164,
+          "bm25": 1.502,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3607,
+          "bm25": 4.041,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.332,
+          "bm25": 3.615,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3837,
+          "bm25": 0.892,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2914,
+          "bm25": 2.261,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3262,
+          "bm25": 0.856,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4036,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.5707,
+          "bm25": 8.084,
+          "rrf": 0.03227,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4222,
+          "bm25": 4.107,
+          "rrf": 0.03031,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.44,
+          "bm25": 9.614,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3938,
+          "bm25": 8.579,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4311,
+          "bm25": 4.46,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4265,
+          "bm25": 6.296,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.3746,
+          "bm25": 7.508,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3571,
+          "bm25": 2.36,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3374,
+          "bm25": 2.282,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2933,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2755,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4748,
+          "bm25": 13.876,
+          "rrf": 0.03226,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.4998,
+          "bm25": 5.19,
+          "rrf": 0.03178,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4042,
+          "bm25": 13.42,
+          "rrf": 0.0315,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3614,
+          "bm25": 16.057,
+          "rrf": 0.0311,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.3698,
+          "bm25": 5.937,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4233,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3842,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3794,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3356,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3272,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3227,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5448,
+          "bm25": 24.661,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4435,
+          "bm25": 9.849,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.432,
+          "bm25": 14.788,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4474,
+          "bm25": 3.425,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.4359,
+          "bm25": 6.006,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4388,
+          "bm25": 3.568,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4188,
+          "bm25": 5.581,
+          "rrf": 0.02988,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3228,
+          "bm25": 4.522,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.449,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.4371,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3619,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.5111,
+          "bm25": 14.978,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.5257,
+          "bm25": 4.959,
+          "rrf": 0.03202,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4101,
+          "bm25": 9.143,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3799,
+          "bm25": 5.191,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.3876,
+          "bm25": 2.425,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.3973,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.359,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.347,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3425,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3221,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2733,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.632,
+          "bm25": 28.539,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4892,
+          "bm25": 6.575,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.463,
+          "bm25": 27.633,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4759,
+          "bm25": 8.053,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.4713,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4403,
+          "bm25": 12.592,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3625,
+          "bm25": 5.47,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4207,
+          "bm25": 1.15,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3728,
+          "bm25": 1.357,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.2962,
+          "bm25": 2.261,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.4204,
+          "bm25": 1.06,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_b1be9b5bd593",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:6",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4551,
+          "bm25": 26.641,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:3",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "dense_sim": 0.4547,
+          "bm25": 27.337,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:1",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4197,
+          "bm25": 24.682,
+          "rrf": 0.0315,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+            "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+          ]
+        },
+        {
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:0",
+          "parent": "cv_b1be9b5bd593:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "dense_sim": 0.4391,
+          "bm25": 5.937,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:4",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4021,
+          "bm25": 7.871,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:5",
+          "parent": "cv_b1be9b5bd593:experience#2",
+          "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4099,
+          "bm25": 2.149,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:2",
+          "parent": "cv_b1be9b5bd593:experience#1",
+          "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.385,
+          "bm25": 18.088,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:skills:0",
+          "parent": "cv_b1be9b5bd593:skills#0",
+          "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+          "dense_sim": 0.4009,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:experience:7",
+          "parent": "cv_b1be9b5bd593:experience#3",
+          "text": "Kinh nghiệm: Nhân viên phục vụ (2024 – 2025)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3958,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:summary:0",
+          "parent": "cv_b1be9b5bd593:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3496,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_b1be9b5bd593:education:0",
+          "parent": "cv_b1be9b5bd593:education#0",
+          "text": "Học vấn: Thống kê (2022 – 2026)",
+          "dense_sim": 0.3019,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_b1be9b5bd593",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 61.67,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1686,
+            "output_tokens": 176,
+            "seconds": 4.07
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.07,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không đủ cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1645,
+            "output_tokens": 160,
+            "seconds": 3.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+            },
+            {
+              "source": 1,
+              "text": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Giáo dục Ánh Dương (02/2026 – nay)\n- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+              "matched_lines": [
+                "- Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1533,
+            "output_tokens": 130,
+            "seconds": 3.18
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.18,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng REST API mà không có thông tin về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            },
+            {
+              "source": 2,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery và có mô tả về việc xử lý dữ liệu, nhưng không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1652,
+            "output_tokens": 167,
+            "seconds": 4.21
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            },
+            {
+              "source": 2,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.21,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc tạo báo cáo bằng MySQL và có kỹ năng sử dụng các công cụ BI, nhưng chưa có thông tin về việc tạo nhiều dashboard phục vụ người dùng thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1789,
+            "output_tokens": 182,
+            "seconds": 4.43
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.43,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 1,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1656,
+            "output_tokens": 175,
+            "seconds": 4.35
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            },
+            {
+              "source": 1,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.35,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và viết script xử lý dữ liệu, nhưng không có dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1628,
+            "output_tokens": 170,
+            "seconds": 4.06
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.06,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc học môn Hệ thống ERP và mong muốn hỗ trợ doanh nghiệp, nhưng chưa có kinh nghiệm thực tế với hệ thống quản trị thật.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1848,
+            "output_tokens": 168,
+            "seconds": 4.11
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.12,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:skills#0",
+              "text": "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: MySQL, BigQuery, JavaScript, Zapier, REST API, Metabase, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1764,
+            "output_tokens": 178,
+            "seconds": 4.49
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                },
+                {
+                  "source": 1,
+                  "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 1,
+              "text": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 4.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_b1be9b5bd593:experience#2",
+              "text": "Kinh nghiệm: Dự án cá nhân (2025 – 2026)\n- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+                "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần."
+              ]
+            },
+            {
+              "parent": "cv_b1be9b5bd593:experience#1",
+              "text": "Kinh nghiệm: Đồ án môn học: Hệ thống quản lý khách sạn (2025 – ?)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 1,
+      "input_tokens": 16734,
+      "output_tokens": 1636
+    },
+    "parallel": 8,
+    "sequential_seconds": 36.54,
+    "seconds": 7.69,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1533,
+        "output_tokens": 130
+      },
+      "seconds": 2.68
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 49.78,
+      "reference": "trung bình 15 hồ sơ đã chấm",
+      "total": 61.67,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 3.67,
+          "evidence": "Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.",
+          "missing_for_next": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 2.44,
+          "evidence": "Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế hệ thống.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 2.22,
+          "evidence": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 2.0,
+          "evidence": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.11,
+          "evidence": "Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.0,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.78,
+          "evidence": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.44,
+          "evidence": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.22,
+          "evidence": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 2,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 2,
+          "new_total": 73.33,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": -0.0,
+      "text": "Giải thích: điểm 61.67 so với hồ sơ tham chiếu 49.78 (trung bình 15 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +3.7 (\"Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +2.4 (\"Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế \"); DA1 SQL và cơ sở dữ liệu quan hệ +2.2 (\"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo b\")\nKéo điểm xuống: DA3 Làm việc với API -1.0 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể)\nPhản thực: nếu DA3 Làm việc với API từ mức 1 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: DA3"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 61.67/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.\"\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\"\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n\nGiải thích: điểm 61.67 so với hồ sơ tham chiếu 49.78 (trung bình 15 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +3.7 (\"Tạo workflow Make gửi dữ liệu form đăng ký sang Sapo và báo qua email cho nhóm.\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +2.4 (\"Vẽ ERD 8 thực thể cho hệ thống quản lý khách sạn trong đồ án Phân tích thiết kế \"); DA1 SQL và cơ sở dữ liệu quan hệ +2.2 (\"Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo b\")\nKéo điểm xuống: DA3 Làm việc với API -1.0 (còn thiếu: Gọi API để lấy dữ liệu trong một việc cụ thể)\nPhản thực: nếu DA3 Làm việc với API từ mức 1 lên 3 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: DA3"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 22.77,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2259,
+      "output_tokens": 412
+    },
+    {
+      "node": "index",
+      "seconds": 1.42,
+      "reused": false,
+      "chunks": 11,
+      "embedding_tokens": 567
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.53,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.69,
+      "llm_calls": 9,
+      "input_tokens": 15201,
+      "output_tokens": 1506,
+      "decision": "review",
+      "total": 61.67,
+      "sequential_seconds": 36.54
+    },
+    {
+      "node": "review",
+      "seconds": 2.69,
+      "llm_calls": 1,
+      "input_tokens": 1533,
+      "output_tokens": 130,
+      "reviewed": [
+        "DA3"
+      ],
+      "agreed": 1,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.16,
+      "llm_calls": 0,
+      "reference": "trung bình 15 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 35.33
+}

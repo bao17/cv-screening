@@ -1,0 +1,33 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse(parse)
+	index(index)
+	retrieve(retrieve)
+	assess(assess)
+	review(review)
+	explain(explain)
+	feedback(feedback)
+	hr_review(hr_review)
+	manual_review(manual_review)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse;
+	assess -.-> explain;
+	assess -.-> review;
+	explain -.-> feedback;
+	explain -.-> hr_review;
+	index --> retrieve;
+	parse -.-> index;
+	parse -.-> manual_review;
+	retrieve --> assess;
+	review --> explain;
+	feedback --> __end__;
+	hr_review --> __end__;
+	manual_review --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

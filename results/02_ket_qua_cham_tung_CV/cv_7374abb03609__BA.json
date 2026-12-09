@@ -1,0 +1,2209 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7374abb03609.pdf",
+  "cv_id": "cv_7374abb03609",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_7374abb03609.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4352,
+      "output_tokens": 573,
+      "total_tokens": 4925,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 10.53,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Nhân viên phục vụ'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học Duy Tân",
+          "major": "Quản trị kinh doanh",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Nội thất Gỗ Thông",
+          "title": "Cộng tác viên BA",
+          "start": "03/2025",
+          "end": "nay",
+          "description": "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        },
+        {
+          "organization": "Nhà hàng Biển Đông",
+          "title": "Nhân viên phục vụ",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý khách sạn",
+          "role": null,
+          "description": "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": [
+            "SQL"
+          ]
+        }
+      ],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Giải quyết vấn đề tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "SQL for Data Analysis (Coursera)"
+      ],
+      "activities": [
+        "Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5829,
+          "bm25": 21.147,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4794,
+          "bm25": 15.392,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.4875,
+          "bm25": 5.599,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4645,
+          "bm25": 11.549,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+          "matched_lines": [
+            "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.4012,
+          "bm25": 12.581,
+          "rrf": 0.0308,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.4358,
+          "bm25": 11.975,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.443,
+          "bm25": 3.295,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.3993,
+          "bm25": 4.728,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3226,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2396,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.414,
+          "bm25": 24.138,
+          "rrf": 0.03252,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4567,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3363,
+          "bm25": 3.618,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.401,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3887,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3706,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.354,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3326,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3215,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2917,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4649,
+          "bm25": 11.737,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4182,
+          "bm25": 18.779,
+          "rrf": 0.03227,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4443,
+          "bm25": 10.812,
+          "rrf": 0.032,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+          "matched_lines": [
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.4171,
+          "bm25": 1.939,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3982,
+          "bm25": 5.97,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.3274,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3237,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3028,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2961,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2871,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.582,
+          "bm25": 25.916,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.5466,
+          "bm25": 25.633,
+          "rrf": 0.03226,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.4442,
+          "bm25": 7.336,
+          "rrf": 0.03126,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.4194,
+          "bm25": 11.503,
+          "rrf": 0.03126,
+          "synonyms": [
+            "SQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+          "matched_lines": [
+            "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+            "Công nghệ: SQL"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4265,
+          "bm25": 9.607,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4116,
+          "bm25": 4.137,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3762,
+          "bm25": 1.06,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3477,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3008,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2119,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.3653,
+          "bm25": 27.563,
+          "rrf": 0.03178,
+          "synonyms": [
+            "giải quyết vấn đề"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.4027,
+          "bm25": 10.847,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.3837,
+          "bm25": 4.529,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3718,
+          "bm25": 5.285,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3801,
+          "bm25": 4.164,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.3478,
+          "bm25": 1.358,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3321,
+          "bm25": 2.932,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3381,
+          "bm25": 1.008,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.2979,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.2818,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.4846,
+          "bm25": 9.248,
+          "rrf": 0.03252,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4907,
+          "bm25": 7.598,
+          "rrf": 0.03227,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4538,
+          "bm25": 8.111,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+          "matched_lines": [
+            "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4412,
+          "bm25": 4.687,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.392,
+          "bm25": 6.78,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.3799,
+          "bm25": 3.451,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3421,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.3379,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3242,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.312,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_7374abb03609",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_7374abb03609:certification:0",
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "dense_sim": 0.501,
+          "bm25": 22.529,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_7374abb03609:skills:0",
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4761,
+          "bm25": 7.442,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_7374abb03609:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera)"
+          ]
+        },
+        {
+          "parent": "cv_7374abb03609:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_7374abb03609:project:1",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3376,
+          "bm25": 7.739,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:summary:0",
+          "parent": "cv_7374abb03609:summary#0",
+          "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+          "dense_sim": 0.3881,
+          "bm25": 2.489,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:education:0",
+          "parent": "cv_7374abb03609:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3538,
+          "bm25": 7.503,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:2",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\nCông nghệ: SQL",
+          "dense_sim": 0.3184,
+          "bm25": 2.017,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:project:0",
+          "parent": "cv_7374abb03609:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "dense_sim": 0.3202,
+          "bm25": 1.469,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:0",
+          "parent": "cv_7374abb03609:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3848,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:experience:1",
+          "parent": "cv_7374abb03609:experience#1",
+          "text": "Kinh nghiệm: Nhân viên phục vụ tại Nhà hàng Biển Đông (2023 – 2024)",
+          "dense_sim": 0.302,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_7374abb03609:activity:0",
+          "parent": "cv_7374abb03609:activity#0",
+          "text": "Hoạt động: Thành viên Đội Tình nguyện Mùa hè xanh (2022 - 2024)",
+          "dense_sim": 0.2388,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_7374abb03609",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 35.0,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "BA2"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'phân tích yêu cầu (BA)' nhưng không có bằng chứng cụ thể về việc thu thập và phân tích yêu cầu cho một dự án.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1731,
+            "output_tokens": 165,
+            "seconds": 4.83
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.83,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+              "matched_lines": [
+                "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp bằng chứng cho bất kỳ mức nào trong tiêu chí BA2.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1711,
+            "output_tokens": 132,
+            "seconds": 3.75
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh tên công cụ vẽ quy trình."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh vẽ ít nhất một quy trình nghiệp vụ cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"Kỹ năng: Excel, Google Sheets, Microsoft Office\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 7.39,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Validator đã phải yêu cầu chấm lại",
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc sử dụng công cụ vẽ quy trình, vẽ quy trình nghiệp vụ cụ thể, hay thiết kế quy trình liên phòng ban.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc 'Viết tài liệu', nhưng không có bằng chứng cụ thể nào về việc viết tài liệu SOP hay tài liệu cụ thể nào khác.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1707,
+            "output_tokens": 138,
+            "seconds": 3.7
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.7,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:summary#0",
+              "text": "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Phát triển kỹ năng phân tích quy trình và viết tài liệu trong môi trường chuyên nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+              "matched_lines": [
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 3,
+              "text": "Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng Excel và Google Sheets, đồng thời có kinh nghiệm viết truy vấn SQL cơ bản. Tuy nhiên, không có bằng chứng về phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, cũng như không có dashboard hoặc SQL nâng cao.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1674,
+            "output_tokens": 177,
+            "seconds": 4.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, không có dashboard hoặc SQL nâng cao."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            },
+            {
+              "source": 3,
+              "text": "Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+              "matched_lines": [
+                "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+                "Công nghệ: SQL"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với việc tự nhận 'giải quyết vấn đề tốt'.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1569,
+            "output_tokens": 124,
+            "seconds": 3.18
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.18,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 2,
+              "text": "trả lời tin nhắn khách hàng"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1647,
+            "output_tokens": 133,
+            "seconds": 3.22
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "trả lời tin nhắn khách hàng"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "trả lời tin nhắn khách hàng"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 2,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 3.22,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: SQL",
+              "matched_lines": [
+                "- Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên BA tại Công ty TNHH Nội thất Gỗ Thông (03/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:education#0",
+              "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_7374abb03609:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV có chứng chỉ và tự nhận là ham học hỏi, nhưng chưa có nhiều chứng chỉ liên quan hoặc áp dụng công cụ mới.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1583,
+            "output_tokens": 133,
+            "seconds": 3.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.52,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_7374abb03609:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera)"
+              ]
+            },
+            {
+              "parent": "cv_7374abb03609:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 1,
+      "input_tokens": 14832,
+      "output_tokens": 1265
+    },
+    "parallel": 8,
+    "sequential_seconds": 29.86,
+    "seconds": 7.4,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "low_confidence",
+            "validator_retry",
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 1,
+      "agreed": 1,
+      "usage": {
+        "calls": 1,
+        "input_tokens": 1605,
+        "output_tokens": 126
+      },
+      "seconds": 2.05
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.71,
+      "reference": "trung bình 52 hồ sơ đã chấm",
+      "total": 35.0,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -10.9,
+          "evidence": "",
+          "missing_for_next": "Cần có câu trích chứng minh tên công cụ vẽ quy trình.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.01,
+          "evidence": "Phân tích yêu cầu (BA)",
+          "missing_for_next": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.17,
+          "evidence": "Viết tài liệu",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.12,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.96,
+          "evidence": "Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.",
+          "missing_for_next": "Không có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, không có dashboard hoặc SQL nâng cao.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.9,
+          "evidence": "trả lời tin nhắn khách hàng",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.64,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": 0.0,
+          "evidence": "Giải quyết vấn đề tốt",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 35.0 so với hồ sơ tham chiếu 55.71 (trung bình 52 hồ sơ đã chấm).\nKéo điểm lên: BA4 Làm việc với dữ liệu +1.0 (\"Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch ma\"); BA6 Làm việc với khách hàng và xử lý phản hồi +0.9 (\"trả lời tin nhắn khách hàng\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -10.9 (còn thiếu: Cần có câu trích chứng minh tên công cụ vẽ quy trình.); BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.0 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.2 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA2"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Thông báo kết quả tuyển dụng vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Chúng tôi xin thông báo rằng bạn chưa được chọn cho vị trí này.\n\nChúng tôi rất trân trọng thời gian và nỗ lực của bạn trong quá trình ứng tuyển. Hy vọng bạn sẽ tìm thấy cơ hội phù hợp trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 120,
+      "seconds": 2.1
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 35.0/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: BA2\n+ Làm việc với dữ liệu: \"Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch marketing.\"\n+ Làm việc với khách hàng và xử lý phản hồi: \"trả lời tin nhắn khách hàng\"\n+ Tự học, tiếp thu kiến thức mới: \"Chứng chỉ: SQL for Data Analysis (Coursera)\"\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Cần có câu trích chứng minh tên công cụ vẽ quy trình.)\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n\nGiải thích: điểm 35.0 so với hồ sơ tham chiếu 55.71 (trung bình 52 hồ sơ đã chấm).\nKéo điểm lên: BA4 Làm việc với dữ liệu +1.0 (\"Viết truy vấn SQL cơ bản lấy danh sách khách hàng theo khu vực cho chiến dịch ma\"); BA6 Làm việc với khách hàng và xử lý phản hồi +0.9 (\"trả lời tin nhắn khách hàng\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -10.9 (còn thiếu: Cần có câu trích chứng minh tên công cụ vẽ quy trình.); BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.0 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.2 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA2",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 12.06,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4352,
+      "output_tokens": 573
+    },
+    {
+      "node": "index",
+      "seconds": 0.77,
+      "reused": false,
+      "chunks": 10,
+      "embedding_tokens": 374
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.33,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.4,
+      "llm_calls": 8,
+      "input_tokens": 13227,
+      "output_tokens": 1139,
+      "decision": "reject_flag",
+      "total": 35.0,
+      "sequential_seconds": 29.86
+    },
+    {
+      "node": "review",
+      "seconds": 2.06,
+      "llm_calls": 1,
+      "input_tokens": 1605,
+      "output_tokens": 126,
+      "reviewed": [
+        "BA2"
+      ],
+      "agreed": 1,
+      "decision_before": "reject_flag",
+      "decision": "reject_flag"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.09,
+      "llm_calls": 0,
+      "reference": "trung bình 52 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.1,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 120
+    }
+  ],
+  "seconds": 24.81
+}

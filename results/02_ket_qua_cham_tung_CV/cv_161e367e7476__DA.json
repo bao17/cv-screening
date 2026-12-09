@@ -1,0 +1,4069 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_161e367e7476.docx",
+  "cv_id": "cv_161e367e7476",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_161e367e7476.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2565,
+      "output_tokens": 664,
+      "total_tokens": 3229,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 9.49,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Khoa học máy tính",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Phần mềm Lam Sơn",
+          "title": "Cộng tác viên dữ liệu",
+          "start": "05/2025",
+          "end": "nay",
+          "description": "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": null,
+          "description": "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "technologies": [
+            "Tableau",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "name": "Dự án cá nhân",
+          "role": null,
+          "description": "- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "technologies": [
+            "n8n",
+            "Python"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "JavaScript",
+        "Tự động hóa: Zapier",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Metabase",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Business Analysis Fundamentals (Udemy)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.578,
+          "bm25": 35.988,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.5659,
+          "bm25": 14.107,
+          "rrf": 0.032,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.5478,
+          "bm25": 15.165,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.5238,
+          "bm25": 6.23,
+          "rrf": 0.03101,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5148,
+          "bm25": 9.894,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+            "- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.5118,
+          "bm25": 4.518,
+          "rrf": 0.02986,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.5004,
+          "bm25": 4.615,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4893,
+          "bm25": 4.224,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4961,
+          "bm25": 3.353,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4852,
+          "bm25": 4.083,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3279,
+          "bm25": 5.744,
+          "rrf": 0.02781,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3902,
+          "bm25": 3.238,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4844,
+          "bm25": 2.196,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3574,
+          "bm25": 2.923,
+          "rrf": 0.02669,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3751,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3732,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3676,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.36,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.3392,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3131,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2887,
+          "bm25": 0.0,
+          "rrf": 0.01235,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.2562,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.5425,
+          "bm25": 22.098,
+          "rrf": 0.03252,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5899,
+          "bm25": 14.87,
+          "rrf": 0.03227,
+          "synonyms": [
+            "tự động hóa",
+            "Zapier"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.5075,
+          "bm25": 18.426,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.5134,
+          "bm25": 10.073,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.497,
+          "bm25": 6.335,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+          "matched_lines": [
+            "- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.5006,
+          "bm25": 5.118,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.502,
+          "bm25": 3.67,
+          "rrf": 0.0289,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4533,
+          "bm25": 5.475,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4944,
+          "bm25": 4.438,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4942,
+          "bm25": 5.03,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.4412,
+          "bm25": 5.295,
+          "rrf": 0.02838,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4061,
+          "bm25": 6.065,
+          "rrf": 0.02808,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.3316,
+          "bm25": 11.974,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.4701,
+          "bm25": 3.445,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4389,
+          "bm25": 4.22,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3958,
+          "bm25": 2.97,
+          "rrf": 0.02614,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.4166,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4124,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3845,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3568,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3366,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3163,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.5625,
+          "bm25": 24.939,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5052,
+          "bm25": 14.008,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4507,
+          "bm25": 2.789,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4501,
+          "bm25": 1.677,
+          "rrf": 0.0289,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4548,
+          "bm25": 1.098,
+          "rrf": 0.02886,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+          "matched_lines": [
+            "- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4475,
+          "bm25": 3.997,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4312,
+          "bm25": 5.003,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4192,
+          "bm25": 3.715,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.4176,
+          "bm25": 3.052,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4329,
+          "bm25": 1.706,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4463,
+          "bm25": 1.223,
+          "rrf": 0.02826,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4082,
+          "bm25": 2.666,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4117,
+          "bm25": 2.657,
+          "rrf": 0.02797,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3853,
+          "bm25": 2.827,
+          "rrf": 0.02791,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4044,
+          "bm25": 2.353,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3239,
+          "bm25": 2.657,
+          "rrf": 0.02679,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.391,
+          "bm25": 1.148,
+          "rrf": 0.02632,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.4109,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.385,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3338,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.2942,
+          "bm25": 0.0,
+          "rrf": 0.01235,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.2828,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.6234,
+          "bm25": 18.551,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.5295,
+          "bm25": 18.647,
+          "rrf": 0.03227,
+          "synonyms": [
+            "làm sạch dữ liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4967,
+          "bm25": 17.569,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.52,
+          "bm25": 16.317,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4847,
+          "bm25": 11.564,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+            "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5749,
+          "bm25": 5.73,
+          "rrf": 0.02983,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4917,
+          "bm25": 8.383,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.466,
+          "bm25": 8.923,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.495,
+          "bm25": 5.742,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4519,
+          "bm25": 8.094,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.406,
+          "bm25": 10.044,
+          "rrf": 0.02831,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4484,
+          "bm25": 7.515,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4238,
+          "bm25": 7.307,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.4772,
+          "bm25": 2.498,
+          "rrf": 0.02765,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.4097,
+          "bm25": 2.552,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4172,
+          "bm25": 1.926,
+          "rrf": 0.02617,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3913,
+          "bm25": 2.175,
+          "rrf": 0.02581,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.2971,
+          "bm25": 3.064,
+          "rrf": 0.02571,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3344,
+          "bm25": 2.175,
+          "rrf": 0.02533,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3675,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.3461,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3425,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.5962,
+          "bm25": 12.282,
+          "rrf": 0.03252,
+          "synonyms": [
+            "dashboard",
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4643,
+          "bm25": 12.714,
+          "rrf": 0.03178,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4773,
+          "bm25": 11.745,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.534,
+          "bm25": 3.377,
+          "rrf": 0.03062,
+          "synonyms": [
+            "Metabase"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.5035,
+          "bm25": 4.055,
+          "rrf": 0.03058,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+          "matched_lines": [
+            "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+            "Công nghệ: Tableau, PostgreSQL"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.4433,
+          "bm25": 9.869,
+          "rrf": 0.03054,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.432,
+          "bm25": 10.513,
+          "rrf": 0.03033,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.3626,
+          "bm25": 5.835,
+          "rrf": 0.02814,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3193,
+          "bm25": 5.369,
+          "rrf": 0.02758,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4365,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4271,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4242,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4215,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4063,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3924,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3897,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3886,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3861,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.321,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2959,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.2912,
+          "bm25": 0.0,
+          "rrf": 0.01235,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.2505,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.5928,
+          "bm25": 26.449,
+          "rrf": 0.03252,
+          "synonyms": [
+            "ERD"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5483,
+          "bm25": 36.247,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.5255,
+          "bm25": 13.957,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4966,
+          "bm25": 12.948,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4874,
+          "bm25": 10.244,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+          "matched_lines": [
+            "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.5025,
+          "bm25": 6.824,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4885,
+          "bm25": 8.713,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.5006,
+          "bm25": 6.706,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4451,
+          "bm25": 9.449,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.4786,
+          "bm25": 6.104,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4368,
+          "bm25": 7.514,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3951,
+          "bm25": 7.865,
+          "rrf": 0.02748,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3742,
+          "bm25": 9.302,
+          "rrf": 0.02743,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.4726,
+          "bm25": 4.594,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.436,
+          "bm25": 6.344,
+          "rrf": 0.02721,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4778,
+          "bm25": 4.392,
+          "rrf": 0.02711,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4241,
+          "bm25": 5.332,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.414,
+          "bm25": 4.438,
+          "rrf": 0.02614,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.3917,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.3776,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3354,
+          "bm25": 0.0,
+          "rrf": 0.01235,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.309,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.5197,
+          "bm25": 8.023,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Python",
+            "GitHub"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5226,
+          "bm25": 2.732,
+          "rrf": 0.03178,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.4525,
+          "bm25": 2.775,
+          "rrf": 0.0315,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3924,
+          "bm25": 4.885,
+          "rrf": 0.03016,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+          "matched_lines": [
+            "Công nghệ: n8n, Python",
+            "- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.3906,
+          "bm25": 2.455,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.3863,
+          "bm25": 2.21,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.3002,
+          "bm25": 6.065,
+          "rrf": 0.02847,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4381,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4331,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4304,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.416,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.413,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.4045,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.3821,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.3735,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.3672,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.363,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.3439,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3401,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3198,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.3182,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2867,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4806,
+          "bm25": 27.806,
+          "rrf": 0.03202,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.4846,
+          "bm25": 20.167,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4524,
+          "bm25": 21.305,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4914,
+          "bm25": 5.444,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4681,
+          "bm25": 15.714,
+          "rrf": 0.03078,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+            "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "matched_lines": [
+            "Chứng chỉ: Business Analysis Fundamentals (Udemy)"
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+            "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4765,
+          "bm25": 9.219,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4504,
+          "bm25": 3.574,
+          "rrf": 0.02879,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.4219,
+          "bm25": 6.066,
+          "rrf": 0.02844,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.447,
+          "bm25": 0.701,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.352,
+          "bm25": 9.885,
+          "rrf": 0.02821,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4289,
+          "bm25": 5.281,
+          "rrf": 0.02817,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4426,
+          "bm25": 0.609,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3741,
+          "bm25": 5.281,
+          "rrf": 0.02748,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4402,
+          "bm25": 0.539,
+          "rrf": 0.02724,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4222,
+          "bm25": 0.555,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.4086,
+          "bm25": 0.572,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5162,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.4113,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.3516,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.3404,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.3397,
+          "bm25": 0.0,
+          "rrf": 0.01235,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.3306,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_161e367e7476",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_161e367e7476:experience:0",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.5233,
+          "bm25": 18.291,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "làm việc với khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:1",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "dense_sim": 0.4729,
+          "bm25": 13.298,
+          "rrf": 0.03175,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:2",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.4827,
+          "bm25": 8.944,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:5",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "dense_sim": 0.4477,
+          "bm25": 9.869,
+          "rrf": 0.03101,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_161e367e7476:skills:0",
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4653,
+          "bm25": 1.785,
+          "rrf": 0.02896,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây."
+          ]
+        },
+        {
+          "parent": "cv_161e367e7476:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_161e367e7476:project:1",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+          "dense_sim": 0.4402,
+          "bm25": 18.163,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:3",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "dense_sim": 0.4415,
+          "bm25": 8.234,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:0",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "dense_sim": 0.4141,
+          "bm25": 4.829,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:2",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.",
+          "dense_sim": 0.4283,
+          "bm25": 4.738,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:4",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4352,
+          "bm25": 2.4,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:6",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "dense_sim": 0.4387,
+          "bm25": 1.756,
+          "rrf": 0.02765,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:5",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\nCông nghệ: Tableau, PostgreSQL",
+          "dense_sim": 0.3762,
+          "bm25": 2.756,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:activity:0",
+          "parent": "cv_161e367e7476:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 – 2024)",
+          "dense_sim": 0.3311,
+          "bm25": 3.064,
+          "rrf": 0.02731,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:6",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.",
+          "dense_sim": 0.3449,
+          "bm25": 2.989,
+          "rrf": 0.02727,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:4",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "dense_sim": 0.4072,
+          "bm25": 0.749,
+          "rrf": 0.02669,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:7",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3221,
+          "bm25": 2.756,
+          "rrf": 0.02658,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:3",
+          "parent": "cv_161e367e7476:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3072,
+          "bm25": 2.4,
+          "rrf": 0.02604,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:experience:7",
+          "parent": "cv_161e367e7476:experience#0",
+          "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4473,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:certification:0",
+          "parent": "cv_161e367e7476:certification#0",
+          "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+          "dense_sim": 0.3712,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:summary:0",
+          "parent": "cv_161e367e7476:summary#0",
+          "text": "Mục tiêu: Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+          "dense_sim": 0.364,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:project:8",
+          "parent": "cv_161e367e7476:project#1",
+          "text": "Dự án: Dự án cá nhân\nCông nghệ: n8n, Python",
+          "dense_sim": 0.3236,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_161e367e7476:education:0",
+          "parent": "cv_161e367e7476:education#0",
+          "text": "Học vấn: Khoa học máy tính (2021 – 2025)",
+          "dense_sim": 0.2878,
+          "bm25": 0.0,
+          "rrf": 0.0122,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_161e367e7476",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 88.33,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây."
+            },
+            {
+              "source": 2,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 2,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "reasoning": "CV chứng minh được các kỹ năng SQL và MySQL ở mức độ cao, bao gồm việc viết truy vấn phức tạp và tối ưu hóa truy vấn.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2128,
+            "output_tokens": 293,
+            "seconds": 5.91
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây."
+                },
+                {
+                  "source": 2,
+                  "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+                },
+                {
+                  "source": 2,
+                  "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 3,
+              "text": "Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây."
+            },
+            {
+              "source": 2,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 2,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.92,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+                "- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: n8n, Python"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets."
+            },
+            {
+              "source": 3,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "CV chứng minh được cả ba mức độ yêu cầu của tiêu chí DA2. Mức 1 với việc nêu tên công cụ n8n, mức 2 với việc dựng luồng tự động và mức 3 với việc xây dựng nhiều luồng Make có xử lý lỗi.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2085,
+            "output_tokens": 206,
+            "seconds": 4.14
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: n8n, Python"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: n8n, Python"
+            },
+            {
+              "source": 1,
+              "text": "Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets."
+            },
+            {
+              "source": 3,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.14,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+              "matched_lines": [
+                "- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc gọi API để lấy dữ liệu, nhưng chưa có thông tin về việc tích hợp nhiều API hay xử lý xác thực, phân trang, lỗi.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2040,
+            "output_tokens": 155,
+            "seconds": 3.34
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.34,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+              "matched_lines": [
+                "- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ, với thông tin cụ thể về việc xử lý dữ liệu lớn trên BigQuery.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1927,
+            "output_tokens": 204,
+            "seconds": 4.26
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            },
+            {
+              "source": 1,
+              "text": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.26,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+                "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Tableau, PostgreSQL"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc dựng dashboard và sử dụng công cụ BI, nhưng chưa có thông tin về việc nhiều dashboard phục vụ người dùng thật hoặc cập nhật định kỳ.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2094,
+            "output_tokens": 163,
+            "seconds": 3.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Tableau, PostgreSQL"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Tableau, PostgreSQL"
+            },
+            {
+              "source": 1,
+              "text": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.3,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+              "matched_lines": [
+                "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+                "Công nghệ: Tableau, PostgreSQL"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2141,
+            "output_tokens": 188,
+            "seconds": 4.0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+                },
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 1,
+              "text": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+              "matched_lines": [
+                "- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            },
+            {
+              "source": 3,
+              "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            }
+          ],
+          "reasoning": "CV có liệt kê ngôn ngữ lập trình và có viết script xử lý dữ liệu bằng Python. Ngoài ra, có dự án công khai trên GitHub.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1986,
+            "output_tokens": 232,
+            "seconds": 5.37
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+                },
+                {
+                  "source": 3,
+                  "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            },
+            {
+              "source": 3,
+              "text": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            },
+            {
+              "source": 1,
+              "text": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.37,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:project#1",
+              "text": "Dự án: Dự án cá nhân\n- Dựng luồng n8n tự động chép đơn hàng mới từ Sapo sang Google Sheets.\n- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\nCông nghệ: n8n, Python",
+              "matched_lines": [
+                "Công nghệ: n8n, Python",
+                "- Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            },
+            {
+              "source": 3,
+              "text": "Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về việc học môn quản trị quan hệ khách hàng. Mức 2 cũng có câu trích tương tự. Mức 3 có câu trích về việc quản trị dữ liệu khách hàng trên hệ thống CRM thực tế.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2023,
+            "output_tokens": 230,
+            "seconds": 4.71
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê."
+            },
+            {
+              "source": 3,
+              "text": "Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.71,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất\n- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.\n- Viết các câu lệnh SELECT, JOIN, GROUP BY trên PostgreSQL để trích dữ liệu đơn hàng cho nhóm kinh doanh.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\nCông nghệ: Tableau, PostgreSQL",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng chuỗi cà phê.",
+                "- Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:certification#0",
+              "text": "Chứng chỉ: Business Analysis Fundamentals (Udemy)",
+              "matched_lines": [
+                "Chứng chỉ: Business Analysis Fundamentals (Udemy)"
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+                "- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức, với mức 3 có câu trích rõ ràng về việc thường xuyên làm việc với khách hàng và dẫn họp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2007,
+            "output_tokens": 170,
+            "seconds": 3.94
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.94,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_161e367e7476:experience#0",
+              "text": "Kinh nghiệm: Cộng tác viên dữ liệu tại Công ty TNHH Phần mềm Lam Sơn (05/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.\n- Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\n- Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây."
+              ]
+            },
+            {
+              "parent": "cv_161e367e7476:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Zapier, REST API, Phân tích yêu cầu, thiết kế database, Metabase, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 18431,
+      "output_tokens": 1841
+    },
+    "parallel": 8,
+    "sequential_seconds": 38.98,
+    "seconds": 7.25,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.23,
+      "reference": "trung bình 51 hồ sơ đã chấm",
+      "total": 88.33,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 3,
+          "points": 20.0,
+          "shap": 8.1,
+          "evidence": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.06,
+          "evidence": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.25,
+          "evidence": "Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.66,
+          "evidence": "Viết thư viện Python nhỏ đọc báo cáo Excel và xuất biểu đồ, công khai trên GitHub (github.com/minhanh-data) và có người dùng khác đóng góp.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.68,
+          "evidence": "Quản trị dữ liệu khách hàng trên hệ thống CRM HubSpot của công ty, phân quyền và làm sạch dữ liệu định kỳ.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.55,
+          "evidence": "Gọi API Haravan bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.19,
+          "evidence": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.5,
+          "evidence": "Vẽ ERD 8 thực thể cho hệ thống quản lý giáo dục trong đồ án Phân tích thiết kế hệ thống.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.11,
+          "evidence": "Dựng dashboard Tableau theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.",
+          "missing_for_next": "Không có bằng chứng về nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định.",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 0
+            }
+          ],
+          "levels": 2,
+          "new_total": 78.33,
+          "new_decision": "reject_flag"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 88.33 so với hồ sơ tham chiếu 55.23 (trung bình 51 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.1 (\"Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.1 (\"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.2 (\"Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo n\")\nĐộ vững: kết quả đạt chỉ đổi khi DA3 Làm việc với API từ mức 2 xuống 0 (còn 78.33 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 2 mức."
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst tại Yspace",
+      "body": "Chào bạn,\n\nChúng tôi xin thông báo rằng bạn đã được chọn để tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian sau: [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm về cơ hội này.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 110,
+      "seconds": 2.03
+    },
+    "hr_summary": "Đề xuất: pass | tổng 88.33/100 (rubric 0.1.3-draft)\n+ SQL và cơ sở dữ liệu quan hệ: \"Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 5 phút xuống 10 giây.\"\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark Base, có nhánh xử lý lỗi và gửi cảnh bá\"\n+ Xử lý dữ liệu lớn và kho dữ liệu đám mây: \"Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo ngày để giảm chi phí truy vấn.\"\n\nGiải thích: điểm 88.33 so với hồ sơ tham chiếu 55.23 (trung bình 51 hồ sơ đã chấm).\nKéo điểm lên: DA1 SQL và cơ sở dữ liệu quan hệ +8.1 (\"Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy\"); DA2 Tích hợp và tự động hóa luồng dữ liệu +7.1 (\"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Google Sheets về Lark\"); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây +4.2 (\"Xử lý 2 GB dữ liệu log truy cập (120 nghìn dòng) trên BigQuery, chia bảng theo n\")\nĐộ vững: kết quả đạt chỉ đổi khi DA3 Làm việc với API từ mức 2 xuống 0 (còn 78.33 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 2 mức.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 9.57,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2565,
+      "output_tokens": 664
+    },
+    {
+      "node": "index",
+      "seconds": 0.59,
+      "reused": false,
+      "chunks": 22,
+      "embedding_tokens": 1293
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.28,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.25,
+      "llm_calls": 9,
+      "input_tokens": 18431,
+      "output_tokens": 1841,
+      "decision": "pass",
+      "total": 88.33,
+      "sequential_seconds": 38.98
+    },
+    {
+      "node": "explain",
+      "seconds": 0.12,
+      "llm_calls": 0,
+      "reference": "trung bình 51 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.04,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 110
+    }
+  ],
+  "seconds": 19.86
+}

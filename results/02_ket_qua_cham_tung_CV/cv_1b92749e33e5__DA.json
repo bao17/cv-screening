@@ -1,0 +1,2340 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1b92749e33e5.docx",
+  "cv_id": "cv_1b92749e33e5",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1b92749e33e5.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2161,
+      "output_tokens": 318,
+      "total_tokens": 2479,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.3,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+      "education": [
+        {
+          "school": "Trường Đại học FPT Đà Nẵng",
+          "major": "Thống kê",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Giáo dục Ánh Dương",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "01/2025",
+          "end": "nay",
+          "description": "- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm."
+        },
+        {
+          "organization": "Trang tin sinh viên Đà Nẵng",
+          "title": "Cộng tác viên nội dung",
+          "start": "2023",
+          "end": "2024",
+          "description": "- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nhà sách",
+          "role": null,
+          "description": "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": [
+            "Google Apps Script",
+            "JavaScript"
+          ]
+        }
+      ],
+      "skills": [
+        "Pandas",
+        "Python",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Scrum Fundamentals Certified (SFC)",
+        "Business Analysis Fundamentals (Udemy)",
+        "IELTS 6.5"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4851,
+          "bm25": 18.919,
+          "rrf": 0.03279,
+          "synonyms": [
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3835,
+          "bm25": 2.444,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3507,
+          "bm25": 2.402,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3645,
+          "bm25": 1.227,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.291,
+          "bm25": 5.986,
+          "rrf": 0.03062,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4067,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4022,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3229,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3204,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4968,
+          "bm25": 1.02,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.38,
+          "bm25": 7.344,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4275,
+          "bm25": 2.077,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3576,
+          "bm25": 7.331,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3648,
+          "bm25": 4.482,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4449,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3536,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3511,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2851,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.47,
+          "bm25": 17.767,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4488,
+          "bm25": 2.841,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3739,
+          "bm25": 3.219,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4452,
+          "bm25": 2.406,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3631,
+          "bm25": 2.117,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3363,
+          "bm25": 2.081,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2921,
+          "bm25": 1.686,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3468,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3138,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5164,
+          "bm25": 6.269,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.425,
+          "bm25": 6.004,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4187,
+          "bm25": 6.109,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3858,
+          "bm25": 9.257,
+          "rrf": 0.03154,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4145,
+          "bm25": 5.377,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4004,
+          "bm25": 4.554,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3193,
+          "bm25": 1.986,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3449,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2947,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4856,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4115,
+          "bm25": 5.393,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4141,
+          "bm25": 3.032,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3674,
+          "bm25": 2.568,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4315,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3537,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3533,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3272,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.3205,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.523,
+          "bm25": 37.168,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4748,
+          "bm25": 7.665,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4522,
+          "bm25": 8.845,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4163,
+          "bm25": 11.673,
+          "rrf": 0.03151,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        },
+        {
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "matched_lines": [
+            "- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.4202,
+          "bm25": 6.528,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4012,
+          "bm25": 5.682,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3632,
+          "bm25": 3.625,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.3049,
+          "bm25": 3.372,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3402,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.5411,
+          "bm25": 22.183,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.5014,
+          "bm25": 26.157,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4718,
+          "bm25": 2.136,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Google Apps Script, JavaScript",
+          "matched_lines": [
+            "Công nghệ: Google Apps Script, JavaScript",
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        },
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.4244,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.363,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3327,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3202,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3103,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2604,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.5445,
+          "bm25": 34.963,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4882,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+          ]
+        },
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.4202,
+          "bm25": 14.978,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.4127,
+          "bm25": 5.572,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3844,
+          "bm25": 3.311,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3787,
+          "bm25": 4.719,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3709,
+          "bm25": 5.11,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.3716,
+          "bm25": 0.896,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.2772,
+          "bm25": 1.686,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1b92749e33e5",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_1b92749e33e5:skills:0",
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.455,
+          "bm25": 1.939,
+          "rrf": 0.03178,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1b92749e33e5:skills#0",
+          "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:1",
+          "parent": "cv_1b92749e33e5:experience#1",
+          "text": "Kinh nghiệm: Cộng tác viên nội dung tại Trang tin sinh viên Đà Nẵng (2023 – 2024)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4366,
+          "bm25": 10.279,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:0",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3921,
+          "bm25": 10.279,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:1",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3715,
+          "bm25": 4.347,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:project:2",
+          "parent": "cv_1b92749e33e5:project#0",
+          "text": "Dự án: Hệ thống quản lý nhà sách\nCông nghệ: Google Apps Script, JavaScript",
+          "dense_sim": 0.3521,
+          "bm25": 2.538,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:summary:0",
+          "parent": "cv_1b92749e33e5:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "dense_sim": 0.3601,
+          "bm25": 1.055,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:experience:0",
+          "parent": "cv_1b92749e33e5:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+          "dense_sim": 0.4151,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:certification:0",
+          "parent": "cv_1b92749e33e5:certification#0",
+          "text": "Chứng chỉ: Scrum Fundamentals Certified (SFC); Business Analysis Fundamentals (Udemy); IELTS 6.5",
+          "dense_sim": 0.3963,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1b92749e33e5:education:0",
+          "parent": "cv_1b92749e33e5:education#0",
+          "text": "Học vấn: Thống kê (2021 – 2025)",
+          "dense_sim": 0.291,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_1b92749e33e5",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 28.33,
+    "system_decision": "reject_flag",
+    "decision": "reject_flag",
+    "required_zero": [
+      "DA2"
+    ],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng liên quan đến SQL mà không có bằng chứng cụ thể về việc viết truy vấn hay thiết kế bảng.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1564,
+            "output_tokens": 171,
+            "seconds": 4.29
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.29,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp thông tin về công cụ tích hợp dữ liệu, không có bằng chứng cho các mức độ từ 1 đến 3.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1586,
+            "output_tokens": 143,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Nêu tên công cụ (n8n, Make, Zapier)"
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp",
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc sử dụng công cụ tích hợp và tự động hóa luồng dữ liệu như n8n, Make, Zapier hoặc tương tự, cũng không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'REST API', nhưng không có bằng chứng về việc gọi API để lấy dữ liệu hay tích hợp nhiều API vào hệ thống.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1551,
+            "output_tokens": 130,
+            "seconds": 3.8
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Gọi API để lấy dữ liệu trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "REST API"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.8,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "CV không cung cấp thông tin nào liên quan đến việc xử lý dữ liệu lớn hoặc kho dữ liệu đám mây.",
+          "confidence": "low",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1566,
+            "output_tokens": 142,
+            "seconds": 4.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có tên BigQuery hoặc công cụ xử lý dữ liệu."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc làm sạch, xử lý một bộ dữ liệu cụ thể."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.02,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Assessor tự đánh giá độ tin cậy thấp"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có bất kỳ thông tin nào liên quan đến việc xử lý dữ liệu lớn, sử dụng BigQuery hoặc các công cụ xử lý dữ liệu khác.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ BI mà không có bằng chứng về việc dựng dashboard hoặc báo cáo cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1543,
+            "output_tokens": 153,
+            "seconds": 4.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "reasoning": "CV có nhắc đến 'Phân tích yêu cầu, thiết kế database' nhưng không có bằng chứng cho các yêu cầu cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1755,
+            "output_tokens": 141,
+            "seconds": 3.66
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.66,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1b92749e33e5:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            },
+            {
+              "parent": "cv_1b92749e33e5:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Giáo dục Ánh Dương (01/2025 – nay)\n- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm.",
+              "matched_lines": [
+                "- Chuẩn bị hậu cần cho sự kiện ra mắt sản phẩm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Google Apps Script, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 nhưng thiếu bằng chứng cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1638,
+            "output_tokens": 133,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Google Apps Script, JavaScript"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Google Apps Script, JavaScript"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:project#0",
+              "text": "Dự án: Hệ thống quản lý nhà sách\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Google Apps Script, JavaScript",
+              "matched_lines": [
+                "Công nghệ: Google Apps Script, JavaScript",
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            },
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "reasoning": "CV chỉ thể hiện sự quan tâm tới quản trị doanh nghiệp mà không có bằng chứng về việc học môn hoặc làm đồ án liên quan đến quy trình, ERP, CRM hay đã làm việc với hệ thống quản trị thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1619,
+            "output_tokens": 145,
+            "seconds": 3.97
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Học môn hoặc làm đồ án về quy trình, ERP, CRM"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Quan tâm tới quản trị và vận hành doanh nghiệp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.97,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định. Quan tâm tới quản trị và vận hành doanh nghiệp."
+              ]
+            },
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có thông tin về kỹ năng giao tiếp tốt mà không có bằng chứng cụ thể về trình bày báo cáo hay phối hợp với các bộ phận khác.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1572,
+            "output_tokens": 143,
+            "seconds": 3.78
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.78,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1b92749e33e5:skills#0",
+              "text": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 2,
+      "input_tokens": 17546,
+      "output_tokens": 1603
+    },
+    "parallel": 8,
+    "sequential_seconds": 35.18,
+    "seconds": 7.47,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "low_confidence",
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA4",
+          "reasons": [
+            "low_confidence"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 2,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3152,
+        "output_tokens": 302
+      },
+      "seconds": 1.73
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 53.69,
+      "reference": "trung bình 28 hồ sơ đã chấm",
+      "total": 28.33,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -7.68,
+          "evidence": "",
+          "missing_for_next": "Nêu tên công cụ (n8n, Make, Zapier)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.95,
+          "evidence": "",
+          "missing_for_next": "Không có tên BigQuery hoặc công cụ xử lý dữ liệu.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -5.0,
+          "evidence": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.38,
+          "evidence": "Kỹ năng: Pandas, Python, REST API, Phân tích yêu cầu, thiết kế database, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -1.96,
+          "evidence": "REST API",
+          "missing_for_next": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -1.79,
+          "evidence": "Phân tích yêu cầu, thiết kế database",
+          "missing_for_next": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.95,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.6,
+          "evidence": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -0.24,
+          "evidence": "Quan tâm tới quản trị và vận hành doanh nghiệp.",
+          "missing_for_next": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 28.33 so với hồ sơ tham chiếu 53.69 (trung bình 28 hồ sơ đã chấm).\nKéo điểm lên: DA7 Nền tảng lập trình +0.6 (\"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -7.7 (còn thiếu: Nêu tên công cụ (n8n, Make, Zapier)); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -6.0 (còn thiếu: Không có tên BigQuery hoặc công cụ xử lý dữ liệu.); DA1 SQL và cơ sở dữ liệu quan hệ -5.0 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA4"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "template_fallback",
+    "email": {
+      "subject": "[Yspace] Kết quả ứng tuyển vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian quan tâm và ứng tuyển vị trí Data Analyst tại Yspace. Sau khi cân nhắc, chúng tôi rất tiếc chưa thể tiếp tục với hồ sơ của bạn ở đợt tuyển dụng này.\n\nChúng tôi trân trọng sự quan tâm của bạn dành cho Yspace và mong có dịp đồng hành cùng bạn ở những cơ hội phù hợp hơn trong tương lai. Chúc bạn nhiều sức khỏe và thành công.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "rejected_llm_email": {
+      "subject": "Kết quả tuyển dụng vị trí Data Analyst",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã dành thời gian tham gia quá trình tuyển dụng vị trí Data Analyst tại Yspace. Chúng tôi rất tiếc phải thông báo rằng bạn không được chọn cho vị trí này.\n\nChúng tôi đánh giá cao sự quan tâm của bạn đến công ty và hy vọng sẽ có cơ hội hợp tác trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [
+      "Thư gửi ứng viên không được nêu nhận xét hồ sơ hay lý do đậu/rớt"
+    ],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 109,
+      "seconds": 2.16
+    },
+    "hr_summary": "Đề xuất: reject_flag | tổng 28.33/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: DA2\n+ Nền tảng lập trình: \"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\"\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Nêu tên công cụ (n8n, Make, Zapier))\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Làm việc với API (ghi chú Assessor: Gọi API để lấy dữ liệu trong một việc cụ thể)\n\nGiải thích: điểm 28.33 so với hồ sơ tham chiếu 53.69 (trung bình 28 hồ sơ đã chấm).\nKéo điểm lên: DA7 Nền tảng lập trình +0.6 (\"Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách\")\nKéo điểm xuống: DA2 Tích hợp và tự động hóa luồng dữ liệu -7.7 (còn thiếu: Nêu tên công cụ (n8n, Make, Zapier)); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -6.0 (còn thiếu: Không có tên BigQuery hoặc công cụ xử lý dữ liệu.); DA1 SQL và cơ sở dữ liệu quan hệ -5.0 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): DA2\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: DA2, DA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.4,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2161,
+      "output_tokens": 318
+    },
+    {
+      "node": "index",
+      "seconds": 0.58,
+      "reused": false,
+      "chunks": 9,
+      "embedding_tokens": 402
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.58,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 7.48,
+      "llm_calls": 9,
+      "input_tokens": 14394,
+      "output_tokens": 1301,
+      "decision": "reject_flag",
+      "total": 28.33,
+      "sequential_seconds": 35.18
+    },
+    {
+      "node": "review",
+      "seconds": 1.74,
+      "llm_calls": 2,
+      "input_tokens": 3152,
+      "output_tokens": 302,
+      "reviewed": [
+        "DA2",
+        "DA4"
+      ],
+      "agreed": 2,
+      "decision_before": "reject_flag",
+      "decision": "reject_flag"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.14,
+      "llm_calls": 0,
+      "reference": "trung bình 28 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.17,
+      "mode": "template_fallback",
+      "llm_calls": 1,
+      "input_tokens": 398,
+      "output_tokens": 109
+    }
+  ],
+  "seconds": 18.13
+}

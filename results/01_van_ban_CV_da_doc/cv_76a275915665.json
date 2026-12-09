@@ -1,0 +1,71 @@
+{
+  "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_76a275915665.docx",
+  "layout": "docx",
+  "read_method": "docling",
+  "needs_ocr": false,
+  "usage": {
+    "input_tokens": 2529,
+    "output_tokens": 637,
+    "total_tokens": 3166,
+    "calls": 1,
+    "model": "gpt-4o-mini",
+    "seconds": 8.03,
+    "retries": 0,
+    "blank_descriptions": []
+  },
+  "vision_usage": {},
+  "notes": [],
+  "not_verbatim": [],
+  "profile": {
+    "summary": "Trở thành chuyên viên phân tích dữ liệu trong 2 năm tới, học hỏi từ dự án thực tế.",
+    "education": [
+      {
+        "school": "Trường Đại học Duy Tân",
+        "major": "Hệ thống thông tin quản lý",
+        "degree": null,
+        "start": "2022",
+        "end": "2026",
+        "status": null
+      }
+    ],
+    "experiences": [
+      {
+        "organization": "Công ty TNHH Logistics Tiên Sa",
+        "title": "Nhân viên part-time vận hành",
+        "start": "06/2026",
+        "end": "nay",
+        "description": "- Thiết kế và triển khai cơ sở dữ liệu quản lý học viên cho khách hàng, từ khảo sát yêu cầu đến vận hành.\n- Thiết kế 12 bảng dữ liệu và viết truy vấn dùng window function (ROW_NUMBER, LAG) tính tỷ lệ khách quay lại trên 1,2 triệu dòng đơn hàng.\n- Viết module gọi 4 API bán hàng có xử lý token hết hạn, phân trang và ghi lại lỗi để chạy lại.\n- Thiết kế pipeline ETL chạy hằng đêm: lấy dữ liệu từ Lark Base, làm sạch bằng Python rồi nạp vào BigQuery, ghi log và tự chạy lại khi lỗi.\n- Phát triển công cụ Python thu thập và làm sạch dữ liệu giá sản phẩm, mã nguồn công khai tại github.com/ngocha-analytics/price-tracker.\n- Dựng dashboard Looker Studio theo dõi doanh thu và đơn hàng theo kênh bán cho đồ án tốt nghiệp.\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+      },
+      {
+        "organization": null,
+        "title": "Đồ án môn học: Hệ thống quản lý chuỗi cà phê",
+        "start": "2025",
+        "end": null,
+        "description": "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Làm sạch bộ dữ liệu giao dịch khách sạn (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm."
+      },
+      {
+        "organization": null,
+        "title": "Dự án cá nhân",
+        "start": "2025",
+        "end": "2026",
+        "description": "- Dùng MySQL ghép bảng khách hàng, đơn hàng và sản phẩm bằng JOIN để làm báo cáo bán hàng hằng tuần.\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng – bán hàng trên Odoo.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+      }
+    ],
+    "projects": [],
+    "skills": [
+      "MySQL",
+      "BigQuery",
+      "JavaScript",
+      "Power Automate",
+      "REST API",
+      "Phân tích yêu cầu, thiết kế database",
+      "Tableau",
+      "Giao tiếp tốt, làm việc nhóm",
+      "Microsoft Office"
+    ],
+    "certifications": [],
+    "activities": [
+      "Thành viên Câu lạc bộ Kỹ năng (2023 – 2025)"
+    ]
+  }
+}

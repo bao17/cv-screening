@@ -1,0 +1,3879 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9959979511bf.pdf",
+  "cv_id": "cv_9959979511bf",
+  "job_id": "DA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_9959979511bf.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4998,
+      "output_tokens": 1281,
+      "total_tokens": 6279,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 15.61,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Gia sư Toán'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": null,
+      "education": [
+        {
+          "school": "Trường Đại học Bách khoa - Đại học Đà Nẵng",
+          "major": "Công nghệ thông tin",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Nội thất Gỗ Thông",
+          "title": "Thực tập sinh Phân tích dữ liệu",
+          "start": "04/2025",
+          "end": "nay",
+          "description": "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng."
+        },
+        {
+          "organization": null,
+          "title": "Gia sư Toán",
+          "start": "2023",
+          "end": "2024",
+          "description": "null"
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý nội thất",
+          "role": "Đồ án môn học",
+          "description": "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "technologies": [
+            "Python",
+            "Odoo"
+          ]
+        },
+        {
+          "name": null,
+          "role": "Dự án cá nhân",
+          "description": "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "technologies": [
+            "Python",
+            "Pandas"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "Pandas",
+        "JavaScript",
+        "Tự động hóa: Power Automate",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Tableau",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)",
+        "Power BI Data Analyst Associate (PL-300)",
+        "TOEIC 750"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5809,
+          "bm25": 35.891,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.495,
+          "bm25": 13.658,
+          "rrf": 0.03226,
+          "synonyms": [
+            "PostgreSQL"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4112,
+          "bm25": 6.488,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.4138,
+          "bm25": 4.099,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4083,
+          "bm25": 4.289,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4283,
+          "bm25": 3.093,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3878,
+          "bm25": 3.093,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.379,
+          "bm25": 3.241,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3397,
+          "bm25": 5.75,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3447,
+          "bm25": 3.459,
+          "rrf": 0.02804,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.283,
+          "bm25": 3.813,
+          "rrf": 0.02758,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3347,
+          "bm25": 2.46,
+          "rrf": 0.02688,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3246,
+          "bm25": 2.021,
+          "rrf": 0.02652,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.4066,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.3789,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3781,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3698,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3575,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3555,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2726,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5736,
+          "bm25": 16.908,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tự động hóa",
+            "Power Automate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3505,
+          "bm25": 18.217,
+          "rrf": 0.02955,
+          "synonyms": [
+            "Make"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.45,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.4293,
+          "bm25": 13.422,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4484,
+          "bm25": 9.185,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4017,
+          "bm25": 10.573,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4046,
+          "bm25": 5.579,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3817,
+          "bm25": 5.579,
+          "rrf": 0.02867,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3908,
+          "bm25": 4.23,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.3915,
+          "bm25": 4.043,
+          "rrf": 0.02837,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3735,
+          "bm25": 4.583,
+          "rrf": 0.02804,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.3865,
+          "bm25": 3.984,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.4223,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.4124,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4086,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4062,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3477,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3464,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3423,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2575,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.522,
+          "bm25": 23.843,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4844,
+          "bm25": 13.945,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+          "matched_lines": [
+            "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.4246,
+          "bm25": 2.614,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3768,
+          "bm25": 5.372,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3943,
+          "bm25": 3.069,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.3694,
+          "bm25": 3.679,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4109,
+          "bm25": 2.318,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.407,
+          "bm25": 2.318,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3891,
+          "bm25": 2.486,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.3342,
+          "bm25": 6.508,
+          "rrf": 0.02903,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3712,
+          "bm25": 2.486,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.3764,
+          "bm25": 1.959,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.316,
+          "bm25": 3.413,
+          "rrf": 0.02781,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3664,
+          "bm25": 2.386,
+          "rrf": 0.02778,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.3348,
+          "bm25": 1.846,
+          "rrf": 0.02667,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3299,
+          "bm25": 1.744,
+          "rrf": 0.02614,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3673,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3527,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.325,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2596,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4973,
+          "bm25": 24.267,
+          "rrf": 0.03252,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5796,
+          "bm25": 7.753,
+          "rrf": 0.03154,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.4645,
+          "bm25": 18.711,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.4663,
+          "bm25": 7.354,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.4864,
+          "bm25": 5.346,
+          "rrf": 0.02996,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+            "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "matched_lines": [
+            "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.431,
+          "bm25": 10.74,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4598,
+          "bm25": 7.731,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3935,
+          "bm25": 13.535,
+          "rrf": 0.02957,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3945,
+          "bm25": 7.841,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4276,
+          "bm25": 7.731,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.4291,
+          "bm25": 2.949,
+          "rrf": 0.02859,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4046,
+          "bm25": 2.292,
+          "rrf": 0.02798,
+          "synonyms": [
+            "pandas"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3742,
+          "bm25": 7.027,
+          "rrf": 0.02762,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.3936,
+          "bm25": 2.16,
+          "rrf": 0.0274,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3912,
+          "bm25": 1.915,
+          "rrf": 0.02685,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3679,
+          "bm25": 1.72,
+          "rrf": 0.02614,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3134,
+          "bm25": 1.88,
+          "rrf": 0.02598,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3424,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2749,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.2662,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.5169,
+          "bm25": 20.856,
+          "rrf": 0.03252,
+          "synonyms": [
+            "báo cáo",
+            "Looker Studio",
+            "Looker"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.4985,
+          "bm25": 18.447,
+          "rrf": 0.032,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5451,
+          "bm25": 5.019,
+          "rrf": 0.03089,
+          "synonyms": [
+            "Tableau"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.4468,
+          "bm25": 9.37,
+          "rrf": 0.03055,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4437,
+          "bm25": 9.947,
+          "rrf": 0.03054,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+            "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "matched_lines": [
+            "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4113,
+          "bm25": 11.977,
+          "rrf": 0.03009,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3989,
+          "bm25": 11.977,
+          "rrf": 0.02991,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3686,
+          "bm25": 13.201,
+          "rrf": 0.02921,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3719,
+          "bm25": 9.349,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4373,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4181,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4077,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3963,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.3953,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3873,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3597,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.353,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.347,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3012,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2895,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5591,
+          "bm25": 35.926,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.5088,
+          "bm25": 21.464,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4827,
+          "bm25": 14.777,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4727,
+          "bm25": 7.92,
+          "rrf": 0.02991,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.4284,
+          "bm25": 13.057,
+          "rrf": 0.02971,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+            "- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4487,
+          "bm25": 12.678,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.4542,
+          "bm25": 5.71,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.437,
+          "bm25": 9.406,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.4441,
+          "bm25": 7.92,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4538,
+          "bm25": 5.491,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3887,
+          "bm25": 10.662,
+          "rrf": 0.02885,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.3659,
+          "bm25": 7.933,
+          "rrf": 0.02786,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.432,
+          "bm25": 5.229,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4067,
+          "bm25": 4.55,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3685,
+          "bm25": 5.396,
+          "rrf": 0.02703,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3834,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3627,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3348,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3309,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.3182,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.4895,
+          "bm25": 14.424,
+          "rrf": 0.03252,
+          "synonyms": [
+            "script",
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5214,
+          "bm25": 2.719,
+          "rrf": 0.03154,
+          "synonyms": [
+            "JavaScript"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.4479,
+          "bm25": 2.279,
+          "rrf": 0.03033,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.4201,
+          "bm25": 2.551,
+          "rrf": 0.03031,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3627,
+          "bm25": 4.226,
+          "rrf": 0.03009,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+          "matched_lines": [
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+            "Công nghệ: Python, Pandas"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+          "matched_lines": [
+            "Công nghệ: Python, Odoo",
+            "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3743,
+          "bm25": 9.784,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3882,
+          "bm25": 8.876,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.3588,
+          "bm25": 5.82,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3243,
+          "bm25": 2.093,
+          "rrf": 0.02798,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.3022,
+          "bm25": 2.123,
+          "rrf": 0.02731,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.4607,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.3622,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3603,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.3395,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.312,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.3092,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.3082,
+          "bm25": 0.0,
+          "rrf": 0.01316,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.303,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.2996,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.2761,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.6078,
+          "bm25": 23.935,
+          "rrf": 0.03279,
+          "synonyms": [
+            "ERP",
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.5344,
+          "bm25": 9.095,
+          "rrf": 0.032,
+          "synonyms": [
+            "Odoo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4641,
+          "bm25": 4.644,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3627,
+          "bm25": 3.363,
+          "rrf": 0.02765,
+          "synonyms": [
+            "Lark"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5298,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+          "matched_lines": [
+            "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+            "Công nghệ: Python, Odoo",
+            "- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4075,
+          "bm25": 12.79,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4015,
+          "bm25": 8.797,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3846,
+          "bm25": 5.146,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.4026,
+          "bm25": 2.36,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4167,
+          "bm25": 0.661,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3736,
+          "bm25": 4.644,
+          "rrf": 0.0284,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.395,
+          "bm25": 0.58,
+          "rrf": 0.02801,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.301,
+          "bm25": 4.673,
+          "rrf": 0.02765,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.3686,
+          "bm25": 1.048,
+          "rrf": 0.0276,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.3738,
+          "bm25": 0.546,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3682,
+          "bm25": 0.661,
+          "rrf": 0.02722,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.3909,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3427,
+          "bm25": 0.0,
+          "rrf": 0.01299,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.3389,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.3358,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_9959979511bf",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_9959979511bf:experience:1",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "dense_sim": 0.4877,
+          "bm25": 17.355,
+          "rrf": 0.03227,
+          "synonyms": [
+            "báo cáo",
+            "làm việc với khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:3",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4801,
+          "bm25": 24.12,
+          "rrf": 0.03226,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:7",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4477,
+          "bm25": 24.292,
+          "rrf": 0.03154,
+          "synonyms": [
+            "báo cáo",
+            "thuyết trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:3",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "dense_sim": 0.4535,
+          "bm25": 11.635,
+          "rrf": 0.03101,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:5",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+          "dense_sim": 0.403,
+          "bm25": 14.656,
+          "rrf": 0.02971,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "matched_lines": [
+            "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+            "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+          ]
+        },
+        {
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+          "matched_lines": [
+            "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+            "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_9959979511bf:project:0",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "dense_sim": 0.4105,
+          "bm25": 11.339,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:certification:0",
+          "parent": "cv_9959979511bf:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+          "dense_sim": 0.4303,
+          "bm25": 3.863,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:skills:0",
+          "parent": "cv_9959979511bf:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4776,
+          "bm25": 1.707,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:2",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.",
+          "dense_sim": 0.4512,
+          "bm25": 2.121,
+          "rrf": 0.02908,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:0",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "dense_sim": 0.3937,
+          "bm25": 9.37,
+          "rrf": 0.02862,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:2",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "dense_sim": 0.3915,
+          "bm25": 8.446,
+          "rrf": 0.02822,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:6",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4048,
+          "bm25": 2.121,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:1",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3195,
+          "bm25": 4.284,
+          "rrf": 0.02748,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:4",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "dense_sim": 0.3681,
+          "bm25": 3.824,
+          "rrf": 0.02742,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:4",
+          "parent": "cv_9959979511bf:project#0",
+          "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\nCông nghệ: Python, Odoo",
+          "dense_sim": 0.3468,
+          "bm25": 2.392,
+          "rrf": 0.02705,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:6",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+          "dense_sim": 0.4181,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:5",
+          "parent": "cv_9959979511bf:experience#0",
+          "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.",
+          "dense_sim": 0.3972,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:project:8",
+          "parent": "cv_9959979511bf:project#1",
+          "text": "Dự án: không tên (vai trò: Dự án cá nhân)\nCông nghệ: Python, Pandas",
+          "dense_sim": 0.3016,
+          "bm25": 0.0,
+          "rrf": 0.01282,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:experience:7",
+          "parent": "cv_9959979511bf:experience#1",
+          "text": "Kinh nghiệm: Gia sư Toán (2023 – 2024)",
+          "dense_sim": 0.2996,
+          "bm25": 0.0,
+          "rrf": 0.01266,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_9959979511bf:education:0",
+          "parent": "cv_9959979511bf:education#0",
+          "text": "Học vấn: Công nghệ thông tin (2021 – 2025)",
+          "dense_sim": 0.2959,
+          "bm25": 0.0,
+          "rrf": 0.0125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_9959979511bf",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 80.0,
+    "system_decision": "pass",
+    "decision": "pass",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+            }
+          ],
+          "reasoning": "CV có liệt kê SQL cơ bản trong kỹ năng và có viết truy vấn tối ưu trong công việc thực tập, nhưng chưa có bằng chứng về thiết kế bảng hoặc truy vấn phức tạp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1855,
+            "output_tokens": 224,
+            "seconds": 5.53
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.53,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho cả 3 mức độ, từ việc nêu tên công cụ đến việc mô tả cụ thể các luồng tự động hóa dữ liệu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2004,
+            "output_tokens": 241,
+            "seconds": 5.58
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            },
+            {
+              "source": 2,
+              "text": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.58,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:project#1",
+              "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc gọi API để lấy dữ liệu, nhưng chưa có thông tin về việc tích hợp nhiều API hay xử lý xác thực.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1729,
+            "output_tokens": 150,
+            "seconds": 4.2
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.21,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+              "matched_lines": [
+                "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc làm sạch bộ dữ liệu cụ thể, nhưng không có thông tin về quy mô dữ liệu lớn hay việc sử dụng kho dữ liệu đám mây.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1984,
+            "output_tokens": 173,
+            "seconds": 4.63
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "SQL cơ bản, Pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "SQL cơ bản, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.63,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+                "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+              "matched_lines": [
+                "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+            },
+            {
+              "source": 1,
+              "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có tên công cụ BI, mức 2 có báo cáo cụ thể, mức 3 có báo cáo phục vụ quyết định.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1954,
+            "output_tokens": 230,
+            "seconds": 5.58
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+            },
+            {
+              "source": 1,
+              "text": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.58,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+                "- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:certification#0",
+              "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750",
+              "matched_lines": [
+                "Chứng chỉ: Agile with Atlassian Jira (Coursera); Power BI Data Analyst Associate (PL-300); TOEIC 750"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2044,
+            "output_tokens": 152,
+            "seconds": 4.02
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.03,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:project#1",
+              "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+                "- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Python, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có đủ bằng chứng cho mức 3 với dự án hoàn chỉnh sử dụng Python và có mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1861,
+            "output_tokens": 162,
+            "seconds": 4.11
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Python, Pandas"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Python, Pandas"
+            },
+            {
+              "source": 1,
+              "text": "Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+            },
+            {
+              "source": 3,
+              "text": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.11,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:project#1",
+              "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+              "matched_lines": [
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.",
+                "Công nghệ: Python, Pandas"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+              "matched_lines": [
+                "Công nghệ: Python, Odoo",
+                "- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc tham gia đồ án môn học liên quan đến hệ thống ERP, chứng minh sự quan tâm và hiểu biết về quản trị doanh nghiệp. Tuy nhiên, chưa có bằng chứng về việc làm việc với hệ thống quản trị thực tế trong doanh nghiệp.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2019,
+            "output_tokens": 192,
+            "seconds": 4.61
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            },
+            {
+              "source": 1,
+              "text": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.61,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+              "matched_lines": [
+                "- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+                "Công nghệ: Python, Odoo",
+                "- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, Pandas, JavaScript, Tự động hóa: Power Automate, REST API, Phân tích yêu cầu, thiết kế database, Tableau, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 2,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 3,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức độ. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về làm việc với khách hàng và dẫn họp, mức 3 có câu trích về việc thường xuyên trình bày báo cáo và thuyết trình.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 2067,
+            "output_tokens": 250,
+            "seconds": 5.84
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+                },
+                {
+                  "source": 2,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                },
+                {
+                  "source": 3,
+                  "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 1,
+              "text": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối."
+            },
+            {
+              "source": 2,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            },
+            {
+              "source": 3,
+              "text": "Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "giao tiếp tốt"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 5.84,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_9959979511bf:experience#0",
+              "text": "Kinh nghiệm: Thực tập sinh Phân tích dữ liệu tại Công ty TNHH Nội thất Gỗ Thông (04/2025 – nay)\n- Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.\n- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.\n- Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.\n- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\n- Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.\n- Hỗ trợ nhập liệu và kiểm tra chứng từ hằng ngày.\n- Sắp xếp hồ sơ, lưu trữ tài liệu của phòng.",
+              "matched_lines": [
+                "- Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+                "- Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:project#0",
+              "text": "Dự án: Hệ thống quản lý nội thất (vai trò: Đồ án môn học)\n- Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.\n- Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phân công công việc và theo dõi tiến độ cho nhóm 4 thành viên.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Odoo",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên."
+              ]
+            },
+            {
+              "parent": "cv_9959979511bf:project#1",
+              "text": "Dự án: không tên (vai trò: Dự án cá nhân)\n- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\nCông nghệ: Python, Pandas",
+              "matched_lines": [
+                "- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+                "- Viết script Python (Pandas) tự động gộp 30 file Excel báo cáo bán hàng thành một bảng."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 0,
+      "input_tokens": 17517,
+      "output_tokens": 1774
+    },
+    "parallel": 8,
+    "sequential_seconds": 44.12,
+    "seconds": 10.07,
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 54.43,
+      "reference": "trung bình 44 hồ sơ đã chấm",
+      "total": 80.0,
+      "formula_decision": "pass",
+      "contributions": [
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 3,
+          "points": 15.0,
+          "shap": 7.5,
+          "evidence": "Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi cảnh báo.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 4.32,
+          "evidence": "Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 3,
+          "points": 10.0,
+          "shap": 3.64,
+          "evidence": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.5,
+          "evidence": "Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.16,
+          "evidence": "Thường xuyên làm việc với khách hàng, dẫn họp chốt yêu cầu báo cáo và đào tạo người dùng cuối.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 1.82,
+          "evidence": "Tối ưu truy vấn báo cáo trên PostgreSQL bằng chỉ mục và CTE, giảm thời gian chạy từ 3 phút xuống 10 giây.",
+          "missing_for_next": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.59,
+          "evidence": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.06,
+          "evidence": "Đồ án môn Hệ thống ERP: mô phỏng quy trình mua hàng - bán hàng trên Odoo.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.98,
+          "evidence": "Làm sạch bộ dữ liệu giao dịch bán lẻ (xử lý giá trị thiếu, dòng trùng, chuẩn hóa ngày tháng) bằng Pandas.",
+          "missing_for_next": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 0
+            }
+          ],
+          "levels": 2,
+          "new_total": 66.67,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 0
+            }
+          ],
+          "levels": 2,
+          "new_total": 70.0,
+          "new_decision": "reject_flag"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 2,
+              "to": 1
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 3,
+              "to": 2
+            }
+          ],
+          "levels": 2,
+          "new_total": 68.33,
+          "new_decision": "review"
+        }
+      ],
+      "check": 0.0,
+      "text": "Giải thích: điểm 80.0 so với hồ sơ tham chiếu 54.43 (trung bình 44 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.5 (\"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center \"); DA5 Báo cáo và dashboard +4.3 (\"Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng đ\"); DA7 Nền tảng lập trình +3.6 (\"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục\")\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 0 (còn 66.67 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 2 mức."
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Data Analyst",
+      "body": "Chào bạn,\n\nChúng tôi xin thông báo rằng bạn đã được chọn để tham gia phỏng vấn cho vị trí Data Analyst tại Yspace. Xin vui lòng xác nhận tham gia phỏng vấn vào thời gian [thời gian phỏng vấn]. \n\nChúng tôi rất mong được gặp bạn và trao đổi thêm.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 101,
+      "seconds": 2.03
+    },
+    "hr_summary": "Đề xuất: pass | tổng 80.0/100 (rubric 0.1.3-draft)\n+ Tích hợp và tự động hóa luồng dữ liệu: \"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center về Lark Base, có nhánh xử lý lỗi và gửi \"\n+ Báo cáo và dashboard: \"Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng để quyết định nhập hàng hằng tháng.\"\n+ Nền tảng lập trình: \"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\"\n\nGiải thích: điểm 80.0 so với hồ sơ tham chiếu 54.43 (trung bình 44 hồ sơ đã chấm).\nKéo điểm lên: DA2 Tích hợp và tự động hóa luồng dữ liệu +7.5 (\"Xây 6 luồng Make chạy mỗi giờ đồng bộ đơn hàng, tồn kho từ Shopee Seller Center \"); DA5 Báo cáo và dashboard +4.3 (\"Duy trì hệ thống báo cáo Looker Studio cho 4 phòng ban, được trưởng phòng dùng đ\"); DA7 Nền tảng lập trình +3.6 (\"Gọi API OpenWeather bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục\")\nĐộ vững: kết quả đạt chỉ đổi khi DA1 SQL và cơ sở dữ liệu quan hệ từ mức 2 xuống 0 (còn 66.67 điểm, không đạt (thiếu tiêu chí bắt buộc)); tức phải sai ít nhất 2 mức.",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 53.77,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 2,
+      "input_tokens": 4998,
+      "output_tokens": 1281
+    },
+    {
+      "node": "index",
+      "seconds": 5.68,
+      "reused": false,
+      "chunks": 20,
+      "embedding_tokens": 1271
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.94,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 10.07,
+      "llm_calls": 9,
+      "input_tokens": 17517,
+      "output_tokens": 1774,
+      "decision": "pass",
+      "total": 80.0,
+      "sequential_seconds": 44.12
+    },
+    {
+      "node": "explain",
+      "seconds": 0.18,
+      "llm_calls": 0,
+      "reference": "trung bình 44 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.04,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 397,
+      "output_tokens": 101
+    }
+  ],
+  "seconds": 72.72
+}

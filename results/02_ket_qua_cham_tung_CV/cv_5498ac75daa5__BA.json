@@ -1,0 +1,1870 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5498ac75daa5.pdf",
+  "cv_id": "cv_5498ac75daa5",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_5498ac75daa5.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2115,
+      "output_tokens": 208,
+      "total_tokens": 2323,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 4.11,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+          "major": "Quản trị kinh doanh",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý giáo dục",
+          "role": null,
+          "description": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Phân tích yêu cầu (BA)",
+        "Draw.io",
+        "BPMN",
+        "Viết tài liệu",
+        "Excel",
+        "Google Sheets",
+        "Giải quyết vấn đề tốt",
+        "Giao tiếp tốt",
+        "Ham học hỏi",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "SQL for Data Analysis (Coursera)",
+        "TOEIC 750"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5675,
+          "bm25": 19.022,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.5472,
+          "bm25": 28.78,
+          "rrf": 0.03252,
+          "synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.4466,
+          "bm25": 11.338,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3283,
+          "bm25": 1.54,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3226,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.2974,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5738,
+          "bm25": 7.823,
+          "rrf": 0.03279,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3581,
+          "bm25": 5.608,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4355,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.3702,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3326,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.2859,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.493,
+          "bm25": 14.74,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.4866,
+          "bm25": 17.819,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "matched_lines": [
+            "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.3536,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3469,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.311,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.2961,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.5652,
+          "bm25": 23.227,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.5274,
+          "bm25": 24.324,
+          "rrf": 0.03252,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4426,
+          "bm25": 5.384,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3418,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.3009,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3008,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4119,
+          "bm25": 24.871,
+          "rrf": 0.03279,
+          "synonyms": [
+            "giải quyết vấn đề"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.379,
+          "bm25": 1.506,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3717,
+          "bm25": 5.338,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.3789,
+          "bm25": 3.011,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.348,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.319,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4598,
+          "bm25": 6.923,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4495,
+          "bm25": 10.209,
+          "rrf": 0.03252,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.316,
+          "bm25": 1.506,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.3491,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3421,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.3387,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_5498ac75daa5",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_5498ac75daa5:certification:0",
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "dense_sim": 0.504,
+          "bm25": 21.401,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:skills:0",
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "dense_sim": 0.4835,
+          "bm25": 6.665,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_5498ac75daa5:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+          ]
+        },
+        {
+          "parent": "cv_5498ac75daa5:skills#0",
+          "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_5498ac75daa5:education:0",
+          "parent": "cv_5498ac75daa5:education#0",
+          "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+          "dense_sim": 0.3538,
+          "bm25": 7.525,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:summary:0",
+          "parent": "cv_5498ac75daa5:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3871,
+          "bm25": 5.972,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:project:0",
+          "parent": "cv_5498ac75daa5:project#0",
+          "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "dense_sim": 0.3495,
+          "bm25": 1.54,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_5498ac75daa5:activity:0",
+          "parent": "cv_5498ac75daa5:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Kỹ năng (2022 - 2024)",
+          "dense_sim": 0.353,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_5498ac75daa5",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 40.0,
+    "system_decision": "reject",
+    "decision": "reject",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "reasoning": "CV chỉ đề cập đến 'phân tích yêu cầu (BA)' mà không có thông tin cụ thể về dự án hay sản phẩm đầu ra.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1657,
+            "output_tokens": 159,
+            "seconds": 3.87
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu (BA)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu (BA)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.88,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5498ac75daa5:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ nhắc đến kỹ năng phân tích yêu cầu một cách chung chung, không có thông tin về việc thu thập và phân tích yêu cầu cho một dự án cụ thể hay làm việc với khách hàng thật.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "reasoning": "CV chỉ nêu tên công cụ vẽ quy trình mà không có bằng chứng về việc vẽ quy trình cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1577,
+            "output_tokens": 126,
+            "seconds": 3.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Draw.io"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Draw.io"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê công cụ vẽ quy trình như Draw.io và BPMN, không có thông tin về việc vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 2,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc viết tài liệu và cụ thể là viết hướng dẫn sử dụng cho phần mềm, nhưng không có thông tin về việc bộ tài liệu đó được sử dụng để bàn giao hoặc đào tạo.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1657,
+            "output_tokens": 153,
+            "seconds": 3.62
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Viết tài liệu"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Viết tài liệu"
+            },
+            {
+              "source": 2,
+              "text": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.62,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5498ac75daa5:project#0",
+              "text": "Dự án: Hệ thống quản lý giáo dục\nViết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+              "matched_lines": [
+                "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến Excel và Google Sheets, nhưng không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong một việc cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1619,
+            "output_tokens": 137,
+            "seconds": 3.5
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.5,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5498ac75daa5:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong công việc cụ thể, cũng như không có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với việc tự nhận 'giải quyết vấn đề tốt'.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1591,
+            "output_tokens": 124,
+            "seconds": 3.13
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giải quyết vấn đề tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cải tiến có kết quả đo được (giảm thời gian, giảm lỗi)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giải quyết vấn đề tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.13,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "reasoning": "CV chỉ có bằng chứng cho mức 1 với câu trích 'Giao tiếp tốt'. Không có bằng chứng cho mức 2 và 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1637,
+            "output_tokens": 135,
+            "seconds": 3.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm việc với khách hàng hoặc người dùng trong một dự án."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Giao tiếp tốt"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_5498ac75daa5:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:education#0",
+              "text": "Học vấn: Quản trị kinh doanh (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_5498ac75daa5:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 với chứng chỉ SQL, và có tự nhận là ham học hỏi cho mức 1, nhưng chưa có đủ chứng chỉ liên quan hoặc áp dụng công cụ mới cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1615,
+            "output_tokens": 151,
+            "seconds": 4.38
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.38,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_5498ac75daa5:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750"
+              ]
+            },
+            {
+              "parent": "cv_5498ac75daa5:skills#0",
+              "text": "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Phân tích yêu cầu (BA), Draw.io, BPMN, Viết tài liệu, Excel, Google Sheets, Giải quyết vấn đề tốt, Giao tiếp tốt, Ham học hỏi, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 3,
+      "input_tokens": 16206,
+      "output_tokens": 1521
+    },
+    "parallel": 8,
+    "sequential_seconds": 25.01,
+    "seconds": 4.39,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4853,
+        "output_tokens": 536
+      },
+      "seconds": 2.15
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 56.43,
+      "reference": "trung bình 49 hồ sơ đã chấm",
+      "total": 40.0,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 1,
+          "points": 8.33,
+          "shap": -8.33,
+          "evidence": "Phân tích yêu cầu (BA)",
+          "missing_for_next": "Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.35,
+          "evidence": "Draw.io",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.52,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.31,
+          "evidence": "Giao tiếp tốt",
+          "missing_for_next": "Làm việc với khách hàng hoặc người dùng trong một dự án.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 1.63,
+          "evidence": "Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.",
+          "missing_for_next": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.09,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera); TOEIC 750",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.61,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera)",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -0.07,
+          "evidence": "Giải quyết vấn đề tốt",
+          "missing_for_next": "Đề xuất cải tiến một quy trình hoặc xử lý một vấn đề cụ thể",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 40.0 so với hồ sơ tham chiếu 56.43 (trung bình 49 hồ sơ đã chấm).\nKéo điểm lên: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +1.6 (\"Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -4.3 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA4 Làm việc với dữ liệu -2.5 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 1 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA4"
+    }
+  },
+  "feedback": {
+    "outcome": "reject",
+    "mode": "llm",
+    "email": {
+      "subject": "Kết quả tuyển dụng vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và tham gia ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Sau quá trình xem xét, chúng tôi rất tiếc phải thông báo rằng bạn chưa được chọn cho vị trí này.\n\nChúng tôi chúc bạn sẽ tìm được cơ hội phù hợp trong tương lai.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 109,
+      "seconds": 2.69
+    },
+    "hr_summary": "Đề xuất: reject | tổng 40.0/100 (rubric 0.1.3-draft)\n+ Viết tài liệu (SOP, đặc tả) và chuyển giao: \"Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\"\n+ Tự học, tiếp thu kiến thức mới: \"Chứng chỉ: SQL for Data Analysis (Coursera)\"\n- Phân tích nghiệp vụ và thu thập yêu cầu (ghi chú Assessor: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn người dùng, viết user story).)\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n\nGiải thích: điểm 40.0 so với hồ sơ tham chiếu 56.43 (trung bình 49 hồ sơ đã chấm).\nKéo điểm lên: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao +1.6 (\"Viết hướng dẫn sử dụng 15 trang cho phần mềm quản lý thư viện của nhóm.\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera)\")\nKéo điểm xuống: BA1 Phân tích nghiệp vụ và thu thập yêu cầu -8.3 (còn thiếu: Không có bằng chứng về việc thu thập, phân tích yêu cầu cho một dự án (phỏng vấn); BA2 Mô hình hóa quy trình, xây dựng workflow -4.3 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA4 Làm việc với dữ liệu -2.5 (còn thiếu: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 1 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA1, BA2, BA4",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.51,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2115,
+      "output_tokens": 208
+    },
+    {
+      "node": "index",
+      "seconds": 0.84,
+      "reused": false,
+      "chunks": 6,
+      "embedding_tokens": 239
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.34,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 4.39,
+      "llm_calls": 7,
+      "input_tokens": 11353,
+      "output_tokens": 985,
+      "decision": "reject",
+      "total": 40.0,
+      "sequential_seconds": 25.01
+    },
+    {
+      "node": "review",
+      "seconds": 2.15,
+      "llm_calls": 3,
+      "input_tokens": 4853,
+      "output_tokens": 536,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA4"
+      ],
+      "agreed": 3,
+      "decision_before": "reject",
+      "decision": "reject"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.08,
+      "llm_calls": 0,
+      "reference": "trung bình 49 hồ sơ đã chấm"
+    },
+    {
+      "node": "feedback",
+      "seconds": 2.69,
+      "mode": "llm",
+      "llm_calls": 1,
+      "input_tokens": 400,
+      "output_tokens": 109
+    }
+  ],
+  "seconds": 16.03
+}

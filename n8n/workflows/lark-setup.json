@@ -1,0 +1,143 @@
+{
+  "name": "Lark: thiết lập Base tuyển dụng (chạy một lần)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "dc120902-aef7-46fc-9052-fc38c6c9ff3a",
+      "name": "Bấm để tạo bảng",
+      "position": [
+        0,
+        0
+      ],
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createTable",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "body": "{\"table\": {\"name\": \"Hồ sơ ứng tuyển\", \"default_view_name\": \"Tất cả\", \"fields\": [{\"field_name\": \"Mã hồ sơ\", \"type\": 1}, {\"field_name\": \"Ứng viên\", \"type\": 1}, {\"field_name\": \"Email\", \"type\": 1}, {\"field_name\": \"File CV\", \"type\": 17}, {\"field_name\": \"Số điện thoại\", \"type\": 1}, {\"field_name\": \"Link hồ sơ\", \"type\": 1}, {\"field_name\": \"Trường\", \"type\": 1}, {\"field_name\": \"Chuyên ngành\", \"type\": 1}, {\"field_name\": \"Năm tốt nghiệp\", \"type\": 1}, {\"field_name\": \"Kinh nghiệm gần nhất\", \"type\": 1}, {\"field_name\": \"Kỹ năng chính\", \"type\": 1}, {\"field_name\": \"Chứng chỉ\", \"type\": 1}, {\"field_name\": \"Ngôn ngữ CV\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Tiếng Việt\"}, {\"name\": \"Tiếng Anh\"}]}}, {\"field_name\": \"Nguồn ứng tuyển\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Email\"}, {\"name\": \"Giới thiệu\"}, {\"name\": \"Mạng xã hội\"}, {\"name\": \"Khác\"}]}}, {\"field_name\": \"Thư cảm ơn\", \"type\": 7}, {\"field_name\": \"Bước chờ\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Chọn kết quả\"}, {\"name\": \"Duyệt thư mời\"}, {\"name\": \"Duyệt thư từ chối\"}]}}, {\"field_name\": \"Link duyệt\", \"type\": 15}, {\"field_name\": \"Ghi chú HR\", \"type\": 1}, {\"field_name\": \"Vị trí\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"BA\"}, {\"name\": \"DA\"}, {\"name\": \"THUC_TAP_SINH_CHUYEN_DOI\"}]}}, {\"field_name\": \"Ngày nộp\", \"type\": 5, \"property\": {\"date_formatter\": \"yyyy/MM/dd HH:mm\"}}, {\"field_name\": \"Tổng điểm\", \"type\": 2, \"property\": {\"formatter\": \"0.00\"}}, {\"field_name\": \"Đề xuất AI\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Đạt\"}, {\"name\": \"Sát ngưỡng\"}, {\"name\": \"Không đạt\"}, {\"name\": \"Không đạt (thiếu tiêu chí bắt buộc)\"}, {\"name\": \"Cần HR xem (bị gắn cờ)\"}]}}, {\"field_name\": \"Tiêu chí bắt buộc thiếu\", \"type\": 1}, {\"field_name\": \"Bị gắn cờ\", \"type\": 7}, {\"field_name\": \"Trạng thái\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Chờ duyệt\"}, {\"name\": \"Cần HR quyết định\"}, {\"name\": \"Cần xem tay\"}, {\"name\": \"Đã mời PV\"}, {\"name\": \"Đã gửi thư từ chối\"}, {\"name\": \"Đã hủy thư\"}, {\"name\": \"Đã PV\"}, {\"name\": \"Trúng tuyển\"}, {\"name\": \"Rớt\"}]}}, {\"field_name\": \"Quyết định HR\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Mời phỏng vấn\"}, {\"name\": \"Từ chối\"}, {\"name\": \"Không gửi\"}]}}, {\"field_name\": \"Giờ duyệt\", \"type\": 5, \"property\": {\"date_formatter\": \"yyyy/MM/dd HH:mm\"}}, {\"field_name\": \"Thời gian phỏng vấn\", \"type\": 1}, {\"field_name\": \"Lịch phỏng vấn\", \"type\": 15}, {\"field_name\": \"Giải thích\", \"type\": 1}, {\"field_name\": \"Phản thực\", \"type\": 1}, {\"field_name\": \"Tóm tắt cho HR\", \"type\": 1}, {\"field_name\": \"Reviewer chấm lại\", \"type\": 7}, {\"field_name\": \"Cách đọc CV\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"docling\"}, {\"name\": \"vision\"}]}}, {\"field_name\": \"Model chấm\", \"type\": 1}, {\"field_name\": \"Thời gian chấm (giây)\", \"type\": 2, \"property\": {\"formatter\": \"0.0\"}}, {\"field_name\": \"Token vào\", \"type\": 2, \"property\": {\"formatter\": \"0\"}}, {\"field_name\": \"Token ra\", \"type\": 2, \"property\": {\"formatter\": \"0\"}}]}}"
+      },
+      "id": "bd8fedd1-0126-476a-ab38-a732951ed82c",
+      "name": "Tạo bảng Hồ sơ ứng tuyển",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createTable",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "body": "={{ JSON.stringify({\"table\": {\"name\": \"Điểm tiêu chí\", \"default_view_name\": \"Tất cả\", \"fields\": [{\"field_name\": \"Tiêu chí\", \"type\": 1}, {\"field_name\": \"Hồ sơ\", \"type\": 18, \"property\": {\"table_id\": \"__HO_SO__\", \"multiple\": false} }, {\"field_name\": \"Mã hồ sơ\", \"type\": 1}, {\"field_name\": \"Loại\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"Bắt buộc\"}, {\"name\": \"Ưu tiên\"}]} }, {\"field_name\": \"Trọng số\", \"type\": 2, \"property\": {\"formatter\": \"0\"} }, {\"field_name\": \"Điểm AI\", \"type\": 2, \"property\": {\"formatter\": \"0\"} }, {\"field_name\": \"Điểm đóng góp\", \"type\": 2, \"property\": {\"formatter\": \"0.00\"} }, {\"field_name\": \"SHAP\", \"type\": 2, \"property\": {\"formatter\": \"0.00\"} }, {\"field_name\": \"Câu trích bằng chứng\", \"type\": 1}, {\"field_name\": \"Còn thiếu để lên mức\", \"type\": 1}, {\"field_name\": \"Cách chấm\", \"type\": 3, \"property\": {\"options\": [{\"name\": \"LLM\"}, {\"name\": \"Quy tắc\"}, {\"name\": \"Không có bằng chứng\"}]} }, {\"field_name\": \"Reviewer chấm lại\", \"type\": 7}, {\"field_name\": \"Điểm Reviewer\", \"type\": 2, \"property\": {\"formatter\": \"0\"} }, {\"field_name\": \"Điểm phỏng vấn\", \"type\": 2, \"property\": {\"formatter\": \"0\"} }]} }).replaceAll('__HO_SO__', $('Tạo bảng Hồ sơ ứng tuyển').item.json.table_id) }}"
+      },
+      "id": "4717607a-40bf-45dc-9f7e-a61921d665e7",
+      "name": "Tạo bảng Điểm tiêu chí",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "larkApi",
+        "resource": "base",
+        "operation": "createTable",
+        "app_token": {
+          "__rl": true,
+          "mode": "id",
+          "value": "LARK_APP_TOKEN"
+        },
+        "body": "={{ JSON.stringify({\"table\": {\"name\": \"Nhật ký\", \"default_view_name\": \"Tất cả\", \"fields\": [{\"field_name\": \"Sự kiện\", \"type\": 1}, {\"field_name\": \"Hồ sơ\", \"type\": 18, \"property\": {\"table_id\": \"__HO_SO__\", \"multiple\": false} }, {\"field_name\": \"Mã hồ sơ\", \"type\": 1}, {\"field_name\": \"Ai\", \"type\": 1}, {\"field_name\": \"Thời điểm\", \"type\": 5, \"property\": {\"date_formatter\": \"yyyy/MM/dd HH:mm\"} }, {\"field_name\": \"Chi tiết\", \"type\": 1}]} }).replaceAll('__HO_SO__', $('Tạo bảng Hồ sơ ứng tuyển').item.json.table_id) }}"
+      },
+      "id": "d78e22e8-38a7-4b83-ba9c-89673228c842",
+      "name": "Tạo bảng Nhật ký",
+      "type": "n8n-nodes-lark-global.lark",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Mã các bảng vừa tạo: dùng cho tham số --lark-tables\nreturn [{ json: { 'Hồ sơ ứng tuyển': $('Tạo bảng Hồ sơ ứng tuyển').first().json.table_id, 'Điểm tiêu chí': $('Tạo bảng Điểm tiêu chí').first().json.table_id, 'Nhật ký': $('Tạo bảng Nhật ký').first().json.table_id } }];"
+      },
+      "id": "7eae23f4-a609-472a-b0fc-3aa7c354d04d",
+      "name": "Mã các bảng",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để tạo bảng": {
+      "main": [
+        [
+          {
+            "node": "Tạo bảng Hồ sơ ứng tuyển",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo bảng Hồ sơ ứng tuyển": {
+      "main": [
+        [
+          {
+            "node": "Tạo bảng Điểm tiêu chí",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo bảng Điểm tiêu chí": {
+      "main": [
+        [
+          {
+            "node": "Tạo bảng Nhật ký",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo bảng Nhật ký": {
+      "main": [
+        [
+          {
+            "node": "Mã các bảng",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

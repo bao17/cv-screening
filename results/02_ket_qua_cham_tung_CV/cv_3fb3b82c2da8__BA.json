@@ -1,0 +1,2413 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_3fb3b82c2da8.docx",
+  "cv_id": "cv_3fb3b82c2da8",
+  "job_id": "BA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_3fb3b82c2da8.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2263,
+      "output_tokens": 375,
+      "total_tokens": 2638,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 5.15,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế – Đại học Đà Nẵng",
+          "major": "Tài chính – Ngân hàng",
+          "degree": null,
+          "start": "2022",
+          "end": "2026",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty CP Thương mại Phú Lộc",
+          "title": "Nhân viên part-time vận hành",
+          "start": "03/2026",
+          "end": "nay",
+          "description": "- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc."
+        },
+        {
+          "organization": null,
+          "title": "Nhân viên bán hàng",
+          "start": "2024",
+          "end": "2025",
+          "description": "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý khách sạn",
+          "role": null,
+          "description": "- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "technologies": []
+        },
+        {
+          "name": null,
+          "role": null,
+          "description": "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Power BI Data Analyst Associate (PL-300)"
+      ],
+      "activities": [
+        "Thành viên Câu lạc bộ Tin học (2023 – 2025)"
+      ]
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.5472,
+          "bm25": 28.83,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích nghiệp vụ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.4737,
+          "bm25": 27.586,
+          "rrf": 0.032,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4887,
+          "bm25": 9.114,
+          "rrf": 0.03175,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.4264,
+          "bm25": 22.697,
+          "rrf": 0.03126,
+          "synonyms": [
+            "yêu cầu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.4695,
+          "bm25": 4.25,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "matched_lines": [
+            "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3832,
+          "bm25": 4.842,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4166,
+          "bm25": 3.853,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3825,
+          "bm25": 3.938,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.32,
+          "bm25": 1.853,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3882,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.373,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.2662,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.5877,
+          "bm25": 12.63,
+          "rrf": 0.03252,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3757,
+          "bm25": 19.393,
+          "rrf": 0.03178,
+          "synonyms": [
+            "quy trình"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3944,
+          "bm25": 9.645,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.3942,
+          "bm25": 2.553,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3842,
+          "bm25": 2.535,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3581,
+          "bm25": 5.724,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.3493,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.348,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3302,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3227,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.3092,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.2958,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4643,
+          "bm25": 14.458,
+          "rrf": 0.03252,
+          "synonyms": [
+            "tài liệu"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.3832,
+          "bm25": 14.91,
+          "rrf": 0.03178,
+          "synonyms": [
+            "bàn giao"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "matched_lines": [
+            "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.4252,
+          "bm25": 4.732,
+          "rrf": 0.03151,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3692,
+          "bm25": 7.407,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3533,
+          "bm25": 4.081,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.3644,
+          "bm25": 2.987,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.2786,
+          "bm25": 10.073,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.41,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.4074,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3468,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3365,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.3319,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.533,
+          "bm25": 17.259,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.5192,
+          "bm25": 24.749,
+          "rrf": 0.03252,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4603,
+          "bm25": 3.966,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4426,
+          "bm25": 5.205,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3623,
+          "bm25": 1.403,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3393,
+          "bm25": 3.411,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.3298,
+          "bm25": 2.251,
+          "rrf": 0.02986,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3504,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.3212,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.2887,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.2883,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.2883,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.4311,
+          "bm25": 26.13,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3858,
+          "bm25": 9.546,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.3841,
+          "bm25": 5.565,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.3959,
+          "bm25": 0.917,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.364,
+          "bm25": 1.121,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.3054,
+          "bm25": 5.398,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3338,
+          "bm25": 2.972,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.3536,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.3521,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.3484,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.348,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.2954,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.4763,
+          "bm25": 13.22,
+          "rrf": 0.03252,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.4627,
+          "bm25": 19.612,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.4518,
+          "bm25": 9.741,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.4495,
+          "bm25": 10.084,
+          "rrf": 0.0315,
+          "synonyms": [
+            "khách hàng"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "matched_lines": [
+            "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "matched_lines": [
+            "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "matched_lines": [
+            "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+          ]
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "matched_lines": [
+            "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.4034,
+          "bm25": 7.785,
+          "rrf": 0.03031,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.4183,
+          "bm25": 5.766,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3921,
+          "bm25": 5.641,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.3314,
+          "bm25": 3.706,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.445,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.3607,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.3367,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3068,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_3fb3b82c2da8",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:certification:0",
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "dense_sim": 0.4076,
+          "bm25": 16.842,
+          "rrf": 0.03252,
+          "synonyms": [
+            "chứng chỉ"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_3fb3b82c2da8:certification#0",
+          "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "matched_lines": [
+            "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_3fb3b82c2da8:skills:0",
+          "parent": "cv_3fb3b82c2da8:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "dense_sim": 0.4102,
+          "bm25": 3.05,
+          "rrf": 0.03132,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:summary:0",
+          "parent": "cv_3fb3b82c2da8:summary#0",
+          "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+          "dense_sim": 0.3871,
+          "bm25": 5.942,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:education:0",
+          "parent": "cv_3fb3b82c2da8:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+          "dense_sim": 0.3312,
+          "bm25": 13.008,
+          "rrf": 0.03083,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:2",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.",
+          "dense_sim": 0.3833,
+          "bm25": 3.992,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:activity:0",
+          "parent": "cv_3fb3b82c2da8:activity#0",
+          "text": "Hoạt động: Thành viên Câu lạc bộ Tin học (2023 – 2025)",
+          "dense_sim": 0.3228,
+          "bm25": 7.066,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:0",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.",
+          "dense_sim": 0.3176,
+          "bm25": 3.673,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:1",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "dense_sim": 0.3605,
+          "bm25": 1.322,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:4",
+          "parent": "cv_3fb3b82c2da8:project#1",
+          "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "dense_sim": 0.3212,
+          "bm25": 2.285,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:project:3",
+          "parent": "cv_3fb3b82c2da8:project#0",
+          "text": "Dự án: Hệ thống quản lý khách sạn\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+          "dense_sim": 0.3133,
+          "bm25": 1.616,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:1",
+          "parent": "cv_3fb3b82c2da8:experience#1",
+          "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "dense_sim": 0.407,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_3fb3b82c2da8:experience:0",
+          "parent": "cv_3fb3b82c2da8:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty CP Thương mại Phú Lộc (03/2026 – nay)\n- Tham gia họp nhóm hằng tuần và cập nhật tiến độ công việc.",
+          "dense_sim": 0.4005,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_3fb3b82c2da8",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 43.33,
+    "system_decision": "reject",
+    "decision": "needs_review",
+    "required_zero": [],
+    "flagged_criteria": [
+      "BA2",
+      "BA3"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1789,
+            "output_tokens": 173,
+            "seconds": 3.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:experience#1",
+              "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:project#1",
+              "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+              "matched_lines": [
+                "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            }
+          ],
+          "reasoning": "Ứng viên đã thu thập và phân tích yêu cầu cho một dự án cụ thể, nhưng chưa có bằng chứng về việc làm với nhiều dự án hoặc khách hàng thật và có sản phẩm đầu ra như BRD, SRS, backlog.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình nhưng không có bằng chứng về việc vẽ quy trình nghiệp vụ cụ thể hay thiết kế quy trình liên phòng ban.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1642,
+            "output_tokens": 143,
+            "seconds": 3.44
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế quy trình liên phòng ban, hoặc dựng workflow chạy thật trên phần mềm"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.44,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            },
+            {
+              "source": 2,
+              "text": "Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng."
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ vẽ quy trình (Draw.io, BPMN) và có mô tả việc vẽ một quy trình nghiệp vụ cụ thể (quy trình xuất hàng). Tuy nhiên, không có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [
+          "reviewer_changes_decision"
+        ],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+            }
+          ],
+          "reasoning": "CV chỉ nêu chung chung về việc viết tài liệu mà không có bằng chứng cụ thể nào về SOP hay tài liệu đặc tả.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1603,
+            "output_tokens": 140,
+            "seconds": 3.52
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.52,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:experience#1",
+              "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:project#1",
+              "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+              "matched_lines": [
+                "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 1,
+          "agree": false,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc viết tài liệu, dù là chung chung hay cụ thể, nên không đạt mức nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "reasoning": "CV có đề cập đến kỹ năng sử dụng Excel và Google Sheets, đáp ứng yêu cầu mức 1.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1602,
+            "output_tokens": 129,
+            "seconds": 3.35
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Excel, Google Sheets"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Excel, Google Sheets"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.35,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:experience#1",
+              "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng Excel và Google Sheets, không có bằng chứng về việc sử dụng Excel nâng cao hay SQL trong công việc cụ thể, cũng như không có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 4,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 1,
+              "text": "Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc làm việc với khách hàng và thu thập yêu cầu, nhưng không đủ để chứng minh việc thường xuyên làm việc trực tiếp với khách hàng và xử lý yêu cầu thay đổi.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1769,
+            "output_tokens": 217,
+            "seconds": 4.96
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 4,
+                  "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+                },
+                {
+                  "source": 2,
+                  "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 4,
+              "text": "Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+            },
+            {
+              "source": 1,
+              "text": "Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+            },
+            {
+              "source": 2,
+              "text": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.96,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:project#1",
+              "text": "Dự án: không tên\n- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+              "matched_lines": [
+                "- Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:project#0",
+              "text": "Dự án: Hệ thống quản lý khách sạn\n- Đề xuất bỏ bước nhập liệu trùng giữa kho và kế toán trong quy trình xuất hàng.\n- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\n- Viết báo cáo tổng kết và thuyết trình cuối kỳ trước giảng viên.\n- Kiểm thử chức năng và sửa lỗi trước buổi bảo vệ.",
+              "matched_lines": [
+                "- Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:experience#1",
+              "text": "Kinh nghiệm: Nhân viên bán hàng (2024 – 2025)\n- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+              "matched_lines": [
+                "- Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp."
+              ]
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:summary#0",
+              "text": "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật.",
+              "matched_lines": [
+                "Mục tiêu: Tìm cơ hội thực tập phân tích nghiệp vụ để học cách làm việc với khách hàng thật."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành không khớp bảng nhưng có chứng chỉ liên quan.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:education#0",
+              "text": "Học vấn: Tài chính – Ngân hàng (2022 – 2026)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_3fb3b82c2da8:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "reasoning": "CV có chứng chỉ Power BI Data Analyst Associate, chứng minh khả năng tiếp thu kiến thức mới qua khóa học ngoài chương trình chính khóa.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1609,
+            "output_tokens": 139,
+            "seconds": 3.85
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có câu trích chứng minh tự nhận 'ham học hỏi'"
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có nhiều chứng chỉ liên quan hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 7.0,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_3fb3b82c2da8:certification#0",
+              "text": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+              "matched_lines": [
+                "Chứng chỉ: Power BI Data Analyst Associate (PL-300)"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 7,
+      "review_calls": 4,
+      "input_tokens": 18161,
+      "output_tokens": 1749
+    },
+    "parallel": 8,
+    "sequential_seconds": 26.23,
+    "seconds": 7.03,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA4",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 4,
+      "agreed": 2,
+      "usage": {
+        "calls": 4,
+        "input_tokens": 6636,
+        "output_tokens": 693
+      },
+      "seconds": 2.13
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 57.27,
+      "reference": "trung bình 36 hồ sơ đã chấm",
+      "total": 43.33,
+      "formula_decision": "reject",
+      "contributions": [
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.63,
+          "evidence": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Microsoft Office",
+          "missing_for_next": "Vẽ ít nhất một quy trình nghiệp vụ cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -3.75,
+          "evidence": "Hỗ trợ đồng nghiệp chuẩn bị tài liệu họp.",
+          "missing_for_next": "Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.7,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.87,
+          "evidence": "Excel, Google Sheets",
+          "missing_for_next": "Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.3,
+          "evidence": "Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.",
+          "missing_for_next": "Không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 1,
+          "points": 1.67,
+          "shap": -1.25,
+          "evidence": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.51,
+          "evidence": "Chứng chỉ: Power BI Data Analyst Associate (PL-300)",
+          "missing_for_next": "Cần có nhiều chứng chỉ liên quan hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.46,
+          "evidence": "Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.",
+          "missing_for_next": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog).",
+          "method": "llm",
+          "reviewed": true
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "BA1",
+              "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA2",
+              "name": "Mô hình hóa quy trình, xây dựng workflow",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "BA3",
+              "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 4,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 43.33 so với hồ sơ tham chiếu 57.27 (trung bình 36 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +1.3 (\"Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.\"); BA8 Tự học, tiếp thu kiến thức mới +0.5 (\"Chứng chỉ: Power BI Data Analyst Associate (PL-300)\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.5 (\"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nh\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.6 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.8 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)); BA5 Cải tiến quy trình, giải quyết vấn đề -3.7\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: needs_review | tổng 43.33/100 (rubric 0.1.3-draft)\nCần xem kỹ (bị gắn cờ): BA2 [reviewer_changes_decision], BA3 [reviewer_changes_decision]\nReviewer (gpt-4o) chấm BA2 mức 2, Assessor mức 1: CV có nêu tên công cụ vẽ quy trình (Draw.io, BPMN) và có mô tả việc vẽ một quy trình nghiệp vụ cụ thể (quy trình xuất hà\nReviewer (gpt-4o) chấm BA3 mức 0, Assessor mức 1: CV không có thông tin nào về việc viết tài liệu, dù là chung chung hay cụ thể, nên không đạt mức nào.\n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nhận cho website chuỗi cà phê.\"\n+ Làm việc với khách hàng và xử lý phản hồi: \"Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.\"\n+ Tự học, tiếp thu kiến thức mới: \"Chứng chỉ: Power BI Data Analyst Associate (PL-300)\"\n- Mô hình hóa quy trình, xây dựng workflow (ghi chú Assessor: Vẽ ít nhất một quy trình nghiệp vụ cụ thể)\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng))\n- Làm việc với dữ liệu (ghi chú Assessor: Dùng Excel nâng cao (pivot, hàm tra cứu), SQL cơ bản trong một việc cụ thể)\n\nGiải thích: điểm 43.33 so với hồ sơ tham chiếu 57.27 (trung bình 36 hồ sơ đã chấm).\nKéo điểm lên: BA6 Làm việc với khách hàng và xử lý phản hồi +1.3 (\"Liên hệ khách hàng của dự án để xác nhận lại yêu cầu và lịch bàn giao.\"); BA8 Tự học, tiếp thu kiến thức mới +0.5 (\"Chứng chỉ: Power BI Data Analyst Associate (PL-300)\"); BA1 Phân tích nghiệp vụ và thu thập yêu cầu +0.5 (\"Thu thập yêu cầu từ nhóm người dùng, lập danh sách chức năng và tiêu chí chấp nh\")\nKéo điểm xuống: BA2 Mô hình hóa quy trình, xây dựng workflow -4.6 (còn thiếu: Vẽ ít nhất một quy trình nghiệp vụ cụ thể); BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -3.8 (còn thiếu: Viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)); BA5 Cải tiến quy trình, giải quyết vấn đề -3.7\nPhản thực: nếu BA1 Phân tích nghiệp vụ và thu thập yêu cầu từ mức 2 lên 3, BA2 Mô hình hóa quy trình, xây dựng workflow từ mức 1 lên 3, BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao từ mức 1 lên 2 thì đề xuất chuyển thành đạt (70.0 điểm).\nĐã được Reviewer chấm lại độc lập: BA2, BA3, BA4, BA1"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 5.21,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2263,
+      "output_tokens": 375
+    },
+    {
+      "node": "index",
+      "seconds": 0.93,
+      "reused": false,
+      "chunks": 12,
+      "embedding_tokens": 493
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.3,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 7.03,
+      "llm_calls": 7,
+      "input_tokens": 11525,
+      "output_tokens": 1056,
+      "decision": "reject",
+      "total": 43.33,
+      "sequential_seconds": 26.23
+    },
+    {
+      "node": "review",
+      "seconds": 2.13,
+      "llm_calls": 4,
+      "input_tokens": 6636,
+      "output_tokens": 693,
+      "reviewed": [
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4"
+      ],
+      "agreed": 2,
+      "decision_before": "reject",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.11,
+      "llm_calls": 0,
+      "reference": "trung bình 36 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 15.73
+}

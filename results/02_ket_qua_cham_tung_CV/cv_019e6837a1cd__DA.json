@@ -1,0 +1,3252 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_019e6837a1cd.docx",
+  "cv_id": "cv_019e6837a1cd",
+  "job_id": "DA",
+  "status": "waiting_hr_decision",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_019e6837a1cd.docx",
+    "layout": "docx",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 2295,
+      "output_tokens": 441,
+      "total_tokens": 2736,
+      "calls": 1,
+      "model": "gpt-4o-mini",
+      "seconds": 6.11,
+      "retries": 0,
+      "blank_descriptions": []
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [],
+    "profile": {
+      "summary": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+      "education": [
+        {
+          "school": "Trường Đại học Kinh tế – Đại học Đà Nẵng",
+          "major": "Tài chính – Ngân hàng",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Công ty TNHH Phần mềm Lam Sơn",
+          "title": "Nhân viên part-time vận hành",
+          "start": "02/2025",
+          "end": "nay",
+          "description": "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý chuỗi cà phê",
+          "role": null,
+          "description": "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "technologies": [
+            "Python",
+            "Google Apps Script"
+          ]
+        },
+        {
+          "name": null,
+          "role": null,
+          "description": "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "technologies": [
+            "null"
+          ]
+        }
+      ],
+      "skills": [
+        "SQL cơ bản",
+        "BigQuery",
+        "Python",
+        "n8n",
+        "REST API",
+        "Phân tích yêu cầu, thiết kế database",
+        "Power BI",
+        "Giao tiếp tốt, làm việc nhóm",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "Agile with Atlassian Jira (Coursera)",
+        "Chứng chỉ tin học văn phòng MOS Word"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA1",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì? Liên quan: SQL, cơ sở dữ liệu, MySQL, PostgreSQL, SQL Server, T-SQL, truy vấn CSDL, thiết kế database, database, relational database, SQL queries, stored procedure, window function, query optimization",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.6151,
+          "bm25": 37.523,
+          "rrf": 0.03279,
+          "synonyms": [
+            "SQL",
+            "thiết kế database",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3992,
+          "bm25": 6.501,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3945,
+          "bm25": 3.047,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.3858,
+          "bm25": 1.966,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3428,
+          "bm25": 5.414,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.2971,
+          "bm25": 5.755,
+          "rrf": 0.02939,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3204,
+          "bm25": 2.556,
+          "rrf": 0.02885,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3263,
+          "bm25": 1.241,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3736,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3719,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3693,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.3655,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3415,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3346,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.2815,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA2",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa? Liên quan: tích hợp dữ liệu, tự động hóa, n8n, Make, Integromat, Zapier, Anycross, Power Automate, Airflow, ETL, pipeline, webhook, đồng bộ dữ liệu, data integration, integration, automation, automated, workflow automation, data synchronization",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4535,
+          "bm25": 11.273,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5706,
+          "bm25": 7.25,
+          "rrf": 0.03202,
+          "synonyms": [
+            "n8n"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4423,
+          "bm25": 2.094,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4069,
+          "bm25": 9.255,
+          "rrf": 0.03041,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.4181,
+          "bm25": 4.792,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3737,
+          "bm25": 7.404,
+          "rrf": 0.02957,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3969,
+          "bm25": 6.118,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.4481,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.4325,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4233,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4116,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4086,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4035,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.3588,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.2652,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA3",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì? Liên quan: API, REST API, JSON, Postman, webhook, requests, axios, endpoint, OAuth, API integration, RESTful, API calls, web service, GraphQL",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.509,
+          "bm25": 25.614,
+          "rrf": 0.03279,
+          "synonyms": [
+            "API",
+            "requests"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5064,
+          "bm25": 14.803,
+          "rrf": 0.03226,
+          "synonyms": [
+            "API",
+            "REST API"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+          "matched_lines": [
+            "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4145,
+          "bm25": 4.752,
+          "rrf": 0.03102,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.4178,
+          "bm25": 3.296,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.4411,
+          "bm25": 2.775,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4469,
+          "bm25": 2.347,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3748,
+          "bm25": 3.164,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3898,
+          "bm25": 2.665,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.309,
+          "bm25": 4.056,
+          "rrf": 0.02932,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.384,
+          "bm25": 1.205,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3695,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.3683,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3601,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.2987,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.28,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA4",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa? Liên quan: dữ liệu lớn, xử lý dữ liệu, BigQuery, Snowflake, Redshift, data warehouse, pandas, Power Query, data cleaning, làm sạch dữ liệu, big data, data processing, data lake, Spark, Databricks, Google Cloud, AWS, Azure",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.625,
+          "bm25": 11.768,
+          "rrf": 0.03279,
+          "synonyms": [
+            "BigQuery"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4123,
+          "bm25": 9.576,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.44,
+          "bm25": 7.616,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3669,
+          "bm25": 9.281,
+          "rrf": 0.03037,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.403,
+          "bm25": 5.033,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3809,
+          "bm25": 8.186,
+          "rrf": 0.03009,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3628,
+          "bm25": 9.007,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.3957,
+          "bm25": 1.966,
+          "rrf": 0.02947,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3899,
+          "bm25": 4.257,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3636,
+          "bm25": 7.833,
+          "rrf": 0.02944,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3417,
+          "bm25": 4.577,
+          "rrf": 0.02838,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3415,
+          "bm25": 1.828,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3832,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.2722,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.2518,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA5",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào? Liên quan: dashboard, báo cáo, Power BI, Tableau, Looker Studio, Google Data Studio, Lark BI, Metabase, báo cáo trực quan, dashboards, reporting, data visualization, visualization, Looker",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5431,
+          "bm25": 7.762,
+          "rrf": 0.03227,
+          "synonyms": [
+            "Power BI"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.4013,
+          "bm25": 14.679,
+          "rrf": 0.03202,
+          "synonyms": [
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.4116,
+          "bm25": 14.58,
+          "rrf": 0.032,
+          "synonyms": [
+            "dashboard",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3843,
+          "bm25": 4.056,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3348,
+          "bm25": 5.824,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.3637,
+          "bm25": 2.747,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3411,
+          "bm25": 2.323,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4233,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3746,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.322,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3196,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3086,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.2701,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.256,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.2492,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA6",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa? Liên quan: thiết kế hệ thống dữ liệu, phân tích yêu cầu, database, ERD, data model, mô hình hóa dữ liệu, chuẩn hóa, thiết kế CSDL, requirement, requirements analysis, system design, database design, data modeling, normalization, schema",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5577,
+          "bm25": 33.797,
+          "rrf": 0.03279,
+          "synonyms": [
+            "phân tích yêu cầu",
+            "database"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.492,
+          "bm25": 23.484,
+          "rrf": 0.03226,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4037,
+          "bm25": 11.563,
+          "rrf": 0.03126,
+          "synonyms": [
+            "chuẩn hóa"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+          "matched_lines": [
+            "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4434,
+          "bm25": 8.201,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.4422,
+          "bm25": 7.568,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3888,
+          "bm25": 11.239,
+          "rrf": 0.03055,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.3812,
+          "bm25": 6.862,
+          "rrf": 0.02942,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.3828,
+          "bm25": 5.55,
+          "rrf": 0.02941,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.398,
+          "bm25": 2.409,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3509,
+          "bm25": 3.888,
+          "rrf": 0.02858,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.357,
+          "bm25": 2.647,
+          "rrf": 0.02857,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.348,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.3434,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.3425,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.2607,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA7",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì? Liên quan: lập trình, script, Python, JavaScript, Apps Script, Git, GitHub, programming, scripting, coding, Java, TypeScript, VBA",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.4504,
+          "bm25": 23.891,
+          "rrf": 0.03227,
+          "synonyms": [
+            "script",
+            "JavaScript",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.4747,
+          "bm25": 18.896,
+          "rrf": 0.03226,
+          "synonyms": [
+            "script",
+            "Python",
+            "Apps Script"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.516,
+          "bm25": 1.979,
+          "rrf": 0.03154,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3261,
+          "bm25": 4.59,
+          "rrf": 0.02967,
+          "synonyms": [
+            "Python"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+          "matched_lines": [
+            "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+            "Công nghệ: Python, Google Apps Script",
+            "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.3843,
+          "bm25": 5.107,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.3192,
+          "bm25": 6.583,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4376,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.3673,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3343,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.3288,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.3273,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3221,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3158,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.2668,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.2497,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA8",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không? Liên quan: quản trị doanh nghiệp, nghiệp vụ, ERP, CRM, Odoo, SAP, Lark, MIS, quy trình nghiệp vụ, business operations, business management, business process, operations management",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4703,
+          "bm25": 28.404,
+          "rrf": 0.03252,
+          "synonyms": [
+            "CRM"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.4631,
+          "bm25": 26.371,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.5204,
+          "bm25": 0.0,
+          "rrf": 0.01639,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+          "matched_lines": [
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "matched_lines": [
+            "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.4133,
+          "bm25": 5.539,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3804,
+          "bm25": 6.579,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3577,
+          "bm25": 13.635,
+          "rrf": 0.02976,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4126,
+          "bm25": 2.901,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.4119,
+          "bm25": 3.972,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3663,
+          "bm25": 5.076,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3795,
+          "bm25": 4.685,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4061,
+          "bm25": 0.678,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4434,
+          "bm25": 0.0,
+          "rrf": 0.01562,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.3158,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.3057,
+          "bm25": 0.0,
+          "rrf": 0.01351,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.28,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_019e6837a1cd",
+      "criterion_id": "DA9",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì? Liên quan: trình bày, báo cáo, phối hợp, thuyết trình, báo cáo cho quản lý, làm việc với khách hàng, stakeholder, presentation, presented, collaboration, collaborated, cross-functional, communication",
+      "hits": [
+        {
+          "chunk_id": "cv_019e6837a1cd:project:5",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+          "dense_sim": 0.5033,
+          "bm25": 39.084,
+          "rrf": 0.03279,
+          "synonyms": [
+            "báo cáo",
+            "phối hợp"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:0",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "dense_sim": 0.4673,
+          "bm25": 20.957,
+          "rrf": 0.032,
+          "synonyms": [
+            "trình bày",
+            "báo cáo"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:6",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "dense_sim": 0.4593,
+          "bm25": 18.094,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:skills:0",
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "dense_sim": 0.4846,
+          "bm25": 1.781,
+          "rrf": 0.02983,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+          "matched_lines": [
+            "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+            "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "matched_lines": [
+            "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+          ]
+        },
+        {
+          "parent": "cv_019e6837a1cd:skills#0",
+          "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:2",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+          "dense_sim": 0.4439,
+          "bm25": 8.887,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:2",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+          "dense_sim": 0.3724,
+          "bm25": 9.401,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:experience:1",
+          "parent": "cv_019e6837a1cd:experience#0",
+          "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.",
+          "dense_sim": 0.4108,
+          "bm25": 7.943,
+          "rrf": 0.03008,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:certification:0",
+          "parent": "cv_019e6837a1cd:certification#0",
+          "text": "Chứng chỉ: Agile with Atlassian Jira (Coursera); Chứng chỉ tin học văn phòng MOS Word",
+          "dense_sim": 0.4346,
+          "bm25": 4.056,
+          "rrf": 0.02964,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:3",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.",
+          "dense_sim": 0.3497,
+          "bm25": 4.356,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:0",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "dense_sim": 0.3256,
+          "bm25": 4.554,
+          "rrf": 0.02881,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:1",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "dense_sim": 0.3828,
+          "bm25": 2.999,
+          "rrf": 0.02879,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:education:0",
+          "parent": "cv_019e6837a1cd:education#0",
+          "text": "Học vấn: Tài chính – Ngân hàng (2021 – 2025)",
+          "dense_sim": 0.3137,
+          "bm25": 3.895,
+          "rrf": 0.0278,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:4",
+          "parent": "cv_019e6837a1cd:project#0",
+          "text": "Dự án: Hệ thống quản lý chuỗi cà phê\nCông nghệ: Python, Google Apps Script",
+          "dense_sim": 0.3197,
+          "bm25": 2.525,
+          "rrf": 0.02759,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:summary:0",
+          "parent": "cv_019e6837a1cd:summary#0",
+          "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+          "dense_sim": 0.3496,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_019e6837a1cd:project:7",
+          "parent": "cv_019e6837a1cd:project#1",
+          "text": "Dự án: không tên\nCông nghệ: null",
+          "dense_sim": 0.2784,
+          "bm25": 0.0,
+          "rrf": 0.01333,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_019e6837a1cd",
+    "job_id": "DA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 53.33,
+    "system_decision": "review",
+    "decision": "review",
+    "required_zero": [],
+    "flagged_criteria": [],
+    "criteria": [
+      {
+        "criterion_id": "DA1",
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "type": "required",
+        "weight": 20.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA1",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê SQL cơ bản trong mục kỹ năng, không có bằng chứng cho các mức cao hơn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1586,
+            "output_tokens": 177,
+            "seconds": 4.32
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.32,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê kỹ năng SQL cơ bản mà không có thông tin về việc viết truy vấn JOIN, GROUP BY hay thiết kế bảng, truy vấn phức tạp.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA2",
+        "name": "Tích hợp và tự động hóa luồng dữ liệu",
+        "type": "required",
+        "weight": 15.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA2",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "n8n"
+            }
+          ],
+          "reasoning": "CV có nêu tên công cụ n8n, nhưng không có bằng chứng về việc dựng luồng tự động hoặc pipeline ETL.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1692,
+            "output_tokens": 139,
+            "seconds": 3.61
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "n8n"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "n8n"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.61,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:project#1",
+              "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 1,
+          "assessor_score": 1,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+            }
+          ],
+          "reasoning": "CV chỉ liệt kê tên công cụ n8n mà không có thông tin về việc dựng luồng tự động đồng bộ dữ liệu hoặc các pipeline ETL, do đó chỉ đạt mức 1.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA3",
+        "name": "Làm việc với API",
+        "type": "required",
+        "weight": 15.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA3",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng không đủ điều kiện cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1712,
+            "output_tokens": 144,
+            "seconds": 3.67
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "REST API"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.67,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:project#0",
+              "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+              "matched_lines": [
+                "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 2,
+          "agree": true,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "REST API"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            }
+          ],
+          "reasoning": "CV có nhắc đến REST API và việc gọi API Facebook Graph để lấy dữ liệu, nhưng không có thông tin về tích hợp nhiều API, xử lý xác thực, phân trang hay lỗi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "DA4",
+        "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 1,
+        "claimed_score": 1,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA4",
+          "score": 1,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "reasoning": "CV có đề cập đến BigQuery, nhưng không có thông tin về việc làm sạch hay xử lý bộ dữ liệu cụ thể, cũng như không có thông tin về quy mô dữ liệu lớn.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1588,
+            "output_tokens": 142,
+            "seconds": 3.64
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "BigQuery"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Làm sạch, xử lý một bộ dữ liệu cụ thể"
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            1
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 1,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "BigQuery"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 1,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 3.64,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA5",
+        "name": "Báo cáo và dashboard",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA5",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Power BI"
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            }
+          ],
+          "reasoning": "CV có đề cập đến việc sử dụng Power BI và trình bày báo cáo, nhưng không có thông tin về việc tạo nhiều dashboard phục vụ người dùng thật.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1783,
+            "output_tokens": 162,
+            "seconds": 4.16
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Power BI"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Power BI"
+            },
+            {
+              "source": 3,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.16,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:project#1",
+              "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA6",
+        "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA6",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả mức 1 và mức 2, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1769,
+            "output_tokens": 153,
+            "seconds": 4.29
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phân tích yêu cầu, thiết kế database"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Phân tích yêu cầu, thiết kế database"
+            },
+            {
+              "source": 2,
+              "text": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.29,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:project#0",
+              "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+              "matched_lines": [
+                "- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA7",
+        "name": "Nền tảng lập trình",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Python, Google Apps Script"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc viết script xử lý dữ liệu bằng Python và JavaScript, nhưng không có thông tin về dự án hoặc công cụ hoàn chỉnh với mã nguồn công khai.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1735,
+            "output_tokens": 183,
+            "seconds": 4.58
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Công nghệ: Python, Google Apps Script"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+                },
+                {
+                  "source": 1,
+                  "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Công nghệ: Python, Google Apps Script"
+            },
+            {
+              "source": 1,
+              "text": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+            },
+            {
+              "source": 1,
+              "text": "Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.58,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:project#0",
+              "text": "Dự án: Hệ thống quản lý chuỗi cà phê\n- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\n- Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\n- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.\n- Khảo sát tài liệu và các sản phẩm tương tự trước khi làm.\nCông nghệ: Python, Google Apps Script",
+              "matched_lines": [
+                "- Viết script Google Apps Script (JavaScript) chuẩn hóa tên và số điện thoại khách hàng.",
+                "Công nghệ: Python, Google Apps Script",
+                "- Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA8",
+        "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1710,
+            "output_tokens": 160,
+            "seconds": 4.1
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+            },
+            {
+              "source": 1,
+              "text": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 4.1,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:project#1",
+              "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+              "matched_lines": [
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:summary#0",
+              "text": "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định.",
+              "matched_lines": [
+                "Mục tiêu: Mong muốn áp dụng kiến thức phân tích dữ liệu để hỗ trợ doanh nghiệp ra quyết định."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "DA9",
+        "name": "Trình bày báo cáo và phối hợp",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 3,
+        "claimed_score": 3,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "DA9",
+          "score": 3,
+          "quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho cả 3 mức. Mức 1 có câu trích về giao tiếp tốt, mức 2 có câu trích về phối hợp và trình bày báo cáo, mức 3 có câu trích về việc thường xuyên trình bày báo cáo và tổ chức hướng dẫn.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1840,
+            "output_tokens": 244,
+            "seconds": 5.53
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 3,
+                  "text": "Giao tiếp tốt"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+                },
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+                }
+              ],
+              "missing": null
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            3
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 3,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 3,
+              "text": "Giao tiếp tốt"
+            },
+            {
+              "source": 1,
+              "text": "Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            },
+            {
+              "source": 2,
+              "text": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 3,
+            "supported": 3,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.53,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_019e6837a1cd:project#1",
+              "text": "Dự án: không tên\n- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.\n- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.\nCông nghệ: null",
+              "matched_lines": [
+                "- Phối hợp với bộ phận kho để xác nhận số liệu trước khi gửi báo cáo.",
+                "- Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:experience#0",
+              "text": "Kinh nghiệm: Nhân viên part-time vận hành tại Công ty TNHH Phần mềm Lam Sơn (02/2025 – nay)\n- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\n- Kiểm kê hàng hóa cuối tháng cùng bộ phận kho.\n- Quản lý fanpage, trả lời tin nhắn khách hàng.",
+              "matched_lines": [
+                "- Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên."
+              ]
+            },
+            {
+              "parent": "cv_019e6837a1cd:skills#0",
+              "text": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 9,
+      "review_calls": 3,
+      "input_tokens": 20405,
+      "output_tokens": 2046
+    },
+    "parallel": 8,
+    "sequential_seconds": 37.9,
+    "seconds": 9.19,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "DA1",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA2",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "DA3",
+          "reasons": [
+            "decision_sensitive"
+          ]
+        }
+      ],
+      "reviewed": 3,
+      "agreed": 3,
+      "usage": {
+        "calls": 3,
+        "input_tokens": 4990,
+        "output_tokens": 542
+      },
+      "seconds": 1.89
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 53.97,
+      "reference": "trung bình 42 hồ sơ đã chấm",
+      "total": 53.33,
+      "formula_decision": "review",
+      "contributions": [
+        {
+          "criterion_id": "DA1",
+          "name": "SQL và cơ sở dữ liệu quan hệ",
+          "type": "required",
+          "weight": 20.0,
+          "score": 1,
+          "points": 6.67,
+          "shap": -4.92,
+          "evidence": "Kỹ năng: SQL cơ bản, BigQuery, Python, n8n, REST API, Phân tích yêu cầu, thiết kế database, Power BI, Giao tiếp tốt, làm việc nhóm, Microsoft Office",
+          "missing_for_next": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA3",
+          "name": "Làm việc với API",
+          "type": "required",
+          "weight": 15.0,
+          "score": 2,
+          "points": 10.0,
+          "shap": 2.74,
+          "evidence": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA2",
+          "name": "Tích hợp và tự động hóa luồng dữ liệu",
+          "type": "required",
+          "weight": 15.0,
+          "score": 1,
+          "points": 5.0,
+          "shap": -2.38,
+          "evidence": "n8n",
+          "missing_for_next": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "DA4",
+          "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 1,
+          "points": 3.33,
+          "shap": -2.38,
+          "evidence": "BigQuery",
+          "missing_for_next": "Làm sạch, xử lý một bộ dữ liệu cụ thể",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA9",
+          "name": "Trình bày báo cáo và phối hợp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 3,
+          "points": 5.0,
+          "shap": 2.18,
+          "evidence": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "missing_for_next": "",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA6",
+          "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.67,
+          "evidence": "Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.",
+          "missing_for_next": "Không có bằng chứng về việc tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA8",
+          "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 1.11,
+          "evidence": "Bài tập lớn học phần Quản trị quan hệ khách hàng (CRM) về quy trình chăm sóc khách hàng phòng khám.",
+          "missing_for_next": "Chưa có bằng chứng về việc đã làm với hệ thống quản trị thật cho doanh nghiệp.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA5",
+          "name": "Báo cáo và dashboard",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.03,
+          "evidence": "Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.",
+          "missing_for_next": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "DA7",
+          "name": "Nền tảng lập trình",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 0.32,
+          "evidence": "Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.",
+          "missing_for_next": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "levels": 3,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 3
+            },
+            {
+              "criterion_id": "DA3",
+              "name": "Làm việc với API",
+              "from": 2,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 71.67,
+          "new_decision": "pass"
+        },
+        {
+          "changes": [
+            {
+              "criterion_id": "DA1",
+              "name": "SQL và cơ sở dữ liệu quan hệ",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "criterion_id": "DA2",
+              "name": "Tích hợp và tự động hóa luồng dữ liệu",
+              "from": 1,
+              "to": 3
+            }
+          ],
+          "levels": 3,
+          "new_total": 70.0,
+          "new_decision": "pass"
+        }
+      ],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 53.33 so với hồ sơ tham chiếu 53.97 (trung bình 42 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.7 (\"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng p\"); DA9 Trình bày báo cáo và phối hợp +2.2 (\"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướ\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.7 (\"Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.9 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.4 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA3, DA2"
+    }
+  },
+  "feedback": {
+    "status": "waiting_hr_decision",
+    "email": null,
+    "hr_summary": "Đề xuất: review | tổng 53.33/100 (rubric 0.1.3-draft)\n+ Trình bày báo cáo và phối hợp: \"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\"\n+ Làm việc với API: \"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng phục vụ phân tích.\"\n+ Báo cáo và dashboard: \"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướng dẫn dùng dashboard cho 30 nhân viên.\"\n- SQL và cơ sở dữ liệu quan hệ (ghi chú Assessor: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc)\n- Tích hợp và tự động hóa luồng dữ liệu (ghi chú Assessor: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng)\n- Xử lý dữ liệu lớn và kho dữ liệu đám mây (ghi chú Assessor: Làm sạch, xử lý một bộ dữ liệu cụ thể)\n\nGiải thích: điểm 53.33 so với hồ sơ tham chiếu 53.97 (trung bình 42 hồ sơ đã chấm).\nKéo điểm lên: DA3 Làm việc với API +2.7 (\"Gọi API Facebook Graph bằng Python (thư viện requests) để lấy dữ liệu đơn hàng p\"); DA9 Trình bày báo cáo và phối hợp +2.2 (\"Trình bày báo cáo hằng tuần cho trưởng phòng và ban giám đốc; tổ chức 3 buổi hướ\"); DA6 Phân tích yêu cầu và thiết kế hệ thống dữ liệu +1.7 (\"Phỏng vấn 12 người dùng để thu thập yêu cầu cho hệ thống quản lý kho của nhóm.\")\nKéo điểm xuống: DA1 SQL và cơ sở dữ liệu quan hệ -4.9 (còn thiếu: Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc); DA2 Tích hợp và tự động hóa luồng dữ liệu -2.4 (còn thiếu: Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng); DA4 Xử lý dữ liệu lớn và kho dữ liệu đám mây -2.4 (còn thiếu: Làm sạch, xử lý một bộ dữ liệu cụ thể)\nPhản thực: nếu DA1 SQL và cơ sở dữ liệu quan hệ từ mức 1 lên 3, DA2 Tích hợp và tự động hóa luồng dữ liệu từ mức 1 lên 2 thì đề xuất chuyển thành đạt (71.67 điểm).\nĐã được Reviewer chấm lại độc lập: DA1, DA3, DA2"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 6.35,
+      "reused": false,
+      "read_method": "docling",
+      "llm_calls": 1,
+      "input_tokens": 2295,
+      "output_tokens": 441
+    },
+    {
+      "node": "index",
+      "seconds": 1.34,
+      "reused": false,
+      "chunks": 15,
+      "embedding_tokens": 722
+    },
+    {
+      "node": "retrieve",
+      "seconds": 0.72,
+      "embedding_tokens": 0,
+      "no_evidence": []
+    },
+    {
+      "node": "assess",
+      "seconds": 9.19,
+      "llm_calls": 9,
+      "input_tokens": 15415,
+      "output_tokens": 1504,
+      "decision": "review",
+      "total": 53.33,
+      "sequential_seconds": 37.9
+    },
+    {
+      "node": "review",
+      "seconds": 1.9,
+      "llm_calls": 3,
+      "input_tokens": 4990,
+      "output_tokens": 542,
+      "reviewed": [
+        "DA1",
+        "DA2",
+        "DA3"
+      ],
+      "agreed": 3,
+      "decision_before": "review",
+      "decision": "review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.24,
+      "llm_calls": 0,
+      "reference": "trung bình 42 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 19.77
+}

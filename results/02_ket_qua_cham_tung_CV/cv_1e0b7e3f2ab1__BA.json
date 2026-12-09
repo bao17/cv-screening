@@ -1,0 +1,2376 @@
+{
+  "cv_path": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1e0b7e3f2ab1.pdf",
+  "cv_id": "cv_1e0b7e3f2ab1",
+  "job_id": "BA",
+  "status": "draft_waiting_hr",
+  "parsed": {
+    "source": "C:\\Users\\Admin\\Documents\\cv-screening\\data\\cv\\incoming\\cv_1e0b7e3f2ab1.pdf",
+    "layout": "pdf",
+    "read_method": "docling",
+    "needs_ocr": false,
+    "usage": {
+      "input_tokens": 4364,
+      "output_tokens": 637,
+      "total_tokens": 5001,
+      "calls": 2,
+      "model": "gpt-4o-mini",
+      "seconds": 12.26,
+      "retries": 1,
+      "blank_descriptions": [
+        "kinh nghiệm 'Waiter'",
+        "dự án 'None'"
+      ]
+    },
+    "vision_usage": {},
+    "notes": [],
+    "not_verbatim": [
+      "(mô tả bị để trống)",
+      "(mô tả bị để trống)"
+    ],
+    "profile": {
+      "summary": "Eager to develop process analysis and documentation skills in a professional setting.",
+      "education": [
+        {
+          "school": "FPT University Da Nang",
+          "major": "Statistics",
+          "degree": null,
+          "start": "2021",
+          "end": "2025",
+          "status": null
+        }
+      ],
+      "experiences": [
+        {
+          "organization": "Central Digital Solutions JSC",
+          "title": "Business Analyst Intern",
+          "start": "05/2025",
+          "end": "present",
+          "description": "- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks."
+        },
+        {
+          "organization": "Bien Dong Restaurant",
+          "title": "Waiter",
+          "start": "2023",
+          "end": "2024",
+          "description": ""
+        }
+      ],
+      "projects": [
+        {
+          "name": "bookstore management system",
+          "role": null,
+          "description": "- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\n- Tested features and fixed bugs before the final defense.",
+          "technologies": [
+            "Excel (PivotTable, XLOOKUP)"
+          ]
+        },
+        {
+          "name": null,
+          "role": null,
+          "description": "",
+          "technologies": []
+        }
+      ],
+      "skills": [
+        "Draw.io",
+        "BPMN",
+        "Excel",
+        "Google Sheets",
+        "Good communication",
+        "Microsoft Office"
+      ],
+      "certifications": [
+        "SQL for Data Analysis (Coursera)",
+        "MOS Word Certificate"
+      ],
+      "activities": []
+    }
+  },
+  "evidences": [
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA1",
+      "query": "Ứng viên đã thu thập và phân tích yêu cầu nghiệp vụ của khách hàng hoặc người dùng trong dự án nào? Liên quan: phân tích nghiệp vụ, phân tích yêu cầu, yêu cầu, requirement, user story, use case, BRD, SRS, khảo sát nghiệp vụ, gap analysis, Business Analyst, business analysis, requirements analysis, requirements gathering, requirements elicitation, stakeholder interviews",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.5872,
+          "bm25": 34.08,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [
+            "Business Analyst"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.5058,
+          "bm25": 12.406,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.5055,
+          "bm25": 14.362,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [
+            "Business Analyst"
+          ],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.4776,
+          "bm25": 12.027,
+          "rrf": 0.03125,
+          "synonyms": [],
+          "title_synonyms": [
+            "Business Analyst"
+          ],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+          "matched_lines": [
+            "- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+            "- Supported daily data entry and document checks.",
+            "- Prepared logistics for a product launch event."
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.4016,
+          "bm25": 10.856,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.3942,
+          "bm25": 9.085,
+          "rrf": 0.0303,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.3911,
+          "bm25": 4.579,
+          "rrf": 0.02963,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3546,
+          "bm25": 7.655,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.369,
+          "bm25": 1.965,
+          "rrf": 0.02878,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3186,
+          "bm25": 2.431,
+          "rrf": 0.02819,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.3895,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3479,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.335,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA2",
+      "query": "Ứng viên đã vẽ hoặc xây dựng quy trình, workflow nghiệp vụ nào? Liên quan: quy trình, workflow, BPMN, flowchart, swimlane, sơ đồ quy trình, draw.io, Visio, Miro, quy trình phê duyệt, process modeling, business process, process mapping, workflow design, process diagram",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.4824,
+          "bm25": 34.607,
+          "rrf": 0.03252,
+          "synonyms": [
+            "swimlane"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.5692,
+          "bm25": 11.086,
+          "rrf": 0.03227,
+          "synonyms": [
+            "BPMN",
+            "draw.io"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4578,
+          "bm25": 20.248,
+          "rrf": 0.032,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "matched_lines": [
+            "- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team."
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.4151,
+          "bm25": 5.008,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3962,
+          "bm25": 5.999,
+          "rrf": 0.03078,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4079,
+          "bm25": 5.999,
+          "rrf": 0.03077,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.3264,
+          "bm25": 2.968,
+          "rrf": 0.0292,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2987,
+          "bm25": 3.261,
+          "rrf": 0.02901,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.3674,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.3565,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.307,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.295,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.283,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA3",
+      "query": "Ứng viên đã viết tài liệu SOP, hướng dẫn, đặc tả hoặc bàn giao thông tin cho người khác chưa? Liên quan: tài liệu, SOP, quy trình chuẩn, tài liệu hướng dẫn, đặc tả, user guide, bàn giao, handover, documentation, documented, specification, user manual, training materials, knowledge transfer",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4799,
+          "bm25": 10.527,
+          "rrf": 0.03279,
+          "synonyms": [
+            "documentation"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "matched_lines": [
+            "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.4014,
+          "bm25": 8.977,
+          "rrf": 0.0315,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.3926,
+          "bm25": 10.456,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3667,
+          "bm25": 3.261,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.3381,
+          "bm25": 2.968,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.4357,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4171,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3984,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.3818,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.3484,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3258,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2963,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2835,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA4",
+      "query": "Ứng viên đã dùng Excel, Google Sheets, SQL hoặc công cụ khác để phân tích số liệu trong việc gì? Liên quan: dữ liệu, số liệu, Excel, Google Sheets, pivot table, VLOOKUP, SQL, Power BI, phân tích số liệu, data analysis, analyzed data, spreadsheet, pivot",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.5009,
+          "bm25": 23.155,
+          "rrf": 0.03227,
+          "synonyms": [
+            "SQL",
+            "data analysis"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.5274,
+          "bm25": 11.556,
+          "rrf": 0.03202,
+          "synonyms": [
+            "Excel"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.508,
+          "bm25": 11.982,
+          "rrf": 0.032,
+          "synonyms": [
+            "Excel"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.4959,
+          "bm25": 22.39,
+          "rrf": 0.03175,
+          "synonyms": [
+            "Excel",
+            "Google Sheets"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4879,
+          "bm25": 7.378,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "matched_lines": [
+            "- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+            "Công nghệ: Excel (PivotTable, XLOOKUP)"
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "matched_lines": [
+            "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+          ]
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+          "matched_lines": [
+            "- Supported daily data entry and document checks."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4077,
+          "bm25": 3.261,
+          "rrf": 0.02985,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.3247,
+          "bm25": 7.51,
+          "rrf": 0.02967,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3136,
+          "bm25": 3.261,
+          "rrf": 0.02859,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.4259,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.4008,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3956,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.3245,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3021,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA5",
+      "query": "Ứng viên đã đề xuất cải tiến quy trình hoặc giải quyết vấn đề cụ thể nào, kết quả ra sao? Liên quan: cải tiến, tối ưu, giải quyết vấn đề, tối ưu quy trình, process improvement, Lean, tự động hóa, giảm thời gian xử lý, process optimization, optimize, optimized, improvement, problem solving, streamline, efficiency",
+      "hits": [],
+      "contexts": [],
+      "no_evidence": true,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4313,
+          "bm25": 21.534,
+          "rrf": 0.03252,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.3458,
+          "bm25": 26.675,
+          "rrf": 0.03202,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.3432,
+          "bm25": 6.969,
+          "rrf": 0.03126,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3347,
+          "bm25": 5.65,
+          "rrf": 0.03054,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3111,
+          "bm25": 5.853,
+          "rrf": 0.03012,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.306,
+          "bm25": 2.968,
+          "rrf": 0.02921,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2813,
+          "bm25": 3.261,
+          "rrf": 0.02904,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.3639,
+          "bm25": 0.0,
+          "rrf": 0.01613,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.3586,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.3319,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3231,
+          "bm25": 0.0,
+          "rrf": 0.01471,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.3033,
+          "bm25": 0.0,
+          "rrf": 0.01408,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2521,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA6",
+      "query": "Ứng viên đã làm việc trực tiếp với khách hàng hoặc người dùng, xử lý phản hồi hay yêu cầu thay đổi chưa? Liên quan: khách hàng, phản hồi, feedback, stakeholder, hỗ trợ người dùng, UAT, change request, customer, client, user support, customer feedback, client requirements, customer service",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.4637,
+          "bm25": 8.764,
+          "rrf": 0.03279,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+          "matched_lines": [
+            "- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4432,
+          "bm25": 2.335,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.358,
+          "bm25": 7.51,
+          "rrf": 0.03128,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.3862,
+          "bm25": 2.623,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.3353,
+          "bm25": 5.884,
+          "rrf": 0.03058,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.3213,
+          "bm25": 2.968,
+          "rrf": 0.02971,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.3885,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3853,
+          "bm25": 0.0,
+          "rrf": 0.01538,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.3417,
+          "bm25": 0.0,
+          "rrf": 0.01493,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.3284,
+          "bm25": 0.0,
+          "rrf": 0.01449,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.3269,
+          "bm25": 0.0,
+          "rrf": 0.01429,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.297,
+          "bm25": 0.0,
+          "rrf": 0.01389,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.2826,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA7",
+      "query": null,
+      "hits": [],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "matched_lines": []
+        },
+        {
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "matched_lines": []
+        }
+      ],
+      "no_evidence": false,
+      "rejected": []
+    },
+    {
+      "cv_id": "cv_1e0b7e3f2ab1",
+      "criterion_id": "BA8",
+      "query": "Ứng viên có khóa học, chứng chỉ hoặc dự án tự học nào ngoài chương trình chính khóa? Liên quan: khóa học, tự học, Coursera, chứng chỉ, ECBA, Scrum, Google Data Analytics, self-study, self-learning, online course, certificate, certification",
+      "hits": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:certification:0",
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "dense_sim": 0.4961,
+          "bm25": 26.533,
+          "rrf": 0.03279,
+          "synonyms": [
+            "Coursera",
+            "chứng chỉ",
+            "certificate"
+          ],
+          "title_synonyms": [],
+          "passed": true
+        }
+      ],
+      "contexts": [
+        {
+          "parent": "cv_1e0b7e3f2ab1:certification#0",
+          "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "matched_lines": [
+            "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+          ]
+        }
+      ],
+      "no_evidence": false,
+      "rejected": [
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:skills:0",
+          "parent": "cv_1e0b7e3f2ab1:skills#0",
+          "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+          "dense_sim": 0.4248,
+          "bm25": 2.831,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:education:0",
+          "parent": "cv_1e0b7e3f2ab1:education#0",
+          "text": "Học vấn: Statistics (2021 – 2025)",
+          "dense_sim": 0.3751,
+          "bm25": 8.39,
+          "rrf": 0.03105,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:summary:0",
+          "parent": "cv_1e0b7e3f2ab1:summary#0",
+          "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+          "dense_sim": 0.4037,
+          "bm25": 5.597,
+          "rrf": 0.03101,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:2",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Supported daily data entry and document checks.",
+          "dense_sim": 0.4145,
+          "bm25": 2.459,
+          "rrf": 0.03033,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:1",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "dense_sim": 0.3078,
+          "bm25": 5.654,
+          "rrf": 0.03016,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:2",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Tested features and fixed bugs before the final defense.",
+          "dense_sim": 0.2898,
+          "bm25": 5.031,
+          "rrf": 0.02927,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:0",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "dense_sim": 0.2966,
+          "bm25": 4.579,
+          "rrf": 0.02924,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:3",
+          "parent": "cv_1e0b7e3f2ab1:project#0",
+          "text": "Dự án: bookstore management system\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+          "dense_sim": 0.347,
+          "bm25": 1.965,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:project:4",
+          "parent": "cv_1e0b7e3f2ab1:project#1",
+          "text": "Dự án: không tên",
+          "dense_sim": 0.3079,
+          "bm25": 2.431,
+          "rrf": 0.02899,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:0",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "dense_sim": 0.4187,
+          "bm25": 0.0,
+          "rrf": 0.01587,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:1",
+          "parent": "cv_1e0b7e3f2ab1:experience#0",
+          "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Prepared logistics for a product launch event.",
+          "dense_sim": 0.3838,
+          "bm25": 0.0,
+          "rrf": 0.01515,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        },
+        {
+          "chunk_id": "cv_1e0b7e3f2ab1:experience:3",
+          "parent": "cv_1e0b7e3f2ab1:experience#1",
+          "text": "Kinh nghiệm: Waiter tại Bien Dong Restaurant (2023 – 2024)",
+          "dense_sim": 0.2897,
+          "bm25": 0.0,
+          "rrf": 0.0137,
+          "synonyms": [],
+          "title_synonyms": [],
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "result": {
+    "cv_id": "cv_1e0b7e3f2ab1",
+    "job_id": "BA",
+    "rubric_version": "0.1.3-draft",
+    "model": "gpt-4o-mini",
+    "samples": 1,
+    "total": 43.33,
+    "system_decision": "reject_flag",
+    "decision": "needs_review",
+    "required_zero": [
+      "BA3"
+    ],
+    "flagged_criteria": [
+      "BA6"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "BA1",
+        "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+        "type": "required",
+        "weight": 25.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA1",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+            },
+            {
+              "source": 1,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc thu thập và phân tích yêu cầu cho một dự án, nhưng chưa có thông tin về nhiều dự án hoặc sản phẩm đầu ra cụ thể.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1650,
+            "output_tokens": 175,
+            "seconds": 6.46
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+            },
+            {
+              "source": 1,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 6.46,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:experience#0",
+              "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+              "matched_lines": [
+                "- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+                "- Supported daily data entry and document checks.",
+                "- Prepared logistics for a product launch event."
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA2",
+        "name": "Mô hình hóa quy trình, xây dựng workflow",
+        "type": "required",
+        "weight": 20.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA2",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Mapped the current (AS-IS) receiving process with a swimlane diagram for the team."
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 2 và mức 1, nhưng không có bằng chứng cho mức 3.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1664,
+            "output_tokens": 156,
+            "seconds": 5.13
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Mapped the current (AS-IS) receiving process with a swimlane diagram for the team."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Không có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+            },
+            {
+              "source": 1,
+              "text": "Mapped the current (AS-IS) receiving process with a swimlane diagram for the team."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.13,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:project#0",
+              "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+              "matched_lines": [
+                "- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team."
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA3",
+        "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+        "type": "required",
+        "weight": 15.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA3",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Không có bằng chứng nào trong CV chứng minh cho các mức độ yêu cầu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1644,
+            "output_tokens": 133,
+            "seconds": 2.23
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh 'viết tài liệu' chung chung."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh viết một tài liệu cụ thể (SOP, hướng dẫn sử dụng, đặc tả chức năng)."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh bộ tài liệu theo chuẩn, dùng thật để bàn giao hoặc đào tạo."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"viết tài liệu\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 8.55,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:summary#0",
+              "text": "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting.",
+              "matched_lines": [
+                "Mục tiêu: Eager to develop process analysis and documentation skills in a professional setting."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Validator đã phải yêu cầu chấm lại",
+            "Lệch 1 mức ở tiêu chí này là đổi kết quả của hồ sơ"
+          ],
+          "reviewer_score": 0,
+          "assessor_score": 0,
+          "agree": true,
+          "quotes": [],
+          "reasoning": "CV không có thông tin nào về việc viết tài liệu, dù là chung chung hay cụ thể, nên không đạt mức nào.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA4",
+        "name": "Làm việc với dữ liệu",
+        "type": "required",
+        "weight": 10.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA4",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 2,
+              "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+            },
+            {
+              "source": 2,
+              "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+            }
+          ],
+          "reasoning": "CV có bằng chứng về việc sử dụng Excel nâng cao và SQL cơ bản, nhưng chưa có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1749,
+            "output_tokens": 167,
+            "seconds": 5.91
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 2,
+                  "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Cần có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 2,
+              "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+            },
+            {
+              "source": 2,
+              "text": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team."
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 5.91,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:project#0",
+              "text": "Dự án: bookstore management system\n- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\n- Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\n- Tested features and fixed bugs before the final defense.\nCông nghệ: Excel (PivotTable, XLOOKUP)",
+              "matched_lines": [
+                "- Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+                "Công nghệ: Excel (PivotTable, XLOOKUP)"
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:skills#0",
+              "text": "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office",
+              "matched_lines": [
+                "Kỹ năng: Draw.io, BPMN, Excel, Google Sheets, Good communication, Microsoft Office"
+              ]
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:experience#0",
+              "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+              "matched_lines": [
+                "- Supported daily data entry and document checks."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA5",
+        "name": "Cải tiến quy trình, giải quyết vấn đề",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "no_evidence",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA5",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Retriever không tìm thấy đoạn nào liên quan trong CV.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [],
+          "method": "no_evidence",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.0,
+        "evidence": {
+          "no_evidence": true,
+          "contexts": []
+        }
+      },
+      {
+        "criterion_id": "BA6",
+        "name": "Làm việc với khách hàng và xử lý phản hồi",
+        "type": "preferred",
+        "weight": 10.0,
+        "score": 0,
+        "claimed_score": 0,
+        "method": "llm",
+        "flags": [
+          "reviewer_disagrees"
+        ],
+        "assessment": {
+          "criterion_id": "BA6",
+          "score": 0,
+          "quotes": [],
+          "reasoning": "Không có bằng chứng nào trong CV chứng minh cho các mức độ yêu cầu.",
+          "confidence": "high",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1669,
+            "output_tokens": 130,
+            "seconds": 2.3
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh 'giao tiếp tốt'."
+            },
+            {
+              "level": 2,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh làm việc với khách hàng hoặc người dùng trong một dự án."
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Câu trích chứng minh thường xuyên làm việc trực tiếp với khách hàng, xử lý yêu cầu thay đổi, hỗ trợ triển khai."
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            0
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 0,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 1,
+            "supported": 0,
+            "issues": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"giao tiếp tốt\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ],
+            "warnings": []
+          },
+          {
+            "claimed": 0,
+            "supported": 0,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 7.45,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:experience#0",
+              "text": "Kinh nghiệm: Business Analyst Intern tại Central Digital Solutions JSC (05/2025 – present)\n- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\n- Prepared logistics for a product launch event.\n- Supported daily data entry and document checks.",
+              "matched_lines": [
+                "- Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+              ]
+            }
+          ]
+        },
+        "review": {
+          "model": "gpt-4o",
+          "reasons": [
+            "Validator đã phải yêu cầu chấm lại"
+          ],
+          "reviewer_score": 2,
+          "assessor_score": 0,
+          "agree": false,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website."
+            }
+          ],
+          "reasoning": "Ứng viên đã làm việc với một nhóm người dùng trong một dự án cụ thể, nhưng không có bằng chứng về việc thường xuyên làm việc trực tiếp với khách hàng hay xử lý yêu cầu thay đổi.",
+          "confidence": "high",
+          "validator_issues": []
+        }
+      },
+      {
+        "criterion_id": "BA7",
+        "name": "Ngành học phù hợp",
+        "type": "required",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "rule",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA7",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Statistics (2021 – 2025)"
+            }
+          ],
+          "reasoning": "Quy tắc tra bảng: Ngành khớp 'statistics' trong bảng mức 2.",
+          "confidence": "high",
+          "skipped_llm": true,
+          "usage": {
+            "calls": 0
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Học vấn: Statistics (2021 – 2025)"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": null
+            }
+          ],
+          "method": "rule",
+          "votes": []
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Học vấn: Statistics (2021 – 2025)"
+            }
+          ],
+          "invalid_quotes": [],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": []
+          }
+        ],
+        "seconds": 0.01,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:education#0",
+              "text": "Học vấn: Statistics (2021 – 2025)",
+              "matched_lines": []
+            },
+            {
+              "parent": "cv_1e0b7e3f2ab1:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+              "matched_lines": []
+            }
+          ]
+        }
+      },
+      {
+        "criterion_id": "BA8",
+        "name": "Tự học, tiếp thu kiến thức mới",
+        "type": "preferred",
+        "weight": 5.0,
+        "score": 2,
+        "claimed_score": 2,
+        "method": "llm",
+        "flags": [],
+        "assessment": {
+          "criterion_id": "BA8",
+          "score": 2,
+          "quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            },
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+            }
+          ],
+          "reasoning": "CV có bằng chứng cho mức 1 và mức 2, nhưng chưa đủ cho mức 3.",
+          "confidence": "medium",
+          "skipped_llm": false,
+          "usage": {
+            "calls": 1,
+            "input_tokens": 1515,
+            "output_tokens": 130,
+            "seconds": 4.04
+          },
+          "levels": [
+            {
+              "level": 1,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "ham học hỏi"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 2,
+              "met": true,
+              "quotes": [
+                {
+                  "source": 1,
+                  "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+                }
+              ],
+              "missing": null
+            },
+            {
+              "level": 3,
+              "met": false,
+              "quotes": [],
+              "missing": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc"
+            }
+          ],
+          "method": "llm",
+          "votes": [
+            2
+          ]
+        },
+        "validation": {
+          "ok": true,
+          "supported_score": 2,
+          "issues": [],
+          "warnings": [
+            "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+            "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+          ],
+          "valid_quotes": [
+            {
+              "source": 1,
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+            }
+          ],
+          "invalid_quotes": [
+            {
+              "source": 1,
+              "text": "ham học hỏi"
+            }
+          ],
+          "llm_review": null
+        },
+        "attempts": [
+          {
+            "claimed": 2,
+            "supported": 2,
+            "issues": [],
+            "warnings": [
+              "Mức 1: câu trích không có nguyên văn trong ngữ cảnh CV: \"ham học hỏi\"",
+              "Mức 1 được đánh dấu đạt nhưng không có câu trích hợp lệ nào"
+            ]
+          }
+        ],
+        "seconds": 4.04,
+        "evidence": {
+          "no_evidence": false,
+          "contexts": [
+            {
+              "parent": "cv_1e0b7e3f2ab1:certification#0",
+              "text": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+              "matched_lines": [
+                "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "assessor_calls": 8,
+      "review_calls": 2,
+      "input_tokens": 16121,
+      "output_tokens": 1427
+    },
+    "parallel": 8,
+    "sequential_seconds": 37.55,
+    "seconds": 8.58,
+    "review": {
+      "model": "gpt-4o",
+      "targets": [
+        {
+          "criterion_id": "BA3",
+          "reasons": [
+            "validator_retry",
+            "decision_sensitive"
+          ]
+        },
+        {
+          "criterion_id": "BA6",
+          "reasons": [
+            "validator_retry"
+          ]
+        }
+      ],
+      "reviewed": 2,
+      "agreed": 1,
+      "usage": {
+        "calls": 2,
+        "input_tokens": 3115,
+        "output_tokens": 282
+      },
+      "seconds": 2.33
+    },
+    "explanation": {
+      "method": "SHAP chính xác cho điểm tổng cộng tính + phản thực + bằng chứng trích dẫn",
+      "base_value": 55.39,
+      "reference": "trung bình 55 hồ sơ đã chấm",
+      "total": 43.33,
+      "formula_decision": "reject_flag",
+      "contributions": [
+        {
+          "criterion_id": "BA3",
+          "name": "Viết tài liệu (SOP, đặc tả) và chuyển giao",
+          "type": "required",
+          "weight": 15.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -8.18,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh 'viết tài liệu' chung chung.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA6",
+          "name": "Làm việc với khách hàng và xử lý phản hồi",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -5.76,
+          "evidence": "",
+          "missing_for_next": "Câu trích chứng minh 'giao tiếp tốt'.",
+          "method": "llm",
+          "reviewed": true
+        },
+        {
+          "criterion_id": "BA5",
+          "name": "Cải tiến quy trình, giải quyết vấn đề",
+          "type": "preferred",
+          "weight": 10.0,
+          "score": 0,
+          "points": 0.0,
+          "shap": -3.27,
+          "evidence": "",
+          "missing_for_next": "",
+          "method": "no_evidence",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA2",
+          "name": "Mô hình hóa quy trình, xây dựng workflow",
+          "type": "required",
+          "weight": 20.0,
+          "score": 2,
+          "points": 13.33,
+          "shap": 2.55,
+          "evidence": "Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.",
+          "missing_for_next": "Không có bằng chứng về việc thiết kế quy trình liên phòng ban hoặc dựng workflow chạy thật trên phần mềm.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA4",
+          "name": "Làm việc với dữ liệu",
+          "type": "required",
+          "weight": 10.0,
+          "score": 2,
+          "points": 6.67,
+          "shap": 1.03,
+          "evidence": "Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.",
+          "missing_for_next": "Cần có phân tích dữ liệu ra kết luận hoặc khuyến nghị nghiệp vụ, có dashboard hoặc SQL.",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA8",
+          "name": "Tự học, tiếp thu kiến thức mới",
+          "type": "preferred",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.58,
+          "evidence": "Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate",
+          "missing_for_next": "Nhiều chứng chỉ liên quan, hoặc tự học công cụ mới rồi áp dụng vào việc",
+          "method": "llm",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA7",
+          "name": "Ngành học phù hợp",
+          "type": "required",
+          "weight": 5.0,
+          "score": 2,
+          "points": 3.33,
+          "shap": 0.55,
+          "evidence": "Học vấn: Statistics (2021 – 2025)",
+          "missing_for_next": "",
+          "method": "rule",
+          "reviewed": false
+        },
+        {
+          "criterion_id": "BA1",
+          "name": "Phân tích nghiệp vụ và thu thập yêu cầu",
+          "type": "required",
+          "weight": 25.0,
+          "score": 2,
+          "points": 16.67,
+          "shap": 0.45,
+          "evidence": "Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.",
+          "missing_for_next": "Không có bằng chứng về nhiều dự án hoặc làm với khách hàng thật, có sản phẩm đầu ra (BRD, SRS, backlog)",
+          "method": "llm",
+          "reviewed": false
+        }
+      ],
+      "counterfactual_to_pass": [],
+      "counterfactual_to_fail": [],
+      "check": 0.0,
+      "text": "Giải thích: điểm 43.33 so với hồ sơ tham chiếu 55.39 (trung bình 55 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +2.5 (\"Mapped the current (AS-IS) receiving process with a swimlane diagram for the tea\"); BA4 Làm việc với dữ liệu +1.0 (\"Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales t\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate\")\nKéo điểm xuống: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -8.2 (còn thiếu: Câu trích chứng minh 'viết tài liệu' chung chung.); BA6 Làm việc với khách hàng và xử lý phản hồi -5.8 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); BA5 Cải tiến quy trình, giải quyết vấn đề -3.3\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA3, BA6"
+    }
+  },
+  "feedback": {
+    "outcome": "pass",
+    "mode": "llm",
+    "email": {
+      "subject": "Mời phỏng vấn vị trí Business Analyst (Intern)",
+      "body": "Chào bạn,\n\nCảm ơn bạn đã quan tâm và nộp hồ sơ ứng tuyển vào vị trí Business Analyst (Intern) tại Yspace. Chúng tôi xin mời bạn tham gia phỏng vấn vào thời gian [thời gian phỏng vấn]. \n\nMong được gặp bạn để trao đổi thêm.\n\nTrân trọng,\nBộ phận Tuyển dụng Yspace"
+    },
+    "issues": [],
+    "usage": {
+      "calls": 1,
+      "input_tokens": 399,
+      "output_tokens": 105,
+      "seconds": 4.14
+    },
+    "hr_summary": "Đề xuất: needs_review | tổng 43.33/100 (rubric 0.1.3-draft)\nThiếu tiêu chí bắt buộc: BA3\nCần xem kỹ (bị gắn cờ): BA6 [reviewer_disagrees]\nReviewer (gpt-4o) chấm BA6 mức 2, Assessor mức 0: Ứng viên đã làm việc với một nhóm người dùng trong một dự án cụ thể, nhưng không có bằng chứng về việc thường xuyên làm \n+ Phân tích nghiệp vụ và thu thập yêu cầu: \"Gathered requirements from a user group, listing features and acceptance criteria for a coffee chain website.\"\n+ Mô hình hóa quy trình, xây dựng workflow: \"Mapped the current (AS-IS) receiving process with a swimlane diagram for the team.\"\n+ Làm việc với dữ liệu: \"Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales team.\"\n- Viết tài liệu (SOP, đặc tả) và chuyển giao (ghi chú Assessor: Câu trích chứng minh 'viết tài liệu' chung chung.)\n- Cải tiến quy trình, giải quyết vấn đề (ghi chú Assessor: )\n- Làm việc với khách hàng và xử lý phản hồi (ghi chú Assessor: Câu trích chứng minh 'giao tiếp tốt'.)\n\nGiải thích: điểm 43.33 so với hồ sơ tham chiếu 55.39 (trung bình 55 hồ sơ đã chấm).\nKéo điểm lên: BA2 Mô hình hóa quy trình, xây dựng workflow +2.5 (\"Mapped the current (AS-IS) receiving process with a swimlane diagram for the tea\"); BA4 Làm việc với dữ liệu +1.0 (\"Used Excel (PivotTable, XLOOKUP) to compile weekly sales figures for the sales t\"); BA8 Tự học, tiếp thu kiến thức mới +0.6 (\"Chứng chỉ: SQL for Data Analysis (Coursera); MOS Word Certificate\")\nKéo điểm xuống: BA3 Viết tài liệu (SOP, đặc tả) và chuyển giao -8.2 (còn thiếu: Câu trích chứng minh 'viết tài liệu' chung chung.); BA6 Làm việc với khách hàng và xử lý phản hồi -5.8 (còn thiếu: Câu trích chứng minh 'giao tiếp tốt'.); BA5 Cải tiến quy trình, giải quyết vấn đề -3.3\nKhông đạt vì tiêu chí bắt buộc bằng 0 (luật riêng, không phụ thuộc điểm tổng): BA3\nPhản thực: cần cải thiện hơn 4 mức mới đạt.\nĐã được Reviewer chấm lại độc lập: BA3, BA6",
+    "status": "draft_waiting_hr"
+  },
+  "steps": [
+    {
+      "node": "parse",
+      "seconds": 0.02,
+      "reused": true,
+      "llm_calls": 0
+    },
+    {
+      "node": "index",
+      "seconds": 7.48,
+      "reused": true,
+      "chunks": 13,
+      "embedding_tokens": 0
+    },
+    {
+      "node": "retrieve",
+      "seconds": 1.01,
+      "embedding_tokens": 0,
+      "no_evidence": [
+        "BA5"
+      ]
+    },
+    {
+      "node": "assess",
+      "seconds": 8.59,
+      "llm_calls": 8,
+      "input_tokens": 13006,
+      "output_tokens": 1145,
+      "decision": "reject_flag",
+      "total": 43.33,
+      "sequential_seconds": 37.55
+    },
+    {
+      "node": "review",
+      "seconds": 2.33,
+      "llm_calls": 2,
+      "input_tokens": 3115,
+      "output_tokens": 282,
+      "reviewed": [
+        "BA3",
+        "BA6"
+      ],
+      "agreed": 1,
+      "decision_before": "reject_flag",
+      "decision": "needs_review"
+    },
+    {
+      "node": "explain",
+      "seconds": 0.68,
+      "llm_calls": 0,
+      "reference": "trung bình 55 hồ sơ đã chấm"
+    },
+    {
+      "node": "hr_review",
+      "seconds": 0.0,
+      "llm_calls": 0
+    }
+  ],
+  "seconds": 20.14,
+  "hr_decision": "pass"
+}

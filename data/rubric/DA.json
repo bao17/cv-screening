@@ -1,0 +1,323 @@
+{
+  "job_id": "DA",
+  "title": "Data Analyst",
+  "aliases": [
+    "Data Analyst",
+    "Data Analytics",
+    "Phân tích dữ liệu",
+    "DA"
+  ],
+  "hints": [
+    "data"
+  ],
+  "version": "0.1.3-draft",
+  "status": "Sinh viên đã duyệt bản nháp; chờ thầy hướng dẫn và HR Yspace xác nhận 9 câu hỏi mở",
+  "source_url": "https://yspacevn.sg.larksuite.com/wiki/Uib7wjX7hicKqXkmKqWlkNrlg8e",
+  "retrieved": "2026-10-18",
+  "thresholds": {
+    "pass": 70,
+    "review": 50
+  },
+  "criteria": [
+    {
+      "id": "DA1",
+      "name": "SQL và cơ sở dữ liệu quan hệ",
+      "type": "required",
+      "weight": 20,
+      "jd_evidence": "Thành thạo MySQL",
+      "query": "Ứng viên đã dùng SQL hoặc MySQL để truy vấn, tổng hợp hoặc thiết kế cơ sở dữ liệu trong việc gì?",
+      "query_en": "Has the candidate used SQL or MySQL to query, aggregate or design databases? In what work?",
+      "keywords": [
+        "SQL",
+        "cơ sở dữ liệu"
+      ],
+      "synonyms": [
+        "MySQL",
+        "PostgreSQL",
+        "SQL Server",
+        "T-SQL",
+        "truy vấn CSDL",
+        "thiết kế database",
+        "database",
+        "relational database",
+        "SQL queries",
+        "stored procedure",
+        "window function",
+        "query optimization"
+      ],
+      "levels": {
+        "1": "Liệt kê SQL hoặc MySQL trong mục kỹ năng",
+        "2": "Viết truy vấn (JOIN, GROUP BY) trong đồ án hoặc công việc",
+        "3": "Thiết kế bảng, truy vấn phức tạp (subquery, window function), tối ưu truy vấn, hoặc nêu rõ quy mô dữ liệu"
+      }
+    },
+    {
+      "id": "DA2",
+      "name": "Tích hợp và tự động hóa luồng dữ liệu",
+      "type": "required",
+      "weight": 15,
+      "jd_evidence": "công cụ tích hợp và đồng bộ dữ liệu (như N8N, Make, Anycross hoặc tương tự)",
+      "query": "Ứng viên đã dựng luồng tự động hoặc pipeline để đồng bộ, chuyển dữ liệu giữa các ứng dụng chưa?",
+      "query_en": "Has the candidate integrated data between applications or automated data flows?",
+      "keywords": [
+        "tích hợp dữ liệu",
+        "tự động hóa"
+      ],
+      "synonyms": [
+        "n8n",
+        "Make",
+        "Integromat",
+        "Zapier",
+        "Anycross",
+        "Power Automate",
+        "Airflow",
+        "ETL",
+        "pipeline",
+        "webhook",
+        "đồng bộ dữ liệu",
+        "data integration",
+        "integration",
+        "automation",
+        "automated",
+        "workflow automation",
+        "data synchronization"
+      ],
+      "levels": {
+        "1": "Nêu tên công cụ (n8n, Make, Zapier)",
+        "2": "Dựng ít nhất một luồng tự động đồng bộ dữ liệu giữa hai ứng dụng",
+        "3": "Nhiều luồng hoặc pipeline ETL chạy định kỳ, có xử lý lỗi, nêu rõ nguồn và đích dữ liệu"
+      }
+    },
+    {
+      "id": "DA3",
+      "name": "Làm việc với API",
+      "type": "required",
+      "weight": 15,
+      "jd_evidence": "kinh nghiệm thực tế trong việc làm việc với các API",
+      "query": "Ứng viên đã gọi hoặc tích hợp API để lấy dữ liệu, kết nối hệ thống trong việc gì?",
+      "query_en": "Has the candidate worked with APIs to get or send data in a specific task?",
+      "keywords": [
+        "API"
+      ],
+      "synonyms": [
+        "REST API",
+        "JSON",
+        "Postman",
+        "webhook",
+        "requests",
+        "axios",
+        "endpoint",
+        "OAuth",
+        "API integration",
+        "RESTful",
+        "API calls",
+        "web service",
+        "GraphQL"
+      ],
+      "levels": {
+        "1": "Nhắc \"API\" hoặc \"REST\"",
+        "2": "Gọi API để lấy dữ liệu trong một việc cụ thể",
+        "3": "Tích hợp nhiều API vào hệ thống, xử lý xác thực (token, OAuth), phân trang, lỗi"
+      }
+    },
+    {
+      "id": "DA4",
+      "name": "Xử lý dữ liệu lớn và kho dữ liệu đám mây",
+      "type": "preferred",
+      "weight": 10,
+      "jd_evidence": "hiểu về BigQuery; xử lý tập dữ liệu lớn",
+      "query": "Ứng viên đã làm sạch, xử lý bộ dữ liệu lớn hoặc dùng kho dữ liệu đám mây như BigQuery chưa?",
+      "query_en": "Has the candidate processed large datasets or used a cloud data warehouse?",
+      "keywords": [
+        "dữ liệu lớn",
+        "xử lý dữ liệu"
+      ],
+      "synonyms": [
+        "BigQuery",
+        "Snowflake",
+        "Redshift",
+        "data warehouse",
+        "pandas",
+        "Power Query",
+        "data cleaning",
+        "làm sạch dữ liệu",
+        "big data",
+        "data processing",
+        "data lake",
+        "Spark",
+        "Databricks",
+        "Google Cloud",
+        "AWS",
+        "Azure"
+      ],
+      "levels": {
+        "1": "Nêu tên BigQuery hoặc công cụ xử lý dữ liệu",
+        "2": "Làm sạch, xử lý một bộ dữ liệu cụ thể",
+        "3": "Xử lý dữ liệu lớn có nêu quy mô (số dòng, GB), dùng kho dữ liệu đám mây"
+      }
+    },
+    {
+      "id": "DA5",
+      "name": "Báo cáo và dashboard",
+      "type": "preferred",
+      "weight": 10,
+      "jd_evidence": "tạo ra các báo cáo, dashboard",
+      "query": "Ứng viên đã xây dựng dashboard hoặc báo cáo trực quan nào?",
+      "query_en": "Has the candidate built reports or dashboards? For whom and with which tools?",
+      "keywords": [
+        "dashboard",
+        "báo cáo"
+      ],
+      "synonyms": [
+        "Power BI",
+        "Tableau",
+        "Looker Studio",
+        "Google Data Studio",
+        "Lark BI",
+        "Metabase",
+        "báo cáo trực quan",
+        "dashboards",
+        "reporting",
+        "data visualization",
+        "visualization",
+        "Looker"
+      ],
+      "levels": {
+        "1": "Nêu tên công cụ BI",
+        "2": "Dựng ít nhất một dashboard hoặc báo cáo trực quan cụ thể",
+        "3": "Nhiều dashboard phục vụ người dùng thật, cập nhật định kỳ hoặc dùng để ra quyết định"
+      }
+    },
+    {
+      "id": "DA6",
+      "name": "Phân tích yêu cầu và thiết kế hệ thống dữ liệu",
+      "type": "preferred",
+      "weight": 10,
+      "jd_evidence": "thu thập yêu cầu, phân tích quy trình nghiệp vụ và thiết kế, xây dựng & tối ưu hóa hệ thống dữ liệu",
+      "query": "Ứng viên đã thu thập yêu cầu và thiết kế mô hình dữ liệu hoặc hệ thống dữ liệu cho tổ chức nào chưa?",
+      "query_en": "Has the candidate analyzed requirements or designed a data system or database?",
+      "keywords": [
+        "thiết kế hệ thống dữ liệu",
+        "phân tích yêu cầu",
+        "database"
+      ],
+      "synonyms": [
+        "ERD",
+        "data model",
+        "mô hình hóa dữ liệu",
+        "chuẩn hóa",
+        "thiết kế CSDL",
+        "requirement",
+        "requirements analysis",
+        "system design",
+        "database design",
+        "data modeling",
+        "normalization",
+        "schema"
+      ],
+      "levels": {
+        "1": "Nhắc \"phân tích yêu cầu\" hoặc \"thiết kế database\" chung chung",
+        "2": "Thiết kế mô hình dữ liệu (ERD) hoặc thu thập yêu cầu cho một hệ thống",
+        "3": "Tự thiết kế hệ thống dữ liệu từ yêu cầu đến triển khai cho tổ chức hoặc khách hàng"
+      }
+    },
+    {
+      "id": "DA7",
+      "name": "Nền tảng lập trình",
+      "type": "preferred",
+      "weight": 10,
+      "jd_evidence": "Level lập trình: Junior Dev, Junior Data Analyst",
+      "query": "Ứng viên đã viết chương trình hoặc script bằng ngôn ngữ lập trình nào, cho việc gì?",
+      "query_en": "What programming or scripting has the candidate done, in which projects?",
+      "keywords": [
+        "lập trình",
+        "script"
+      ],
+      "synonyms": [
+        "Python",
+        "JavaScript",
+        "Apps Script",
+        "Git",
+        "GitHub",
+        "programming",
+        "scripting",
+        "coding",
+        "Java",
+        "TypeScript",
+        "VBA"
+      ],
+      "levels": {
+        "1": "Liệt kê ngôn ngữ lập trình",
+        "2": "Viết script xử lý dữ liệu (Python, JavaScript)",
+        "3": "Dự án hoặc công cụ hoàn chỉnh, có mã nguồn công khai"
+      }
+    },
+    {
+      "id": "DA8",
+      "name": "Hiểu biết vận hành và quản trị doanh nghiệp",
+      "type": "preferred",
+      "weight": 5,
+      "jd_evidence": "định hướng tìm hiểu về hệ thống quản trị doanh nghiệp",
+      "query": "Ứng viên có kiến thức hoặc kinh nghiệm với quy trình nghiệp vụ, hệ thống quản trị doanh nghiệp (ERP, CRM) không?",
+      "query_en": "Does the candidate show understanding of business operations or management?",
+      "keywords": [
+        "quản trị doanh nghiệp",
+        "nghiệp vụ"
+      ],
+      "synonyms": [
+        "ERP",
+        "CRM",
+        "Odoo",
+        "SAP",
+        "Lark",
+        "MIS",
+        "quy trình nghiệp vụ",
+        "business operations",
+        "business management",
+        "business process",
+        "operations management"
+      ],
+      "levels": {
+        "1": "Nêu quan tâm tới quản trị doanh nghiệp",
+        "2": "Học môn hoặc làm đồ án về quy trình, ERP, CRM",
+        "3": "Đã làm với hệ thống quản trị thật cho doanh nghiệp"
+      }
+    },
+    {
+      "id": "DA9",
+      "name": "Trình bày báo cáo và phối hợp",
+      "type": "preferred",
+      "weight": 5,
+      "jd_evidence": "Trình bày báo cáo rõ ràng, phối hợp hiệu quả với các bộ phận và khách hàng",
+      "query": "Ứng viên đã trình bày báo cáo hoặc phối hợp với khách hàng, bộ phận khác trong việc gì?",
+      "query_en": "Has the candidate presented reports or collaborated with other teams or managers?",
+      "keywords": [
+        "trình bày",
+        "báo cáo",
+        "phối hợp"
+      ],
+      "synonyms": [
+        "thuyết trình",
+        "báo cáo cho quản lý",
+        "làm việc với khách hàng",
+        "stakeholder",
+        "presentation",
+        "presented",
+        "collaboration",
+        "collaborated",
+        "cross-functional",
+        "communication"
+      ],
+      "levels": {
+        "1": "Tự nhận \"giao tiếp tốt\"",
+        "2": "Trình bày báo cáo hoặc làm việc với khách hàng, bộ phận khác trong một dự án",
+        "3": "Thường xuyên trình bày cho quản lý hoặc khách hàng, dẫn họp, đào tạo người dùng"
+      }
+    }
+  ],
+  "changelog": [
+    "0.1.1: thêm trường keywords (từ khóa chính) cho truy xuất; nội dung chấm điểm không đổi",
+    "0.1.2: không đổi nội dung DA (đồng bộ số phiên bản với BA)",
+    "0.1.3 (09/11/2026): rubric song ngữ – thêm câu hỏi tiếng Anh (query_en) và từ đồng nghĩa tiếng Anh để truy xuất đúng với CV viết bằng tiếng Anh; nội dung chấm điểm không đổi"
+  ]
+}
